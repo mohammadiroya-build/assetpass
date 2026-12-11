@@ -26,10 +26,15 @@ export interface NetworkConfig {
   contracts: Partial<Record<ContractKey, NetworkContract>>
 }
 
+export interface WalletConnectConfig {
+  projectId?: string
+}
+
 export interface DeploymentFile {
   schemaVersion: number
   generatedAt: string
   project: string
+  walletConnect?: WalletConnectConfig
   networks: NetworkConfig[]
 }
 

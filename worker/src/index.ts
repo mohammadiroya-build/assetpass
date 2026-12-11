@@ -381,7 +381,7 @@ export default {
     headers.set('permissions-policy', 'camera=(self), microphone=(), geolocation=()')
     headers.set(
       'content-security-policy',
-      "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self'; connect-src 'self' https:; frame-ancestors 'self'; base-uri 'self'; form-action 'self'",
+      "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self'; connect-src 'self' https: wss://*.walletconnect.com wss://*.walletconnect.org; frame-ancestors 'self'; base-uri 'self'; form-action 'self'",
     )
     return new Response(response.body, { status: response.status, statusText: response.statusText, headers })
   },

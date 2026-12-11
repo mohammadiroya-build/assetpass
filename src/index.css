@@ -45,6 +45,9 @@
   --btn-grad-hover: linear-gradient(180deg, #86f7e5, #45e0ca);
   --brand-grad: linear-gradient(145deg, #5eead4, #0f766e 70%);
   --brand-ink: #04211c;
+  --logo-start: #37e6c0;
+  --logo-end: #0b6b61;
+  --logo-badge: #0a554d;
   --topbar-bg: rgba(6, 10, 9, 0.72);
   --page-bg: radial-gradient(900px 500px at 12% -10%, rgba(45, 212, 191, 0.13), transparent 60%),
     radial-gradient(700px 420px at 90% 0%, rgba(124, 58, 237, 0.1), transparent 55%),
@@ -85,6 +88,9 @@
   --btn-grad-hover: linear-gradient(180deg, #2dd4bf, #0f9d84);
   --brand-grad: linear-gradient(145deg, #5eead4, #0f766e 70%);
   --brand-ink: #04211c;
+  --logo-start: #0f9e8f;
+  --logo-end: #0b544d;
+  --logo-badge: #093f3a;
   --topbar-bg: rgba(245, 248, 247, 0.85);
   --page-bg: radial-gradient(900px 500px at 10% -10%, rgba(13, 148, 136, 0.12), transparent 60%),
     radial-gradient(700px 420px at 92% 0%, rgba(109, 40, 217, 0.07), transparent 55%),
@@ -123,6 +129,9 @@
   --btn-grad-hover: linear-gradient(180deg, #e0d5ff, #b8a1ff);
   --brand-grad: linear-gradient(145deg, #c4b5fd, #5b21b6 70%);
   --brand-ink: #170f2b;
+  --logo-start: #c4b5fd;
+  --logo-end: #5b21b6;
+  --logo-badge: #4c1d95;
   --topbar-bg: rgba(11, 7, 20, 0.75);
   --page-bg: radial-gradient(900px 520px at 10% -10%, rgba(139, 92, 246, 0.18), transparent 60%),
     radial-gradient(760px 460px at 88% 2%, rgba(56, 189, 248, 0.12), transparent 55%),
@@ -220,7 +229,7 @@ svg {
   flex: 0 0 auto;
   display: block;
   border-radius: 12px;
-  box-shadow: 0 8px 22px -12px rgba(45, 212, 191, 0.85);
+  box-shadow: 0 8px 22px -12px rgba(var(--accent-rgb), 0.75);
 }
 
 .brand-mark svg {

@@ -3,7 +3,8 @@ import { Link, NavLink, useLocation } from 'react-router-dom'
 import { useWallet } from '../lib/wallet'
 import BrandMark from './BrandMark'
 import ConnectButton from './ConnectButton'
-import { IconClose, IconMenu, IconMoon, IconSparkles, IconSun } from './icons'
+import { IconClose, IconGithub, IconMenu, IconMoon, IconSparkles, IconSun } from './icons'
+import { SOURCE_REPO_URL } from '../lib/links'
 
 const NAV = [
   { to: '/', label: 'Dashboard', end: true },
@@ -103,6 +104,16 @@ export default function Shell({ children }: { children: ReactNode }) {
           >
             <IconSparkles size={17} />
           </button>
+          <a
+            className="icon-btn"
+            href={SOURCE_REPO_URL}
+            target="_blank"
+            rel="noreferrer"
+            title="Source code on GitHub"
+            aria-label="Source code on GitHub"
+          >
+            <IconGithub size={17} />
+          </a>
           <ConnectButton />
           <button type="button" className="icon-btn menu-btn" onClick={() => setMenuOpen(true)} aria-label="Open menu">
             <IconMenu size={18} />

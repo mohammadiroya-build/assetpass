@@ -11,6 +11,12 @@ import {
 import { BrowserProvider, Contract, type Signer } from 'ethers'
 import { ABIS } from './contracts'
 import { addressOf, chainParams, loadDeployment, type NetworkConfig } from './deployment'
+import {
+  WALLETCONNECT_WALLET_ID,
+  disconnectWalletConnect,
+  ensureWalletConnect,
+  walletConnectProjectId,
+} from './walletconnect'
 
 type Toast = (t: { title: string; body?: string; tone?: 'success' | 'error' | 'info' }) => void
 
@@ -19,6 +25,7 @@ export interface WalletOption {
   name: string
   icon: string | null
   provider: any
+  connector?: 'injected' | 'walletconnect'
 }
 
 export interface WalletState {
@@ -83,7 +90,8 @@ function errorMessage(error: any, fallback: string): string {
 export function WalletProvider({ children, notify }: { children: ReactNode; notify: Toast }) {
   const [network, setNetwork] = useState<NetworkConfig | null>(null)
   const [configError, setConfigError] = useState<string | null>(null)
-  const [wallets, setWallets] = useState<WalletOption[]>([])
+  const [injected, setInjected] = useState<WalletOption[]>([])
+  const [wcProject, setWcProject] = useState<string | null>(null)
   const [connecting, setConnecting] = useState(false)
   const [address, setAddress] = useState<string | null>(null)
   const [chainId, setChainId] = useState<number | null>(null)
@@ -111,6 +119,7 @@ export function WalletProvider({ children, notify }: { children: ReactNode; noti
         const stored = localStorage.getItem('assetpass.network')
         const next = (stored && enabled.find((n) => n.key === stored)) || fallback
         setNetwork(next)
+        setWcProject(walletConnectProjectId(file.walletConnect?.projectId))
         if (!next) setConfigError('deployment.json does not list an enabled network with a registry address')
       })
       .catch(() => {
@@ -132,16 +141,19 @@ export function WalletProvider({ children, notify }: { children: ReactNode; noti
       const detail = event?.detail
       const info = detail?.info
       if (!info?.uuid || !detail?.provider) return
-      setWallets((current) => {
+      setInjected((current) => {
         if (current.some((wallet) => wallet.id === info.uuid)) return current
-        return [...current, { id: info.uuid, name: info.name || 'Wallet', icon: info.icon ?? null, provider: detail.provider }]
+        return [
+          ...current,
+          { id: info.uuid, name: info.name || 'Wallet', icon: info.icon ?? null, provider: detail.provider, connector: 'injected' },
+        ]
       })
     }
     window.addEventListener('eip6963:announceProvider', announce as EventListener)
     window.dispatchEvent(new Event('eip6963:requestProvider'))
 
     const timer = window.setTimeout(() => {
-      setWallets((current) => {
+      setInjected((current) => {
         if (current.length > 0) return current
         const options = injectedOptions()
         return options.length > 0 ? options : current
@@ -153,6 +165,22 @@ export function WalletProvider({ children, notify }: { children: ReactNode; noti
       window.clearTimeout(timer)
     }
   }, [])
+
+  // WalletConnect sits in the same picker as the extensions, so a phone without
+  // an extension can connect and keep working in its own browser.
+  const wallets = useMemo<WalletOption[]>(() => {
+    if (!wcProject) return injected
+    return [
+      ...injected,
+      {
+        id: WALLETCONNECT_WALLET_ID,
+        name: 'WalletConnect',
+        icon: null,
+        provider: null,
+        connector: 'walletconnect',
+      },
+    ]
+  }, [injected, wcProject])
 
   const bind = useCallback(async (wallet: WalletOption, accounts: string[]) => {
     if (!wallet?.provider || accounts.length === 0) {
@@ -218,7 +246,22 @@ export function WalletProvider({ children, notify }: { children: ReactNode; noti
       }
       setConnecting(true)
       try {
-        const accounts: string[] = await wallet.provider.request({ method: 'eth_requestAccounts' })
+        let accounts: string[] = []
+        if (wallet.connector === 'walletconnect') {
+          if (!network || !wcProject) {
+            notify({
+              title: 'WalletConnect is unavailable',
+              body: 'This build has no WalletConnect project id, so the mobile connection cannot start',
+              tone: 'error',
+            })
+            return
+          }
+          const relay = await ensureWalletConnect(network, wcProject)
+          accounts = await relay.enable()
+          wallet = { ...wallet, provider: relay }
+        } else {
+          accounts = await wallet.provider.request({ method: 'eth_requestAccounts' })
+        }
         if (!accounts?.length) {
           notify({ title: 'No account shared', body: 'The wallet did not return an account', tone: 'error' })
           return
@@ -232,11 +275,12 @@ export function WalletProvider({ children, notify }: { children: ReactNode; noti
         setConnecting(false)
       }
     },
-    [bind, notify, pickWallet],
+    [bind, network, notify, pickWallet, wcProject],
   )
 
   const disconnect = useCallback(async () => {
     const eth = chosen.current?.provider ?? boundEth.current
+    const relay = chosen.current?.connector === 'walletconnect'
     chosen.current = null
     silent.current = false
     boundEth.current = null
@@ -252,7 +296,11 @@ export function WalletProvider({ children, notify }: { children: ReactNode; noti
     // Best effort: ask the extension to forget this site so the next visit
     // starts clean instead of silently handing the account back.
     try {
-      await eth?.request?.({ method: 'wallet_revokePermissions', params: [{ eth_accounts: {} }] })
+      if (relay) {
+        await disconnectWalletConnect()
+      } else {
+        await eth?.request?.({ method: 'wallet_revokePermissions', params: [{ eth_accounts: {} }] })
+      }
     } catch {
       /* wallet does not support revocation; local state is already cleared */
     }
@@ -329,6 +377,11 @@ export function WalletProvider({ children, notify }: { children: ReactNode; noti
       // hiccup never signs them out on its own.
       if (accounts.length > 0) void bind(wallet, accounts)
     }
+    const onDisconnect = () => {
+      // A WalletConnect session can end from the wallet side; mirror that here
+      // so the interface never shows an address the wallet no longer holds.
+      if (wallet.connector === 'walletconnect') void disconnect()
+    }
     const onChain = () => {
       // Re-read the account list rather than trusting the previous render's
       // value: a chain switch can also reset which accounts are exposed.
@@ -340,9 +393,11 @@ export function WalletProvider({ children, notify }: { children: ReactNode; noti
 
     eth.on?.('accountsChanged', onAccounts)
     eth.on?.('chainChanged', onChain)
+    eth.on?.('disconnect', onDisconnect)
     return () => {
       eth.removeListener?.('accountsChanged', onAccounts)
       eth.removeListener?.('chainChanged', onChain)
+      eth.removeListener?.('disconnect', onDisconnect)
     }
     // address is read through the closure on purpose; re-binding on every change
     // would drop listeners mid-session.
@@ -354,17 +409,28 @@ export function WalletProvider({ children, notify }: { children: ReactNode; noti
   useEffect(() => {
     if (silent.current || wallets.length === 0) return
     if (localStorage.getItem(CONNECTED_KEY) !== '1') return
-    const wallet = pickWallet()
+    // Wait for the wallet used last time instead of taking whichever option is
+    // listed first: an extension can take a moment to announce itself on load,
+    // and WalletConnect is already in the list by then.
+    const storedId = localStorage.getItem(WALLET_KEY)
+    const wallet = storedId
+      ? wallets.find((item) => item.id === storedId)
+      : wallets.find((item) => item.connector !== 'walletconnect')
     if (!wallet) return
     silent.current = true
-    wallet.provider
-      .request({ method: 'eth_accounts' })
-      .then((accounts: string[]) => {
-        if (accounts?.length) return bind(wallet, accounts)
-        return undefined
-      })
-      .catch(() => undefined)
-  }, [wallets, pickWallet, bind])
+    const resume = async () => {
+      let active = wallet
+      if (wallet.connector === 'walletconnect') {
+        if (!network || !wcProject) return
+        // init picks the stored session back up without opening the modal
+        const relay = await ensureWalletConnect(network, wcProject)
+        active = { ...wallet, provider: relay }
+      }
+      const accounts: string[] = await active.provider.request({ method: 'eth_accounts' })
+      if (accounts?.length) await bind(active, accounts)
+    }
+    void resume().catch(() => undefined)
+  }, [wallets, bind, network, wcProject])
 
   useEffect(() => {
     void refreshRoles()

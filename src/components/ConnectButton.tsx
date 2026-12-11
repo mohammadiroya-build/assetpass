@@ -88,6 +88,8 @@ export default function ConnectButton() {
   const [leaving, setLeaving] = useState(false)
   const ref = useRef<HTMLDivElement>(null)
   const phone = isPhoneBrowser()
+  const injected = wallets.filter((wallet) => wallet.connector !== 'walletconnect')
+  const walletConnect = wallets.find((wallet) => wallet.connector === 'walletconnect') ?? null
   const dappUrl =
     typeof window === 'undefined' ? '' : `${window.location.origin}${window.location.pathname}`
 
@@ -142,11 +144,11 @@ export default function ConnectButton() {
         </button>
         <Modal
           open={picker}
-          title={phone && wallets.length === 0 ? 'Connect on your phone' : 'Choose a wallet'}
+          title={phone && injected.length === 0 ? 'Connect on your phone' : 'Choose a wallet'}
           subtitle={
-            phone && wallets.length === 0
-              ? 'Open this dapp inside a wallet installed on your phone'
-              : 'Wallets detected in this browser'
+            phone && injected.length === 0
+              ? 'Stay in this browser and connect with WalletConnect, or open the page inside a wallet app'
+              : 'Connect an extension or use WalletConnect'
           }
           onClose={() => setPicker(false)}
           width={420}
@@ -162,7 +164,7 @@ export default function ConnectButton() {
           }
         >
           <div className="stack-sm">
-            {wallets.map((wallet) => (
+            {injected.map((wallet) => (
               <button
                 key={wallet.id}
                 type="button"
@@ -177,12 +179,39 @@ export default function ConnectButton() {
                 <span className="strong">{wallet.name}</span>
               </button>
             ))}
-            {wallets.length === 0 && !phone ? (
+            {walletConnect ? (
+              <button
+                type="button"
+                className="btn btn-block"
+                style={{
+                  justifyContent: 'flex-start',
+                  gap: 12,
+                  padding: '10px 12px',
+                  textAlign: 'left',
+                  whiteSpace: 'normal',
+                }}
+                onClick={async () => {
+                  setPicker(false)
+                  await connect(walletConnect.id)
+                }}
+              >
+                <WalletAvatar name="WC" size={26} />
+                <span className="stack-sm" style={{ gap: 2 }}>
+                  <span className="strong">WalletConnect</span>
+                  <span className="small muted">
+                    {phone
+                      ? 'Connect a wallet on this phone without an extension'
+                      : 'Scan a code with a wallet on your phone'}
+                  </span>
+                </span>
+              </button>
+            ) : null}
+            {injected.length === 0 && !phone && !walletConnect ? (
               <p className="hint">
                 No injected wallet answered. Install MetaMask, Rabby or Coinbase Wallet, then reload this page
               </p>
             ) : null}
-            {phone && wallets.length === 0 ? (
+            {phone && injected.length === 0 ? (
               <>
                 <p className="hint">
                   The wallet opens this dapp in its own browser so it can sign transactions

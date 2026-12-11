@@ -110,6 +110,7 @@ uploading the same file twice returns the same address and writes it once
 │  ├─ components/            Shell, wallet button, uploaders, wizard, review modal, primitives
 │  ├─ lib/
 │  │  ├─ wallet.tsx          EIP-6963 discovery, connection state, roles
+│  │  ├─ walletconnect.ts    WalletConnect session for browsers without an extension
 │  │  ├─ deployment.ts       Config loading, browser overrides
 │  │  ├─ contracts.ts        Providers, read/write contract handles
 │  │  ├─ gas.ts              Minimal gas quoting for every write
@@ -232,6 +233,18 @@ download a wallet when nothing answers. Once connected it shows the wallet name 
 short address with a copy button, the network and the roles the address holds. From the same menu
 you can copy the address, open it in the explorer, switch account, switch network (the chain is
 added automatically when the wallet does not know it yet) and disconnect
+
+WalletConnect appears in the same picker for anyone browsing without an extension, which is the
+usual case on a phone. Choosing it opens the official WalletConnect dialog, so the visitor either
+picks a wallet from the list or pairs one by scanning the code, and the session then runs in the
+browser that is already open. Registering an asset, reviewing a submission and every other signed
+action continue in that same tab, with no app switch and nothing to install
+
+The session is exposed as a standard EIP-1193 provider, so the address, roles, network check,
+account switch and disconnect flow behave exactly as they do for an extension. The relay needs a
+project id: set `walletConnect.projectId` in `public/deployment.json`, or provide
+`VITE_WALLETCONNECT_PROJECT_ID` at build time, and the option appears. When no project id is
+present the picker leaves WalletConnect out and extension discovery works as before
 
 Disconnect is a real disconnect. It clears the address, signer, provider, chain id and cached
 roles from memory, removes the `assetpass.wallet.connected` and `assetpass.wallet.id` keys from
@@ -617,8 +630,6 @@ instead of the console
 
 ## Roadmap
 
-- WalletConnect v2 for mobile wallets, which needs a project id from a WalletConnect Cloud account
-  and a relay that works when the page is opened from a phone
 - Batch registration for fleets, so twenty vehicles do not mean twenty wizards
 - Per-asset document versioning, so a replaced datasheet keeps its history
 - Optional verifier staking, where a wrongly approved asset costs the verifier something
