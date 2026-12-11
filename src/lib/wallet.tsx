@@ -311,16 +311,45 @@ export function WalletProvider({ children, notify }: { children: ReactNode; noti
   }, [])
 
   const switchAccount = useCallback(async () => {
-    const eth = chosen.current?.provider ?? boundEth.current
-    if (!eth) return
+    const current = chosen.current
+    const eth = current?.provider ?? boundEth.current
+    if (!current || !eth) return
+    if (current.connector !== 'walletconnect') {
+      try {
+        await eth.request({ method: 'wallet_requestPermissions', params: [{ eth_accounts: {} }] })
+        const accounts: string[] = await eth.request({ method: 'eth_accounts' })
+        if (accounts?.length) await bind(current, accounts)
+      } catch (error: any) {
+        notify({ title: 'Could not switch account', body: errorMessage(error, 'The wallet rejected the request'), tone: 'error' })
+      }
+      return
+    }
+    // A WalletConnect session stays tied to the account the visitor approved
+    // when pairing, and the permission request that extensions answer is not
+    // part of that session, so a fresh pairing is the reliable way to land on
+    // another account: the visitor picks it in the wallet itself.
+    if (!network || !wcProject) {
+      notify({
+        title: 'WalletConnect is unavailable',
+        body: 'This build has no WalletConnect project id, so the session cannot be reopened',
+        tone: 'error',
+      })
+      return
+    }
+    setConnecting(true)
     try {
-      await eth.request({ method: 'wallet_requestPermissions', params: [{ eth_accounts: {} }] })
-      const accounts: string[] = await eth.request({ method: 'eth_accounts' })
-      if (accounts?.length && chosen.current) await bind(chosen.current, accounts)
+      await disconnectWalletConnect()
+      const relay = await ensureWalletConnect(network, wcProject)
+      const accounts: string[] = await relay.enable()
+      if (!accounts?.length) return
+      await moveWalletConnectToNetwork(relay, network)
+      await bind({ ...current, provider: relay }, accounts)
     } catch (error: any) {
       notify({ title: 'Could not switch account', body: errorMessage(error, 'The wallet rejected the request'), tone: 'error' })
+    } finally {
+      setConnecting(false)
     }
-  }, [bind, notify])
+  }, [bind, network, notify, wcProject])
 
   const switchNetwork = useCallback(async () => {
     const eth = chosen.current?.provider ?? boundEth.current
@@ -367,6 +396,31 @@ export function WalletProvider({ children, notify }: { children: ReactNode; noti
       setRoles({ admin: false, verifier: false, minter: false })
     }
   }, [provider, address, network])
+
+  // Some mobile wallets only report an account change when the session is
+  // updated, so a wallet that switched accounts while the tab was hidden can
+  // leave a stale address behind. Re-reading the account on return is a cheap
+  // read that never prompts, and it rebinds only when the address differs.
+  useEffect(() => {
+    const wallet = activeWallet
+    if (wallet?.connector !== 'walletconnect' || !address) return
+    const check = () => {
+      const eth = wallet.provider
+      if (!eth) return
+      eth
+        .request({ method: 'eth_accounts' })
+        .then((accounts: string[]) => {
+          if (accounts?.length && accounts[0].toLowerCase() !== address.toLowerCase()) void bind(wallet, accounts)
+        })
+        .catch(() => undefined)
+    }
+    document.addEventListener('visibilitychange', check)
+    window.addEventListener('focus', check)
+    return () => {
+      document.removeEventListener('visibilitychange', check)
+      window.removeEventListener('focus', check)
+    }
+  }, [activeWallet, address, bind])
 
   // A single listener set, rebound whenever the active provider changes.
   useEffect(() => {
