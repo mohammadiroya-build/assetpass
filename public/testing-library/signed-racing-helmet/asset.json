@@ -1,0 +1,175 @@
+{
+  "slug": "signed-racing-helmet",
+  "reference": "AP-CO-7902",
+  "name": "Signed Racing Helmet, 1994",
+  "tagline": "Race-worn, signed visor",
+  "category": {
+    "key": "collectibles-art",
+    "label": "Collectibles & Art"
+  },
+  "assetType": {
+    "key": "memorabilia",
+    "label": "Memorabilia"
+  },
+  "description": "A race-worn Bell helmet from the 1994 season, signed across the visor and accompanied by a photograph of the signing. The helmet retains its original interior and shows the expected stone chips from circuit use.",
+  "manufacturer": "Bell Helmets",
+  "model": "Star Classic",
+  "serialNumber": "IT-MN-1994-1147",
+  "year": "1994",
+  "condition": "excellent",
+  "location": {
+    "country": "Italy",
+    "city": "Monza"
+  },
+  "specs": [
+    {
+      "label": "Season",
+      "value": "1994"
+    },
+    {
+      "label": "Make",
+      "value": "Bell"
+    },
+    {
+      "label": "Signature",
+      "value": "Visor"
+    },
+    {
+      "label": "Photograph",
+      "value": "Included"
+    },
+    {
+      "label": "Interior",
+      "value": "Original"
+    },
+    {
+      "label": "Use",
+      "value": "Race worn"
+    },
+    {
+      "label": "Size",
+      "value": "58"
+    },
+    {
+      "label": "Certificate",
+      "value": "Signed COA"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Monza Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Monza."
+  },
+  "highlights": [
+    "Season: 1994",
+    "Make: Bell",
+    "Signature: Visor",
+    "Photograph: Included"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Signed Racing Helmet, 1994"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Signed Racing Helmet, 1994, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "certificate-of-authenticity.pdf",
+      "name": "Certificate Of Authenticity",
+      "kind": "Certificate",
+      "summary": "Certificate Of Authenticity for Signed Racing Helmet, 1994",
+      "body": "Certificate Of Authenticity issued for Signed Racing Helmet, 1994 (AP-CO-7902), held at Monza and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "1994-06-12"
+            ],
+            [
+              "Reference",
+              "IT-MN-1994-1147"
+            ],
+            [
+              "Location",
+              "Monza, Italy"
+            ],
+            [
+              "Holder",
+              "Bell Helmets"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "photograph-record.pdf",
+      "name": "Photograph Record",
+      "kind": "Record",
+      "summary": "Photograph Record for Signed Racing Helmet, 1994",
+      "body": "Photograph Record issued for Signed Racing Helmet, 1994 (AP-CO-7902), held at Monza and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "1994-06-13"
+            ],
+            [
+              "Reference",
+              "IT-MN-1994-1147"
+            ],
+            [
+              "Location",
+              "Monza, Italy"
+            ],
+            [
+              "Holder",
+              "Bell Helmets"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "condition-report.pdf",
+      "name": "Condition Report",
+      "kind": "Valuation",
+      "summary": "Condition Report for Signed Racing Helmet, 1994",
+      "body": "Condition Report issued for Signed Racing Helmet, 1994 (AP-CO-7902), held at Monza and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "1994-06-14"
+            ],
+            [
+              "Reference",
+              "IT-MN-1994-1147"
+            ],
+            [
+              "Location",
+              "Monza, Italy"
+            ],
+            [
+              "Holder",
+              "Bell Helmets"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

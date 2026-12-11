@@ -1,0 +1,178 @@
+{
+  "slug": "palladium-sponge-lot",
+  "reference": "AP-PD-5212",
+  "name": "Palladium Sponge, 25 kg Lot",
+  "tagline": "Five sealed drums of 99.95% sponge",
+  "category": {
+    "key": "precious-metals-commodities",
+    "label": "Precious Metals & Commodities"
+  },
+  "assetType": {
+    "key": "palladium",
+    "label": "Palladium"
+  },
+  "description": "Twenty-five kilograms of palladium sponge in five sealed drums, sourced from a single refining batch in 2021 and stored in a bonded London warehouse. Each drum carries a batch seal, and the lot is supported by a refiner assay and a bonded warehouse warrant.",
+  "manufacturer": "Norilsk Metal Trading",
+  "model": "Palladium Sponge 99.95",
+  "serialNumber": "NM-PD-25-3391",
+  "year": "2021",
+  "condition": "good",
+  "location": {
+    "country": "United Kingdom",
+    "city": "London"
+  },
+  "specs": [
+    {
+      "label": "Total weight",
+      "value": "25",
+      "unit": "kg"
+    },
+    {
+      "label": "Drums",
+      "value": "5"
+    },
+    {
+      "label": "Purity",
+      "value": "99.95",
+      "unit": "%"
+    },
+    {
+      "label": "Drum weight",
+      "value": "5",
+      "unit": "kg"
+    },
+    {
+      "label": "Batch",
+      "value": "2021-114"
+    },
+    {
+      "label": "Form",
+      "value": "Sponge"
+    },
+    {
+      "label": "Storage",
+      "value": "Bonded"
+    },
+    {
+      "label": "Warrant",
+      "value": "Yes"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "London Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in London."
+  },
+  "highlights": [
+    "Total weight: 25 kg",
+    "Drums: 5",
+    "Purity: 99.95 %",
+    "Drum weight: 5 kg"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Palladium Sponge, 25 kg Lot"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Palladium Sponge, 25 kg Lot, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "refiner-assay.pdf",
+      "name": "Refiner Assay",
+      "kind": "Certificate",
+      "summary": "Refiner Assay for Palladium Sponge, 25 kg Lot",
+      "body": "Refiner Assay issued for Palladium Sponge, 25 kg Lot (AP-PD-5212), held at London and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2021-06-12"
+            ],
+            [
+              "Reference",
+              "NM-PD-25-3391"
+            ],
+            [
+              "Location",
+              "London, United Kingdom"
+            ],
+            [
+              "Holder",
+              "Norilsk Metal Trading"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "warehouse-warrant.pdf",
+      "name": "Warehouse Warrant",
+      "kind": "Record",
+      "summary": "Warehouse Warrant for Palladium Sponge, 25 kg Lot",
+      "body": "Warehouse Warrant issued for Palladium Sponge, 25 kg Lot (AP-PD-5212), held at London and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2021-06-13"
+            ],
+            [
+              "Reference",
+              "NM-PD-25-3391"
+            ],
+            [
+              "Location",
+              "London, United Kingdom"
+            ],
+            [
+              "Holder",
+              "Norilsk Metal Trading"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "batch-record.pdf",
+      "name": "Batch Record",
+      "kind": "Valuation",
+      "summary": "Batch Record for Palladium Sponge, 25 kg Lot",
+      "body": "Batch Record issued for Palladium Sponge, 25 kg Lot (AP-PD-5212), held at London and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2021-06-14"
+            ],
+            [
+              "Reference",
+              "NM-PD-25-3391"
+            ],
+            [
+              "Location",
+              "London, United Kingdom"
+            ],
+            [
+              "Holder",
+              "Norilsk Metal Trading"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

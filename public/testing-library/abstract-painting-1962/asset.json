@@ -1,0 +1,176 @@
+{
+  "slug": "abstract-painting-1962",
+  "reference": "AP-ART-7412",
+  "name": "Abstract Composition, 1962",
+  "tagline": "Oil on canvas from the artist's mid-period",
+  "category": {
+    "key": "collectibles-art",
+    "label": "Collectibles & Art"
+  },
+  "assetType": {
+    "key": "artwork",
+    "label": "Artwork"
+  },
+  "description": "An oil on canvas from 1962 by Elena Marchetti, painted during the artist's mid-period and held in its original frame. The work measures 120 by 90 centimetres, is signed lower right and has been exhibited twice, with a certificate of authenticity, a condition report and a provenance note on file.",
+  "manufacturer": "Elena Marchetti",
+  "model": "Oil on canvas",
+  "serialNumber": "EM-1962-114",
+  "year": "1962",
+  "condition": "good",
+  "location": {
+    "country": "Italy",
+    "city": "Rome"
+  },
+  "specs": [
+    {
+      "label": "Medium",
+      "value": "Oil on canvas"
+    },
+    {
+      "label": "Dimensions",
+      "value": "120 x 90",
+      "unit": "cm"
+    },
+    {
+      "label": "Year",
+      "value": "1962"
+    },
+    {
+      "label": "Signature",
+      "value": "Lower right"
+    },
+    {
+      "label": "Frame",
+      "value": "Original"
+    },
+    {
+      "label": "Provenance",
+      "value": "3 owners"
+    },
+    {
+      "label": "Exhibitions",
+      "value": "2"
+    },
+    {
+      "label": "Condition report",
+      "value": "Yes"
+    }
+  ],
+  "inspection": {
+    "date": "2026-02-04",
+    "body": "Studio Restauro",
+    "result": "Pass",
+    "note": "Canvas stable, no flaking; minor frame wear consistent with age."
+  },
+  "highlights": [
+    "Signed oil on canvas from 1962",
+    "Original frame retained",
+    "Exhibited twice since 1962",
+    "Certificate and condition report included"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Work hanging in the gallery"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Paint texture and brushwork detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "certificate-of-authenticity.pdf",
+      "name": "Certificate of authenticity",
+      "kind": "Certificate",
+      "summary": "Attribution and signature confirmation",
+      "body": "The certificate confirms the work as an original by Elena Marchetti, signed lower right.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2019-05-16"
+            ],
+            [
+              "Artist",
+              "Elena Marchetti"
+            ],
+            [
+              "Year",
+              "1962"
+            ],
+            [
+              "Signature",
+              "Lower right"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "condition-report.pdf",
+      "name": "Condition report",
+      "kind": "Report",
+      "summary": "Conservation assessment",
+      "body": "The report records a stable canvas with no flaking and minor wear to the frame.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Assessed",
+              "2026-02-04"
+            ],
+            [
+              "Canvas",
+              "Stable"
+            ],
+            [
+              "Paint",
+              "No flaking"
+            ],
+            [
+              "Frame",
+              "Minor wear"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "provenance-note.pdf",
+      "name": "Provenance note",
+      "kind": "Record",
+      "summary": "Exhibition and ownership history",
+      "body": "The work has had three owners and two exhibitions since it was painted.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Painted",
+              "1962"
+            ],
+            [
+              "Owners",
+              "3"
+            ],
+            [
+              "Exhibitions",
+              "2"
+            ],
+            [
+              "Last sale",
+              "2014-11-09"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

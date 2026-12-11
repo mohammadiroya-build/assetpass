@@ -1,0 +1,186 @@
+{
+  "slug": "feeder-container-vessel",
+  "reference": "AP-MRV-7002",
+  "name": "1,850 TEU Feeder Container Vessel",
+  "tagline": "Classed feeder ship with current survey status and tonnage papers",
+  "category": {
+    "key": "aviation-marine",
+    "label": "Aviation & Marine"
+  },
+  "assetType": {
+    "key": "marine-vessel",
+    "label": "Marine vessel"
+  },
+  "description": "A geared feeder container vessel trading on short-sea routes in northern Europe. The ship carries 1,850 TEU with 180 reefer plugs and is classed by NorthClass Register with surveys current to 2027. Tonnage, load line and class documents are included, and the hull was last dry-docked in 2025",
+  "manufacturer": "Ningbo Coast Shipbuilding",
+  "model": "NC-1850F",
+  "serialNumber": "IMO 9384721",
+  "year": "2016",
+  "condition": "good",
+  "location": {
+    "country": "Netherlands",
+    "city": "Rotterdam"
+  },
+  "specs": [
+    {
+      "label": "Container capacity",
+      "value": "1850",
+      "unit": "TEU"
+    },
+    {
+      "label": "Reefer plugs",
+      "value": "180"
+    },
+    {
+      "label": "Deadweight",
+      "value": "24600",
+      "unit": "t"
+    },
+    {
+      "label": "Length overall",
+      "value": "172.4",
+      "unit": "m"
+    },
+    {
+      "label": "Beam",
+      "value": "27.6",
+      "unit": "m"
+    },
+    {
+      "label": "Draught",
+      "value": "9.5",
+      "unit": "m"
+    },
+    {
+      "label": "Main engine",
+      "value": "14200",
+      "unit": "kW"
+    },
+    {
+      "label": "Service speed",
+      "value": "19.2",
+      "unit": "kn"
+    }
+  ],
+  "inspection": {
+    "date": "2026-07-14",
+    "body": "NorthClass Register",
+    "result": "Pass",
+    "note": "Intermediate survey completed without conditions. Hull coatings rated good"
+  },
+  "highlights": [
+    "1,850 TEU with 180 reefer plugs",
+    "Class surveys current to 2027",
+    "Dry-docked in 2025",
+    "Short-sea trading, northern Europe"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Vessel under way, fully loaded"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Deck, lashing and bridge structure"
+    }
+  ],
+  "documents": [
+    {
+      "file": "class-certificate.pdf",
+      "name": "Class certificate",
+      "kind": "Certificate",
+      "summary": "Hull and machinery class, valid to 2027",
+      "body": "Confirms that hull, machinery and equipment are classed with NorthClass Register and that all surveys are current, with no outstanding conditions of class",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Class notation",
+              "+100A1 Container ship"
+            ],
+            [
+              "Valid to",
+              "2027-04-30"
+            ],
+            [
+              "Last special survey",
+              "2025-05"
+            ],
+            [
+              "Conditions of class",
+              "none"
+            ],
+            [
+              "Issued",
+              "2025-05-18"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "tonnage-certificate.pdf",
+      "name": "Tonnage certificate",
+      "kind": "Certificate",
+      "summary": "Gross and net tonnage under the 1969 Convention",
+      "body": "Tonnage measurement under the International Convention on Tonnage Measurement of Ships, 1969, as amended",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Gross tonnage",
+              "18,420"
+            ],
+            [
+              "Net tonnage",
+              "7,960"
+            ],
+            [
+              "Convention",
+              "1969"
+            ],
+            [
+              "Issued",
+              "2016-09-02"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "survey-status.pdf",
+      "name": "Survey status report",
+      "kind": "Report",
+      "summary": "Survey dates, due items and conditions",
+      "body": "Survey status at the date of issue, including items due within the next twelve months and any outstanding conditions",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Intermediate survey",
+              "2026-07-14"
+            ],
+            [
+              "Next annual survey",
+              "2027-01"
+            ],
+            [
+              "Dry docking due",
+              "2028-05"
+            ],
+            [
+              "Outstanding conditions",
+              "none"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-10"
+}

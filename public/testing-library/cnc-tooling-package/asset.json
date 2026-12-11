@@ -1,0 +1,176 @@
+{
+  "slug": "cnc-tooling-package",
+  "reference": "AP-IN-2926",
+  "name": "CNC Tooling Package, 1,240 Tools",
+  "tagline": "HSK-63 holders and carbide set",
+  "category": {
+    "key": "industrial-equipment",
+    "label": "Industrial Equipment"
+  },
+  "assetType": {
+    "key": "cnc-tooling",
+    "label": "CNC tooling"
+  },
+  "description": "A tooling package of one thousand two hundred and forty items for HSK-63 spindle machines, comprising shrink-fit holders, collet chucks and a carbide end mill set. Every holder has been balanced and measured, with the inspection record included.",
+  "manufacturer": "Haimer GmbH",
+  "model": "HSK-63 Tooling Set",
+  "serialNumber": "DE-BB-1240-1157",
+  "year": "2024",
+  "condition": "excellent",
+  "location": {
+    "country": "Germany",
+    "city": "Bielefeld"
+  },
+  "specs": [
+    {
+      "label": "Items",
+      "value": "1,240"
+    },
+    {
+      "label": "Interface",
+      "value": "HSK-63"
+    },
+    {
+      "label": "Holders",
+      "value": "380"
+    },
+    {
+      "label": "End mills",
+      "value": "460"
+    },
+    {
+      "label": "Balanced",
+      "value": "Yes"
+    },
+    {
+      "label": "Runout",
+      "value": "<3",
+      "unit": "um"
+    },
+    {
+      "label": "Year",
+      "value": "2024"
+    },
+    {
+      "label": "Catalogue",
+      "value": "Included"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Bielefeld Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Bielefeld."
+  },
+  "highlights": [
+    "Items: 1,240",
+    "Interface: HSK-63",
+    "Holders: 380",
+    "End mills: 460"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "CNC Tooling Package, 1,240 Tools"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "CNC Tooling Package, 1,240 Tools, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "inspection-record.pdf",
+      "name": "Inspection Record",
+      "kind": "Certificate",
+      "summary": "Inspection Record for CNC Tooling Package, 1,240 Tools",
+      "body": "Inspection Record issued for CNC Tooling Package, 1,240 Tools (AP-IN-2926), held at Bielefeld and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2024-06-12"
+            ],
+            [
+              "Reference",
+              "DE-BB-1240-1157"
+            ],
+            [
+              "Location",
+              "Bielefeld, Germany"
+            ],
+            [
+              "Holder",
+              "Haimer GmbH"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "item-catalogue.pdf",
+      "name": "Item Catalogue",
+      "kind": "Record",
+      "summary": "Item Catalogue for CNC Tooling Package, 1,240 Tools",
+      "body": "Item Catalogue issued for CNC Tooling Package, 1,240 Tools (AP-IN-2926), held at Bielefeld and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2024-06-13"
+            ],
+            [
+              "Reference",
+              "DE-BB-1240-1157"
+            ],
+            [
+              "Location",
+              "Bielefeld, Germany"
+            ],
+            [
+              "Holder",
+              "Haimer GmbH"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "purchase-invoice.pdf",
+      "name": "Purchase Invoice",
+      "kind": "Valuation",
+      "summary": "Purchase Invoice for CNC Tooling Package, 1,240 Tools",
+      "body": "Purchase Invoice issued for CNC Tooling Package, 1,240 Tools (AP-IN-2926), held at Bielefeld and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2024-06-14"
+            ],
+            [
+              "Reference",
+              "DE-BB-1240-1157"
+            ],
+            [
+              "Location",
+              "Bielefeld, Germany"
+            ],
+            [
+              "Holder",
+              "Haimer GmbH"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

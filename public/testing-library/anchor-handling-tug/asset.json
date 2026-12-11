@@ -1,0 +1,178 @@
+{
+  "slug": "anchor-handling-tug",
+  "reference": "AP-AV-6682",
+  "name": "Anchor Handling Tug, 78 t BP",
+  "tagline": "2013, DP2, 62 m",
+  "category": {
+    "key": "aviation-marine",
+    "label": "Aviation & Marine"
+  },
+  "assetType": {
+    "key": "marine-vessel",
+    "label": "Marine vessel"
+  },
+  "description": "A sixty-two metre anchor handling tug with seventy-eight tonnes of bollard pull and DP2 positioning, delivered in 2013. The vessel has worked in the North Sea under a class society with continuous survey and is offered with a recent dry dock report.",
+  "manufacturer": "Vard",
+  "model": "AHTS 62 m",
+  "serialNumber": "NO-AL-78-8825",
+  "year": "2013",
+  "condition": "good",
+  "location": {
+    "country": "Norway",
+    "city": "Alesund"
+  },
+  "specs": [
+    {
+      "label": "Length",
+      "value": "62",
+      "unit": "m"
+    },
+    {
+      "label": "Bollard pull",
+      "value": "78",
+      "unit": "t"
+    },
+    {
+      "label": "Positioning",
+      "value": "DP2"
+    },
+    {
+      "label": "Year",
+      "value": "2013"
+    },
+    {
+      "label": "Class",
+      "value": "DNV"
+    },
+    {
+      "label": "Dry dock",
+      "value": "2025"
+    },
+    {
+      "label": "Deck area",
+      "value": "480",
+      "unit": "m2"
+    },
+    {
+      "label": "Accommodation",
+      "value": "24"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Alesund Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Alesund."
+  },
+  "highlights": [
+    "Length: 62 m",
+    "Bollard pull: 78 t",
+    "Positioning: DP2",
+    "Year: 2013"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Anchor Handling Tug, 78 t BP"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Anchor Handling Tug, 78 t BP, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "class-certificate.pdf",
+      "name": "Class Certificate",
+      "kind": "Certificate",
+      "summary": "Class Certificate for Anchor Handling Tug, 78 t BP",
+      "body": "Class Certificate issued for Anchor Handling Tug, 78 t BP (AP-AV-6682), held at Alesund and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2013-06-12"
+            ],
+            [
+              "Reference",
+              "NO-AL-78-8825"
+            ],
+            [
+              "Location",
+              "Alesund, Norway"
+            ],
+            [
+              "Holder",
+              "Vard"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "dry-dock-report.pdf",
+      "name": "Dry Dock Report",
+      "kind": "Record",
+      "summary": "Dry Dock Report for Anchor Handling Tug, 78 t BP",
+      "body": "Dry Dock Report issued for Anchor Handling Tug, 78 t BP (AP-AV-6682), held at Alesund and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2013-06-13"
+            ],
+            [
+              "Reference",
+              "NO-AL-78-8825"
+            ],
+            [
+              "Location",
+              "Alesund, Norway"
+            ],
+            [
+              "Holder",
+              "Vard"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "vessel-registry.pdf",
+      "name": "Vessel Registry",
+      "kind": "Valuation",
+      "summary": "Vessel Registry for Anchor Handling Tug, 78 t BP",
+      "body": "Vessel Registry issued for Anchor Handling Tug, 78 t BP (AP-AV-6682), held at Alesund and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2013-06-14"
+            ],
+            [
+              "Reference",
+              "NO-AL-78-8825"
+            ],
+            [
+              "Location",
+              "Alesund, Norway"
+            ],
+            [
+              "Holder",
+              "Vard"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

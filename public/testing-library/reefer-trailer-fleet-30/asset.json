@@ -1,0 +1,175 @@
+{
+  "slug": "reefer-trailer-fleet-30",
+  "reference": "AP-VE-5462",
+  "name": "Refrigerated Trailer Fleet, 30 Units",
+  "tagline": "Dual-temperature, 2021",
+  "category": {
+    "key": "vehicles",
+    "label": "Vehicles and Fleets"
+  },
+  "assetType": {
+    "key": "trailers",
+    "label": "Trailers"
+  },
+  "description": "Thirty dual-temperature refrigerated semi-trailers built in 2021 with Carrier vector units and 24-pallet capacity. The fleet was operated on a single contract and every unit carries a valid ATP certificate.",
+  "manufacturer": "Schmitz Cargobull",
+  "model": "SCS 24 Refrigerated",
+  "serialNumber": "DE-MS-30-6603",
+  "year": "2021",
+  "condition": "excellent",
+  "location": {
+    "country": "Germany",
+    "city": "Münster"
+  },
+  "specs": [
+    {
+      "label": "Units",
+      "value": "30"
+    },
+    {
+      "label": "Pallets",
+      "value": "24"
+    },
+    {
+      "label": "Temperature",
+      "value": "Dual"
+    },
+    {
+      "label": "Year",
+      "value": "2021"
+    },
+    {
+      "label": "ATP certificate",
+      "value": "Valid"
+    },
+    {
+      "label": "Fridge unit",
+      "value": "Carrier"
+    },
+    {
+      "label": "Average km",
+      "value": "240,000"
+    },
+    {
+      "label": "Telematics",
+      "value": "Fitted"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Münster Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Münster."
+  },
+  "highlights": [
+    "Units: 30",
+    "Pallets: 24",
+    "Temperature: Dual",
+    "Year: 2021"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Refrigerated Trailer Fleet, 30 Units"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Refrigerated Trailer Fleet, 30 Units, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "fleet-register.pdf",
+      "name": "Fleet Register",
+      "kind": "Certificate",
+      "summary": "Fleet Register for Refrigerated Trailer Fleet, 30 Units",
+      "body": "Fleet Register issued for Refrigerated Trailer Fleet, 30 Units (AP-VE-5462), held at Münster and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2021-06-12"
+            ],
+            [
+              "Reference",
+              "DE-MS-30-6603"
+            ],
+            [
+              "Location",
+              "Münster, Germany"
+            ],
+            [
+              "Holder",
+              "Schmitz Cargobull"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "atp-certificates.pdf",
+      "name": "Atp Certificates",
+      "kind": "Record",
+      "summary": "Atp Certificates for Refrigerated Trailer Fleet, 30 Units",
+      "body": "Atp Certificates issued for Refrigerated Trailer Fleet, 30 Units (AP-VE-5462), held at Münster and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2021-06-13"
+            ],
+            [
+              "Reference",
+              "DE-MS-30-6603"
+            ],
+            [
+              "Location",
+              "Münster, Germany"
+            ],
+            [
+              "Holder",
+              "Schmitz Cargobull"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "service-records.pdf",
+      "name": "Service Records",
+      "kind": "Valuation",
+      "summary": "Service Records for Refrigerated Trailer Fleet, 30 Units",
+      "body": "Service Records issued for Refrigerated Trailer Fleet, 30 Units (AP-VE-5462), held at Münster and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2021-06-14"
+            ],
+            [
+              "Reference",
+              "DE-MS-30-6603"
+            ],
+            [
+              "Location",
+              "Münster, Germany"
+            ],
+            [
+              "Holder",
+              "Schmitz Cargobull"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

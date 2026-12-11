@@ -1,0 +1,176 @@
+{
+  "slug": "impressionist-landscape-1889",
+  "reference": "AP-CO-8231",
+  "name": "Impressionist Landscape, 1889",
+  "tagline": "Oil on canvas, signed",
+  "category": {
+    "key": "collectibles-art",
+    "label": "Collectibles & Art"
+  },
+  "assetType": {
+    "key": "artwork",
+    "label": "Artwork"
+  },
+  "description": "An oil landscape of a river at dusk painted in 1889 and signed by Camille Lebrun in the lower right. The canvas is unlined, has been relined at the edges only, and is accompanied by a 2021 condition assessment and a provenance summary covering three owners.",
+  "manufacturer": "Camille Lebrun",
+  "model": "Riverside at Dusk",
+  "serialNumber": "FR-PA-1889-4470",
+  "year": "1889",
+  "condition": "good",
+  "location": {
+    "country": "France",
+    "city": "Paris"
+  },
+  "specs": [
+    {
+      "label": "Medium",
+      "value": "Oil on canvas"
+    },
+    {
+      "label": "Year",
+      "value": "1889"
+    },
+    {
+      "label": "Dimensions",
+      "value": "64 x 92",
+      "unit": "cm"
+    },
+    {
+      "label": "Signed",
+      "value": "Lower right"
+    },
+    {
+      "label": "Lined",
+      "value": "No"
+    },
+    {
+      "label": "Condition report",
+      "value": "2021"
+    },
+    {
+      "label": "Provenance",
+      "value": "3 owners"
+    },
+    {
+      "label": "Frame",
+      "value": "Period gilt"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Paris Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Paris."
+  },
+  "highlights": [
+    "Medium: Oil on canvas",
+    "Year: 1889",
+    "Dimensions: 64 x 92 cm",
+    "Signed: Lower right"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Impressionist Landscape, 1889"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Impressionist Landscape, 1889, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "provenance-summary.pdf",
+      "name": "Provenance Summary",
+      "kind": "Certificate",
+      "summary": "Provenance Summary for Impressionist Landscape, 1889",
+      "body": "Provenance Summary issued for Impressionist Landscape, 1889 (AP-CO-8231), held at Paris and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "1889-06-12"
+            ],
+            [
+              "Reference",
+              "FR-PA-1889-4470"
+            ],
+            [
+              "Location",
+              "Paris, France"
+            ],
+            [
+              "Holder",
+              "Camille Lebrun"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "condition-assessment.pdf",
+      "name": "Condition Assessment",
+      "kind": "Record",
+      "summary": "Condition Assessment for Impressionist Landscape, 1889",
+      "body": "Condition Assessment issued for Impressionist Landscape, 1889 (AP-CO-8231), held at Paris and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "1889-06-13"
+            ],
+            [
+              "Reference",
+              "FR-PA-1889-4470"
+            ],
+            [
+              "Location",
+              "Paris, France"
+            ],
+            [
+              "Holder",
+              "Camille Lebrun"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "export-licence.pdf",
+      "name": "Export Licence",
+      "kind": "Valuation",
+      "summary": "Export Licence for Impressionist Landscape, 1889",
+      "body": "Export Licence issued for Impressionist Landscape, 1889 (AP-CO-8231), held at Paris and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "1889-06-14"
+            ],
+            [
+              "Reference",
+              "FR-PA-1889-4470"
+            ],
+            [
+              "Location",
+              "Paris, France"
+            ],
+            [
+              "Holder",
+              "Camille Lebrun"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

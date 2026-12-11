@@ -1,0 +1,181 @@
+{
+  "slug": "colombian-emerald-8ct",
+  "reference": "AP-GEM-5207",
+  "name": "Colombian Emerald, 8.12 ct",
+  "tagline": "Muzo-origin emerald with minor traditional oil",
+  "category": {
+    "key": "watches-jewellery",
+    "label": "Watches & Jewellery"
+  },
+  "assetType": {
+    "key": "gemstones",
+    "label": "Gemstones"
+  },
+  "description": "A single emerald-cut emerald of 8.12 carats with vivid green colour and VS clarity, originating from the Muzo mining area in Colombia. The stone carries a minor traditional oil treatment, described as standard for the region, and is accompanied by a gemological report and an origin opinion.",
+  "manufacturer": "Muzo Emerald Collective",
+  "model": "Octagonal step cut",
+  "serialNumber": "MZC-EM-8124",
+  "year": "2021",
+  "condition": "excellent",
+  "location": {
+    "country": "Colombia",
+    "city": "Bogotá"
+  },
+  "specs": [
+    {
+      "label": "Weight",
+      "value": "8.12",
+      "unit": "ct"
+    },
+    {
+      "label": "Shape",
+      "value": "Emerald cut"
+    },
+    {
+      "label": "Origin",
+      "value": "Muzo, Colombia"
+    },
+    {
+      "label": "Colour",
+      "value": "Vivid green"
+    },
+    {
+      "label": "Clarity",
+      "value": "VS"
+    },
+    {
+      "label": "Treatment",
+      "value": "Minor traditional oil"
+    },
+    {
+      "label": "Dimensions",
+      "value": "14.2 x 11.8 x 7.4",
+      "unit": "mm"
+    },
+    {
+      "label": "Report",
+      "value": "Gübelin 2108 5207"
+    }
+  ],
+  "inspection": {
+    "date": "2026-07-09",
+    "body": "Bogotá Gem Laboratory",
+    "result": "Pass",
+    "note": "Stone confirmed untreated apart from minor traditional oil; no chips or scratches along the girdle."
+  },
+  "highlights": [
+    "8.12 carat emerald-cut stone",
+    "Muzo origin confirmed by report",
+    "Vivid green with VS clarity",
+    "Minor traditional oil only"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Stone standing, table facet facing camera"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Facet junctions and internal detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "gemological-report.pdf",
+      "name": "Gemological report",
+      "kind": "Certificate",
+      "summary": "Identification, weight and treatment disclosure",
+      "body": "The laboratory confirms the stone as a natural emerald of Colombian origin with minor traditional oil treatment.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Report number",
+              "2108 5207"
+            ],
+            [
+              "Issued",
+              "2021-11-30"
+            ],
+            [
+              "Weight",
+              "8.12 ct"
+            ],
+            [
+              "Treatment",
+              "Minor oil"
+            ],
+            [
+              "Origin",
+              "Colombia"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "origin-opinion.pdf",
+      "name": "Origin opinion",
+      "kind": "Report",
+      "summary": "Muzo mining area attribution",
+      "body": "Trace-element analysis supports an origin in the Muzo mining area.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Opinion date",
+              "2021-12-06"
+            ],
+            [
+              "Origin",
+              "Muzo, Colombia"
+            ],
+            [
+              "Method",
+              "Trace element analysis"
+            ],
+            [
+              "Confidence",
+              "High"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "insurance-valuation.pdf",
+      "name": "Insurance valuation",
+      "kind": "Valuation",
+      "summary": "Replacement valuation for the loose stone",
+      "body": "The valuation reflects current market replacement cost for a comparable Muzo emerald.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Valuation date",
+              "2026-02-18"
+            ],
+            [
+              "Replacement value",
+              "USD 96500"
+            ],
+            [
+              "Valuer",
+              "Andes Gem Appraisal"
+            ],
+            [
+              "Valid until",
+              "2027-02-17"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

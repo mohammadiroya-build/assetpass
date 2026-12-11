@@ -1,0 +1,177 @@
+{
+  "slug": "dairy-herd-180",
+  "reference": "AP-AG-9093",
+  "name": "Dairy Herd, 180 Head",
+  "tagline": "Holstein, average 9,100 litres",
+  "category": {
+    "key": "agriculture-livestock",
+    "label": "Agriculture & Livestock"
+  },
+  "assetType": {
+    "key": "livestock",
+    "label": "Livestock"
+  },
+  "description": "A closed herd of one hundred and eighty Holstein Friesian cows averaging nine thousand one hundred litres per lactation. The herd is fully registered, tuberculosis tested and housed in a cubicle barn rebuilt in 2021 with automatic milking.",
+  "manufacturer": "Friesland Dairy BV",
+  "model": "Holstein Friesian",
+  "serialNumber": "NL-FR-180-5521",
+  "year": "2026",
+  "condition": "excellent",
+  "location": {
+    "country": "Netherlands",
+    "city": "Leeuwarden"
+  },
+  "specs": [
+    {
+      "label": "Head",
+      "value": "180"
+    },
+    {
+      "label": "Breed",
+      "value": "Holstein"
+    },
+    {
+      "label": "Yield",
+      "value": "9,100",
+      "unit": "l/lactation"
+    },
+    {
+      "label": "Milking",
+      "value": "Automatic"
+    },
+    {
+      "label": "Barn rebuilt",
+      "value": "2021"
+    },
+    {
+      "label": "Registration",
+      "value": "Full"
+    },
+    {
+      "label": "TB tested",
+      "value": "Yes"
+    },
+    {
+      "label": "Pregnancy rate",
+      "value": "31",
+      "unit": "%"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Leeuwarden Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Leeuwarden."
+  },
+  "highlights": [
+    "Head: 180",
+    "Breed: Holstein",
+    "Yield: 9,100 l/lactation",
+    "Milking: Automatic"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Dairy Herd, 180 Head"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Dairy Herd, 180 Head, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "herd-register.pdf",
+      "name": "Herd Register",
+      "kind": "Certificate",
+      "summary": "Herd Register for Dairy Herd, 180 Head",
+      "body": "Herd Register issued for Dairy Herd, 180 Head (AP-AG-9093), held at Leeuwarden and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2026-06-12"
+            ],
+            [
+              "Reference",
+              "NL-FR-180-5521"
+            ],
+            [
+              "Location",
+              "Leeuwarden, Netherlands"
+            ],
+            [
+              "Holder",
+              "Friesland Dairy BV"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "veterinary-report.pdf",
+      "name": "Veterinary Report",
+      "kind": "Record",
+      "summary": "Veterinary Report for Dairy Herd, 180 Head",
+      "body": "Veterinary Report issued for Dairy Herd, 180 Head (AP-AG-9093), held at Leeuwarden and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2026-06-13"
+            ],
+            [
+              "Reference",
+              "NL-FR-180-5521"
+            ],
+            [
+              "Location",
+              "Leeuwarden, Netherlands"
+            ],
+            [
+              "Holder",
+              "Friesland Dairy BV"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "milk-records.pdf",
+      "name": "Milk Records",
+      "kind": "Valuation",
+      "summary": "Milk Records for Dairy Herd, 180 Head",
+      "body": "Milk Records issued for Dairy Herd, 180 Head (AP-AG-9093), held at Leeuwarden and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2026-06-14"
+            ],
+            [
+              "Reference",
+              "NL-FR-180-5521"
+            ],
+            [
+              "Location",
+              "Leeuwarden, Netherlands"
+            ],
+            [
+              "Holder",
+              "Friesland Dairy BV"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

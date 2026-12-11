@@ -1,0 +1,198 @@
+{
+  "slug": "rooftop-solar-248kwp",
+  "reference": "AP-SOL-2204",
+  "name": "Rooftop Solar Array, 248 kWp",
+  "tagline": "452 modules across two roof planes, grid connected since 2022",
+  "category": {
+    "key": "energy",
+    "label": "Energy Assets"
+  },
+  "assetType": {
+    "key": "solar-array",
+    "label": "Solar array"
+  },
+  "description": "A commercial rooftop photovoltaic plant on a logistics building near Seville. The array uses 452 monocrystalline modules at 550 Wp each and six string inverters, and has produced within four percent of its modelled yield in every full year of operation. Commissioning and string test reports are attached, together with the module warranty schedule",
+  "manufacturer": "Helios Module Works",
+  "model": "HM-550M",
+  "serialNumber": "HM550-248-2022",
+  "year": "2022",
+  "condition": "excellent",
+  "location": {
+    "country": "Spain",
+    "city": "Seville"
+  },
+  "specs": [
+    {
+      "label": "Peak capacity",
+      "value": "248",
+      "unit": "kWp"
+    },
+    {
+      "label": "Modules",
+      "value": "452 x 550",
+      "unit": "Wp"
+    },
+    {
+      "label": "Inverters",
+      "value": "6 x 40",
+      "unit": "kW"
+    },
+    {
+      "label": "Annual yield, 2025",
+      "value": "412",
+      "unit": "MWh"
+    },
+    {
+      "label": "Commissioned",
+      "value": "2022-05-12"
+    },
+    {
+      "label": "Tilt",
+      "value": "12",
+      "unit": "deg"
+    },
+    {
+      "label": "Azimuth",
+      "value": "180",
+      "unit": "deg"
+    },
+    {
+      "label": "Grid connection",
+      "value": "400",
+      "unit": "V"
+    }
+  ],
+  "inspection": {
+    "date": "2026-10-02",
+    "body": "Andalusia Electrical Compliance",
+    "result": "Pass",
+    "note": "Insulation resistance and string currents within range. No thermal hotspots above 8 K"
+  },
+  "highlights": [
+    "248 kWp across two roof planes",
+    "Six string inverters, monitored per string",
+    "Commissioned May 2022, grid connected",
+    "Yield within four percent of the model"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Array from above, both roof planes"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Inverter room and combiner cabinets"
+    }
+  ],
+  "documents": [
+    {
+      "file": "commissioning-report.pdf",
+      "name": "Commissioning report",
+      "kind": "Report",
+      "summary": "Handover measurements, settings and sign-off",
+      "body": "Records the handover tests carried out on 12 May 2022: insulation resistance, open-circuit voltage and short-circuit current per string, and the inverter configuration. All fourteen strings passed at the first attempt",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Commissioning date",
+              "2022-05-12"
+            ],
+            [
+              "Strings tested",
+              "14"
+            ],
+            [
+              "Insulation resistance",
+              "above 40 MOhm"
+            ],
+            [
+              "Irradiance at test",
+              "890 W/m2"
+            ],
+            [
+              "Inverters configured",
+              "6 of 6"
+            ],
+            [
+              "Grid connection approved",
+              "2022-05-19"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "string-test-report.pdf",
+      "name": "String test report",
+      "kind": "Report",
+      "summary": "Per-string current, voltage and insulation results",
+      "body": "The annual string test was performed in October 2026. Currents sit within 2.1 percent of each other across both roof planes and no string falls below 92 percent of its modelled value",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Strings measured",
+              "14"
+            ],
+            [
+              "Current spread",
+              "2.1 percent"
+            ],
+            [
+              "Lowest string",
+              "94.6 percent of model"
+            ],
+            [
+              "Thermal hotspots",
+              "none above 8 K"
+            ],
+            [
+              "Next test due",
+              "2027-10"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "warranty-schedule.pdf",
+      "name": "Warranty schedule",
+      "kind": "Warranty",
+      "summary": "Module, inverter and mounting coverage to 2047",
+      "body": "Summarises the coverage that transfers with the asset: product and performance warranty on the modules, five years on the inverters and twenty-five years on the mounting structure",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Modules, product",
+              "15 years, to 2037"
+            ],
+            [
+              "Modules, performance",
+              "30 years, to 2052"
+            ],
+            [
+              "Inverters",
+              "5 years, to 2027"
+            ],
+            [
+              "Mounting structure",
+              "25 years, to 2047"
+            ],
+            [
+              "Workmanship",
+              "10 years, to 2032"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-10"
+}

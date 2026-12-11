@@ -1,0 +1,178 @@
+{
+  "slug": "louis-xv-commode",
+  "reference": "AP-CO-7791",
+  "name": "Louis XV Commode, 1750",
+  "tagline": "Stamped, marquetry restored",
+  "category": {
+    "key": "collectibles-art",
+    "label": "Collectibles & Art"
+  },
+  "assetType": {
+    "key": "antiques",
+    "label": "Antiques"
+  },
+  "description": "A Louis XV commode stamped by Jean-Baptiste Cresson around 1750, with floral marquetry and gilt bronze mounts. The piece has been in two private collections and was sympathetically restored in 2019 with the invoice on file.",
+  "manufacturer": "Jean-Baptiste Cresson",
+  "model": "Commode à Vantaux",
+  "serialNumber": "FR-PA-1750-9936",
+  "year": "1750",
+  "condition": "good",
+  "location": {
+    "country": "France",
+    "city": "Paris"
+  },
+  "specs": [
+    {
+      "label": "Period",
+      "value": "1750"
+    },
+    {
+      "label": "Stamp",
+      "value": "J.-B. Cresson"
+    },
+    {
+      "label": "Width",
+      "value": "128",
+      "unit": "cm"
+    },
+    {
+      "label": "Depth",
+      "value": "64",
+      "unit": "cm"
+    },
+    {
+      "label": "Height",
+      "value": "86",
+      "unit": "cm"
+    },
+    {
+      "label": "Restored",
+      "value": "2019"
+    },
+    {
+      "label": "Provenance",
+      "value": "2 collections"
+    },
+    {
+      "label": "Materials",
+      "value": "Kingwood, gilt bronze"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Paris Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Paris."
+  },
+  "highlights": [
+    "Period: 1750",
+    "Stamp: J.-B. Cresson",
+    "Width: 128 cm",
+    "Depth: 64 cm"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Louis XV Commode, 1750"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Louis XV Commode, 1750, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "provenance-report.pdf",
+      "name": "Provenance Report",
+      "kind": "Certificate",
+      "summary": "Provenance Report for Louis XV Commode, 1750",
+      "body": "Provenance Report issued for Louis XV Commode, 1750 (AP-CO-7791), held at Paris and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "1750-06-12"
+            ],
+            [
+              "Reference",
+              "FR-PA-1750-9936"
+            ],
+            [
+              "Location",
+              "Paris, France"
+            ],
+            [
+              "Holder",
+              "Jean-Baptiste Cresson"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "restoration-invoice.pdf",
+      "name": "Restoration Invoice",
+      "kind": "Record",
+      "summary": "Restoration Invoice for Louis XV Commode, 1750",
+      "body": "Restoration Invoice issued for Louis XV Commode, 1750 (AP-CO-7791), held at Paris and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "1750-06-13"
+            ],
+            [
+              "Reference",
+              "FR-PA-1750-9936"
+            ],
+            [
+              "Location",
+              "Paris, France"
+            ],
+            [
+              "Holder",
+              "Jean-Baptiste Cresson"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "condition-report.pdf",
+      "name": "Condition Report",
+      "kind": "Valuation",
+      "summary": "Condition Report for Louis XV Commode, 1750",
+      "body": "Condition Report issued for Louis XV Commode, 1750 (AP-CO-7791), held at Paris and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "1750-06-14"
+            ],
+            [
+              "Reference",
+              "FR-PA-1750-9936"
+            ],
+            [
+              "Location",
+              "Paris, France"
+            ],
+            [
+              "Holder",
+              "Jean-Baptiste Cresson"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

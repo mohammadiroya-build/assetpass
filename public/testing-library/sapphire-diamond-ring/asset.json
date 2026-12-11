@@ -1,0 +1,177 @@
+{
+  "slug": "sapphire-diamond-ring",
+  "reference": "AP-JWL-9341",
+  "name": "Sapphire and Diamond Ring, 6.2 ct",
+  "tagline": "Ceylon, no heat, platinum",
+  "category": {
+    "key": "watches-jewellery",
+    "label": "Watches & Jewellery"
+  },
+  "assetType": {
+    "key": "jewellery",
+    "label": "Jewellery"
+  },
+  "description": "A three-stone ring centred on a 6.20 carat unheated Ceylon sapphire flanked by two trillion diamonds in platinum. The ring is accompanied by a gem laboratory report confirming origin and no evidence of heat treatment.",
+  "manufacturer": "Maison Delacroix",
+  "model": "Cushion Three-Stone",
+  "serialNumber": "FR-PA-620-5581",
+  "year": "2019",
+  "condition": "excellent",
+  "location": {
+    "country": "France",
+    "city": "Paris"
+  },
+  "specs": [
+    {
+      "label": "Centre stone",
+      "value": "6.20",
+      "unit": "ct"
+    },
+    {
+      "label": "Origin",
+      "value": "Ceylon"
+    },
+    {
+      "label": "Treatment",
+      "value": "None"
+    },
+    {
+      "label": "Side stones",
+      "value": "2.10",
+      "unit": "ct"
+    },
+    {
+      "label": "Metal",
+      "value": "Platinum"
+    },
+    {
+      "label": "Ring size",
+      "value": "54"
+    },
+    {
+      "label": "Lab report",
+      "value": "Yes"
+    },
+    {
+      "label": "Year",
+      "value": "2019"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Paris Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Paris."
+  },
+  "highlights": [
+    "Centre stone: 6.20 ct",
+    "Origin: Ceylon",
+    "Treatment: None",
+    "Side stones: 2.10 ct"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Sapphire and Diamond Ring, 6.2 ct"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Sapphire and Diamond Ring, 6.2 ct, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "gem-lab-report.pdf",
+      "name": "Gem Lab Report",
+      "kind": "Certificate",
+      "summary": "Gem Lab Report for Sapphire and Diamond Ring, 6.2 ct",
+      "body": "Gem Lab Report issued for Sapphire and Diamond Ring, 6.2 ct (AP-JWL-9341), held at Paris and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2019-06-12"
+            ],
+            [
+              "Reference",
+              "FR-PA-620-5581"
+            ],
+            [
+              "Location",
+              "Paris, France"
+            ],
+            [
+              "Holder",
+              "Maison Delacroix"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "valuation.pdf",
+      "name": "Valuation",
+      "kind": "Record",
+      "summary": "Valuation for Sapphire and Diamond Ring, 6.2 ct",
+      "body": "Valuation issued for Sapphire and Diamond Ring, 6.2 ct (AP-JWL-9341), held at Paris and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2019-06-13"
+            ],
+            [
+              "Reference",
+              "FR-PA-620-5581"
+            ],
+            [
+              "Location",
+              "Paris, France"
+            ],
+            [
+              "Holder",
+              "Maison Delacroix"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "purchase-invoice.pdf",
+      "name": "Purchase Invoice",
+      "kind": "Valuation",
+      "summary": "Purchase Invoice for Sapphire and Diamond Ring, 6.2 ct",
+      "body": "Purchase Invoice issued for Sapphire and Diamond Ring, 6.2 ct (AP-JWL-9341), held at Paris and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2019-06-14"
+            ],
+            [
+              "Reference",
+              "FR-PA-620-5581"
+            ],
+            [
+              "Location",
+              "Paris, France"
+            ],
+            [
+              "Holder",
+              "Maison Delacroix"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

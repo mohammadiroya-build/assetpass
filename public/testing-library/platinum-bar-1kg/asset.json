@@ -1,0 +1,177 @@
+{
+  "slug": "platinum-bar-1kg",
+  "reference": "AP-PT-5101",
+  "name": "Platinum Bar, 1 kg",
+  "tagline": "Single cast bar with LBMA good delivery chain",
+  "category": {
+    "key": "precious-metals-commodities",
+    "label": "Precious Metals & Commodities"
+  },
+  "assetType": {
+    "key": "platinum",
+    "label": "Platinum"
+  },
+  "description": "A single cast platinum bar of one kilogram, produced by Heraeus in 2023 and held in a Zurich vault with an unbroken chain of ownership from the refiner. The bar retains its original sealed certificate and has been weighed at handover each time it changed custody.",
+  "manufacturer": "Heraeus Precious Metals",
+  "model": "Cast Bar 1 kg",
+  "serialNumber": "HE-PT-1000-88214",
+  "year": "2023",
+  "condition": "excellent",
+  "location": {
+    "country": "Switzerland",
+    "city": "Zurich"
+  },
+  "specs": [
+    {
+      "label": "Weight",
+      "value": "1",
+      "unit": "kg"
+    },
+    {
+      "label": "Purity",
+      "value": "999.5",
+      "unit": "‰"
+    },
+    {
+      "label": "Form",
+      "value": "Cast bar"
+    },
+    {
+      "label": "Serial",
+      "value": "88214"
+    },
+    {
+      "label": "Refiner",
+      "value": "Heraeus"
+    },
+    {
+      "label": "Packaging",
+      "value": "Sealed card"
+    },
+    {
+      "label": "Storage",
+      "value": "Zurich vault"
+    },
+    {
+      "label": "Certificates",
+      "value": "2"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Zurich Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Zurich."
+  },
+  "highlights": [
+    "Weight: 1 kg",
+    "Purity: 999.5 ‰",
+    "Form: Cast bar",
+    "Serial: 88214"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Platinum Bar, 1 kg"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Platinum Bar, 1 kg, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "refiner-assay.pdf",
+      "name": "Refiner Assay",
+      "kind": "Certificate",
+      "summary": "Refiner Assay for Platinum Bar, 1 kg",
+      "body": "Refiner Assay issued for Platinum Bar, 1 kg (AP-PT-5101), held at Zurich and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2023-06-12"
+            ],
+            [
+              "Reference",
+              "HE-PT-1000-88214"
+            ],
+            [
+              "Location",
+              "Zurich, Switzerland"
+            ],
+            [
+              "Holder",
+              "Heraeus Precious Metals"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "vault-receipt.pdf",
+      "name": "Vault Receipt",
+      "kind": "Record",
+      "summary": "Vault Receipt for Platinum Bar, 1 kg",
+      "body": "Vault Receipt issued for Platinum Bar, 1 kg (AP-PT-5101), held at Zurich and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2023-06-13"
+            ],
+            [
+              "Reference",
+              "HE-PT-1000-88214"
+            ],
+            [
+              "Location",
+              "Zurich, Switzerland"
+            ],
+            [
+              "Holder",
+              "Heraeus Precious Metals"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "insurance-valuation.pdf",
+      "name": "Insurance Valuation",
+      "kind": "Valuation",
+      "summary": "Insurance Valuation for Platinum Bar, 1 kg",
+      "body": "Insurance Valuation issued for Platinum Bar, 1 kg (AP-PT-5101), held at Zurich and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2023-06-14"
+            ],
+            [
+              "Reference",
+              "HE-PT-1000-88214"
+            ],
+            [
+              "Location",
+              "Zurich, Switzerland"
+            ],
+            [
+              "Holder",
+              "Heraeus Precious Metals"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

@@ -1,0 +1,179 @@
+{
+  "slug": "rotterdam-warehouse",
+  "reference": "AP-RE-6542",
+  "name": "Distribution Warehouse, 18,400 m2",
+  "tagline": "Grade A logistics unit near the port",
+  "category": {
+    "key": "real-estate",
+    "label": "Real Estate"
+  },
+  "assetType": {
+    "key": "industrial",
+    "label": "Industrial"
+  },
+  "description": "A grade A distribution warehouse of 18,400 square metres on the Maasvlakte, with 42 loading docks and a clear height of 12.5 metres. The unit is let on a ten-year lease to a single logistics operator with annual indexation.",
+  "manufacturer": "Maasvlakte Logistics BV",
+  "model": "Grade A Warehouse",
+  "serialNumber": "NL-RT-18400-4408",
+  "year": "2019",
+  "condition": "excellent",
+  "location": {
+    "country": "Netherlands",
+    "city": "Rotterdam"
+  },
+  "specs": [
+    {
+      "label": "Area",
+      "value": "18,400",
+      "unit": "m2"
+    },
+    {
+      "label": "Loading docks",
+      "value": "42"
+    },
+    {
+      "label": "Clear height",
+      "value": "12.5",
+      "unit": "m"
+    },
+    {
+      "label": "Lease term",
+      "value": "10",
+      "unit": "years"
+    },
+    {
+      "label": "Occupancy",
+      "value": "100",
+      "unit": "%"
+    },
+    {
+      "label": "Year built",
+      "value": "2019"
+    },
+    {
+      "label": "Certification",
+      "value": "A+++"
+    },
+    {
+      "label": "Rail siding",
+      "value": "Yes"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Rotterdam Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Rotterdam."
+  },
+  "highlights": [
+    "Area: 18,400 m2",
+    "Loading docks: 42",
+    "Clear height: 12.5 m",
+    "Lease term: 10 years"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Distribution Warehouse, 18,400 m2"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Distribution Warehouse, 18,400 m2, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "title-deed.pdf",
+      "name": "Title Deed",
+      "kind": "Certificate",
+      "summary": "Title Deed for Distribution Warehouse, 18,400 m2",
+      "body": "Title Deed issued for Distribution Warehouse, 18,400 m2 (AP-RE-6542), held at Rotterdam and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2019-06-12"
+            ],
+            [
+              "Reference",
+              "NL-RT-18400-4408"
+            ],
+            [
+              "Location",
+              "Rotterdam, Netherlands"
+            ],
+            [
+              "Holder",
+              "Maasvlakte Logistics BV"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "lease-agreement.pdf",
+      "name": "Lease Agreement",
+      "kind": "Record",
+      "summary": "Lease Agreement for Distribution Warehouse, 18,400 m2",
+      "body": "Lease Agreement issued for Distribution Warehouse, 18,400 m2 (AP-RE-6542), held at Rotterdam and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2019-06-13"
+            ],
+            [
+              "Reference",
+              "NL-RT-18400-4408"
+            ],
+            [
+              "Location",
+              "Rotterdam, Netherlands"
+            ],
+            [
+              "Holder",
+              "Maasvlakte Logistics BV"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "energy-certificate.pdf",
+      "name": "Energy Certificate",
+      "kind": "Valuation",
+      "summary": "Energy Certificate for Distribution Warehouse, 18,400 m2",
+      "body": "Energy Certificate issued for Distribution Warehouse, 18,400 m2 (AP-RE-6542), held at Rotterdam and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2019-06-14"
+            ],
+            [
+              "Reference",
+              "NL-RT-18400-4408"
+            ],
+            [
+              "Location",
+              "Rotterdam, Netherlands"
+            ],
+            [
+              "Holder",
+              "Maasvlakte Logistics BV"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

@@ -1,0 +1,179 @@
+{
+  "slug": "hpc-server-rack",
+  "reference": "AP-SRV-8531",
+  "name": "HPC Server Rack, 42U",
+  "tagline": "Liquid-cooled compute rack with 32 GPU nodes",
+  "category": {
+    "key": "technology-hardware",
+    "label": "Technology Hardware"
+  },
+  "assetType": {
+    "key": "servers",
+    "label": "Servers"
+  },
+  "description": "A fully populated 42U high-performance compute rack with 32 GPU nodes, 256 accelerators and direct liquid cooling, commissioned in 2024 in a Reykjavik data centre. The rack runs on a 400 Gb/s fabric and has recorded 99.99 percent availability since commissioning.",
+  "manufacturer": "Northbridge Compute",
+  "model": "NX-42 Liquid Rack",
+  "serialNumber": "NB-NX42-7741",
+  "year": "2024",
+  "condition": "excellent",
+  "location": {
+    "country": "Iceland",
+    "city": "Reykjavik"
+  },
+  "specs": [
+    {
+      "label": "Rack units",
+      "value": "42U"
+    },
+    {
+      "label": "Compute nodes",
+      "value": "32"
+    },
+    {
+      "label": "Accelerators",
+      "value": "256"
+    },
+    {
+      "label": "Memory",
+      "value": "51",
+      "unit": "TB"
+    },
+    {
+      "label": "Interconnect",
+      "value": "400",
+      "unit": "Gb/s"
+    },
+    {
+      "label": "Cooling",
+      "value": "Direct liquid"
+    },
+    {
+      "label": "Power draw",
+      "value": "84",
+      "unit": "kW"
+    },
+    {
+      "label": "Availability",
+      "value": "99.99",
+      "unit": "%"
+    }
+  ],
+  "inspection": {
+    "date": "2026-06-12",
+    "body": "Northbridge Field Service",
+    "result": "Pass",
+    "note": "All nodes passed burn-in; coolant loop pressure nominal; no failed accelerators since commissioning."
+  },
+  "highlights": [
+    "32 GPU nodes in a single rack",
+    "Direct liquid cooling",
+    "400 Gb/s fabric",
+    "99.99 percent availability since 2024"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Rack in the data centre cold aisle"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Structured cabling and switches at the rear"
+    }
+  ],
+  "documents": [
+    {
+      "file": "commissioning-report.pdf",
+      "name": "Commissioning report",
+      "kind": "Report",
+      "summary": "Acceptance testing at handover",
+      "body": "Every node completed a 72-hour burn-in before acceptance, with no hardware failures.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Commissioned",
+              "2024-03-19"
+            ],
+            [
+              "Burn-in",
+              "72 hours"
+            ],
+            [
+              "Nodes passed",
+              "32 of 32"
+            ],
+            [
+              "Engineer",
+              "Northbridge Field Service"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "warranty-schedule.pdf",
+      "name": "Warranty schedule",
+      "kind": "Certificate",
+      "summary": "Manufacturer warranty coverage",
+      "body": "The rack carries a five-year parts and labour warranty with four-hour response.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Start",
+              "2024-03-19"
+            ],
+            [
+              "End",
+              "2029-03-18"
+            ],
+            [
+              "Response",
+              "4 hours"
+            ],
+            [
+              "Cover",
+              "Parts and labour"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "asset-inventory.pdf",
+      "name": "Asset inventory",
+      "kind": "Record",
+      "summary": "Serialised component list",
+      "body": "The inventory lists every node, accelerator and switch installed in the rack.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Nodes",
+              "32"
+            ],
+            [
+              "Accelerators",
+              "256"
+            ],
+            [
+              "Switches",
+              "4"
+            ],
+            [
+              "Last audit",
+              "2026-01-15"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

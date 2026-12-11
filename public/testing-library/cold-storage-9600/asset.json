@@ -1,0 +1,177 @@
+{
+  "slug": "cold-storage-9600",
+  "reference": "AP-AG-1704",
+  "name": "Cold Storage Facility, 9,600 Pallets",
+  "tagline": "Blast freeze, 4,800 t capacity",
+  "category": {
+    "key": "agriculture-livestock",
+    "label": "Agriculture & Livestock"
+  },
+  "assetType": {
+    "key": "cold-storage",
+    "label": "Cold storage"
+  },
+  "description": "A cold storage facility with nine thousand six hundred pallet positions and a blast freeze line rated at four thousand eight hundred tonnes. Temperatures are monitored continuously and the site holds an IFS food safety certificate renewed in 2026.",
+  "manufacturer": "Nordfrost Kühlhaus GmbH",
+  "model": "Blast Freeze Unit",
+  "serialNumber": "DE-HH-9600-8835",
+  "year": "2018",
+  "condition": "good",
+  "location": {
+    "country": "Germany",
+    "city": "Hamburg"
+  },
+  "specs": [
+    {
+      "label": "Pallet positions",
+      "value": "9,600"
+    },
+    {
+      "label": "Capacity",
+      "value": "4,800",
+      "unit": "t"
+    },
+    {
+      "label": "Temperature",
+      "value": "-25",
+      "unit": "C"
+    },
+    {
+      "label": "Blast freeze",
+      "value": "Yes"
+    },
+    {
+      "label": "Monitoring",
+      "value": "Continuous"
+    },
+    {
+      "label": "Certification",
+      "value": "IFS"
+    },
+    {
+      "label": "Year built",
+      "value": "2018"
+    },
+    {
+      "label": "Docks",
+      "value": "14"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Hamburg Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Hamburg."
+  },
+  "highlights": [
+    "Pallet positions: 9,600",
+    "Capacity: 4,800 t",
+    "Temperature: -25 C",
+    "Blast freeze: Yes"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Cold Storage Facility, 9,600 Pallets"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Cold Storage Facility, 9,600 Pallets, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "site-certificate.pdf",
+      "name": "Site Certificate",
+      "kind": "Certificate",
+      "summary": "Site Certificate for Cold Storage Facility, 9,600 Pallets",
+      "body": "Site Certificate issued for Cold Storage Facility, 9,600 Pallets (AP-AG-1704), held at Hamburg and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2018-06-12"
+            ],
+            [
+              "Reference",
+              "DE-HH-9600-8835"
+            ],
+            [
+              "Location",
+              "Hamburg, Germany"
+            ],
+            [
+              "Holder",
+              "Nordfrost Kühlhaus GmbH"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "temperature-log.pdf",
+      "name": "Temperature Log",
+      "kind": "Record",
+      "summary": "Temperature Log for Cold Storage Facility, 9,600 Pallets",
+      "body": "Temperature Log issued for Cold Storage Facility, 9,600 Pallets (AP-AG-1704), held at Hamburg and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2018-06-13"
+            ],
+            [
+              "Reference",
+              "DE-HH-9600-8835"
+            ],
+            [
+              "Location",
+              "Hamburg, Germany"
+            ],
+            [
+              "Holder",
+              "Nordfrost Kühlhaus GmbH"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "lease-summary.pdf",
+      "name": "Lease Summary",
+      "kind": "Valuation",
+      "summary": "Lease Summary for Cold Storage Facility, 9,600 Pallets",
+      "body": "Lease Summary issued for Cold Storage Facility, 9,600 Pallets (AP-AG-1704), held at Hamburg and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2018-06-14"
+            ],
+            [
+              "Reference",
+              "DE-HH-9600-8835"
+            ],
+            [
+              "Location",
+              "Hamburg, Germany"
+            ],
+            [
+              "Holder",
+              "Nordfrost Kühlhaus GmbH"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

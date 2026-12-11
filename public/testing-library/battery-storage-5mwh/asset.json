@@ -1,0 +1,178 @@
+{
+  "slug": "battery-storage-5mwh",
+  "reference": "AP-BAT-3967",
+  "name": "Battery Storage Container, 5 MWh",
+  "tagline": "Containerised lithium storage with 2.5 MW inverter",
+  "category": {
+    "key": "energy",
+    "label": "Energy Assets"
+  },
+  "assetType": {
+    "key": "battery-storage",
+    "label": "Battery storage"
+  },
+  "description": "A containerised lithium iron phosphate battery system with 5 megawatt hours of capacity and a 2.5 megawatt inverter, commissioned in 2023 at a Hamburg industrial site. The system carries a ten-year warranty, a safety certificate and a commissioning report.",
+  "manufacturer": "VoltCore",
+  "model": "VC-5000",
+  "serialNumber": "VC-5-2023-118",
+  "year": "2023",
+  "condition": "excellent",
+  "location": {
+    "country": "Germany",
+    "city": "Hamburg"
+  },
+  "specs": [
+    {
+      "label": "Capacity",
+      "value": "5",
+      "unit": "MWh"
+    },
+    {
+      "label": "Power",
+      "value": "2.5",
+      "unit": "MW"
+    },
+    {
+      "label": "Chemistry",
+      "value": "LFP"
+    },
+    {
+      "label": "Containers",
+      "value": "2"
+    },
+    {
+      "label": "Cycle life",
+      "value": "6000"
+    },
+    {
+      "label": "Efficiency",
+      "value": "92",
+      "unit": "%"
+    },
+    {
+      "label": "Commissioned",
+      "value": "2023"
+    },
+    {
+      "label": "Warranty",
+      "value": "10 years"
+    }
+  ],
+  "inspection": {
+    "date": "2026-05-14",
+    "body": "VoltCore Service",
+    "result": "Pass",
+    "note": "State of health 97 percent; cooling and fire suppression systems tested."
+  },
+  "highlights": [
+    "5 MWh LFP battery storage",
+    "2.5 MW inverter capacity",
+    "Ten-year manufacturer warranty",
+    "97 percent state of health"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Containers on the concrete pad"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Rack modules and cabling inside"
+    }
+  ],
+  "documents": [
+    {
+      "file": "commissioning-report.pdf",
+      "name": "Commissioning report",
+      "kind": "Report",
+      "summary": "Acceptance testing of the system",
+      "body": "The system completed capacity and safety testing before handover.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Commissioned",
+              "2023-10-06"
+            ],
+            [
+              "Capacity test",
+              "Passed"
+            ],
+            [
+              "Safety test",
+              "Passed"
+            ],
+            [
+              "Engineer",
+              "VoltCore Service"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "warranty-schedule.pdf",
+      "name": "Warranty schedule",
+      "kind": "Certificate",
+      "summary": "Manufacturer warranty terms",
+      "body": "The warranty covers capacity retention and major components for ten years.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Start",
+              "2023-10-06"
+            ],
+            [
+              "End",
+              "2033-10-05"
+            ],
+            [
+              "Cover",
+              "Capacity and components"
+            ],
+            [
+              "Response",
+              "48 hours"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "safety-certificate.pdf",
+      "name": "Safety certificate",
+      "kind": "Certificate",
+      "summary": "Fire and electrical safety",
+      "body": "The installation meets fire suppression and electrical safety requirements.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2023-09-28"
+            ],
+            [
+              "Standard",
+              "IEC 62933"
+            ],
+            [
+              "Suppression",
+              "Tested"
+            ],
+            [
+              "Valid",
+              "Continuous"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

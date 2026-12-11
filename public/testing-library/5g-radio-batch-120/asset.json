@@ -1,0 +1,177 @@
+{
+  "slug": "5g-radio-batch-120",
+  "reference": "AP-TH-8122",
+  "name": "5G Radio Unit Batch, 120 Units",
+  "tagline": "Massive MIMO, band n78",
+  "category": {
+    "key": "technology-hardware",
+    "label": "Technology Hardware"
+  },
+  "assetType": {
+    "key": "telecom-equipment",
+    "label": "Telecom equipment"
+  },
+  "description": "One hundred and twenty massive MIMO 5G radio units for band n78, removed from a European rollout after a network redesign. Each unit was bench tested for output power and return loss before being packed.",
+  "manufacturer": "Ericsson",
+  "model": "AIR 6488",
+  "serialNumber": "SE-ST-120-3369",
+  "year": "2022",
+  "condition": "good",
+  "location": {
+    "country": "Sweden",
+    "city": "Stockholm"
+  },
+  "specs": [
+    {
+      "label": "Units",
+      "value": "120"
+    },
+    {
+      "label": "Band",
+      "value": "n78"
+    },
+    {
+      "label": "MIMO",
+      "value": "64T64R"
+    },
+    {
+      "label": "Power",
+      "value": "320",
+      "unit": "W"
+    },
+    {
+      "label": "Tested",
+      "value": "Yes"
+    },
+    {
+      "label": "Year",
+      "value": "2022"
+    },
+    {
+      "label": "Weight",
+      "value": "38",
+      "unit": "kg"
+    },
+    {
+      "label": "Condition",
+      "value": "Good"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Stockholm Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Stockholm."
+  },
+  "highlights": [
+    "Units: 120",
+    "Band: n78",
+    "MIMO: 64T64R",
+    "Power: 320 W"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "5G Radio Unit Batch, 120 Units"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "5G Radio Unit Batch, 120 Units, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "bench-test-report.pdf",
+      "name": "Bench Test Report",
+      "kind": "Certificate",
+      "summary": "Bench Test Report for 5G Radio Unit Batch, 120 Units",
+      "body": "Bench Test Report issued for 5G Radio Unit Batch, 120 Units (AP-TH-8122), held at Stockholm and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2022-06-12"
+            ],
+            [
+              "Reference",
+              "SE-ST-120-3369"
+            ],
+            [
+              "Location",
+              "Stockholm, Sweden"
+            ],
+            [
+              "Holder",
+              "Ericsson"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "inventory-list.pdf",
+      "name": "Inventory List",
+      "kind": "Record",
+      "summary": "Inventory List for 5G Radio Unit Batch, 120 Units",
+      "body": "Inventory List issued for 5G Radio Unit Batch, 120 Units (AP-TH-8122), held at Stockholm and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2022-06-13"
+            ],
+            [
+              "Reference",
+              "SE-ST-120-3369"
+            ],
+            [
+              "Location",
+              "Stockholm, Sweden"
+            ],
+            [
+              "Holder",
+              "Ericsson"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "return-authorisation.pdf",
+      "name": "Return Authorisation",
+      "kind": "Valuation",
+      "summary": "Return Authorisation for 5G Radio Unit Batch, 120 Units",
+      "body": "Return Authorisation issued for 5G Radio Unit Batch, 120 Units (AP-TH-8122), held at Stockholm and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2022-06-14"
+            ],
+            [
+              "Reference",
+              "SE-ST-120-3369"
+            ],
+            [
+              "Location",
+              "Stockholm, Sweden"
+            ],
+            [
+              "Holder",
+              "Ericsson"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

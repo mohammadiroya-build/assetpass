@@ -1,0 +1,178 @@
+{
+  "slug": "long-haul-tractor-unit",
+  "reference": "AP-TRK-9634",
+  "name": "Long-Haul Tractor Unit",
+  "tagline": "6x4 tractor unit with 620 hp and 410,000 km",
+  "category": {
+    "key": "vehicles",
+    "label": "Vehicles and Fleets"
+  },
+  "assetType": {
+    "key": "commercial-vehicle",
+    "label": "Commercial vehicle"
+  },
+  "description": "A 6x4 long-haul tractor unit with a 620 horsepower engine and 410,000 kilometres recorded, operated on a maintained fleet contract since 2022. The vehicle has a full service history, a current inspection report and its ownership document.",
+  "manufacturer": "Norvia Trucks",
+  "model": "NT-620 6x4",
+  "serialNumber": "NV-620-2241",
+  "year": "2022",
+  "condition": "good",
+  "location": {
+    "country": "Netherlands",
+    "city": "Rotterdam"
+  },
+  "specs": [
+    {
+      "label": "Configuration",
+      "value": "6x4"
+    },
+    {
+      "label": "Power",
+      "value": "620",
+      "unit": "hp"
+    },
+    {
+      "label": "Mileage",
+      "value": "410000",
+      "unit": "km"
+    },
+    {
+      "label": "Gearbox",
+      "value": "12-speed automated"
+    },
+    {
+      "label": "Fuel capacity",
+      "value": "1200",
+      "unit": "l"
+    },
+    {
+      "label": "Emission",
+      "value": "Euro 6"
+    },
+    {
+      "label": "Year",
+      "value": "2022"
+    },
+    {
+      "label": "Service",
+      "value": "Full history"
+    }
+  ],
+  "inspection": {
+    "date": "2026-05-08",
+    "body": "Norvia Approved Inspection",
+    "result": "Pass",
+    "note": "Brakes, tyres and fifth wheel within specification; no outstanding defects."
+  },
+  "highlights": [
+    "620 hp 6x4 tractor unit",
+    "410,000 km with full service history",
+    "Euro 6 emission standard",
+    "Current inspection passed"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Tractor unit, three-quarter front view"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Cab interior and dashboard"
+    }
+  ],
+  "documents": [
+    {
+      "file": "service-history.pdf",
+      "name": "Service history",
+      "kind": "Record",
+      "summary": "Maintained fleet service record",
+      "body": "All services were completed at the manufacturer's intervals.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Services",
+              "18"
+            ],
+            [
+              "Last service",
+              "2026-04-30"
+            ],
+            [
+              "Mileage",
+              "410000 km"
+            ],
+            [
+              "Contract",
+              "Fleet maintenance"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "inspection-report.pdf",
+      "name": "Inspection report",
+      "kind": "Report",
+      "summary": "Periodic technical inspection",
+      "body": "The vehicle passed inspection with no advisories.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Date",
+              "2026-05-08"
+            ],
+            [
+              "Result",
+              "Pass"
+            ],
+            [
+              "Advisories",
+              "None"
+            ],
+            [
+              "Valid until",
+              "2027-05-07"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "ownership-document.pdf",
+      "name": "Ownership document",
+      "kind": "Record",
+      "summary": "Registration and title",
+      "body": "The document confirms the registered keeper and chassis number.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Registered",
+              "2022-03-14"
+            ],
+            [
+              "Chassis",
+              "NV-620-2241"
+            ],
+            [
+              "Keeper",
+              "Fleet owner"
+            ],
+            [
+              "Title",
+              "Clear"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

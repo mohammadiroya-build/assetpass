@@ -1,0 +1,178 @@
+{
+  "slug": "hv-substation-220kv",
+  "reference": "AP-EN-4252",
+  "name": "HV Substation, 220 kV",
+  "tagline": "Two-transformer grid node",
+  "category": {
+    "key": "energy",
+    "label": "Energy Assets"
+  },
+  "assetType": {
+    "key": "power-grid",
+    "label": "Power grid"
+  },
+  "description": "A 220 kilovolt air-insulated substation with two 180 MVA transformers connecting a regional network to the transmission grid. Protection systems were upgraded in 2023 and the site holds a valid operating licence.",
+  "manufacturer": "Siemens Energy",
+  "model": "220 kV Air Insulated",
+  "serialNumber": "DE-BY-220-4481",
+  "year": "2012",
+  "condition": "good",
+  "location": {
+    "country": "Germany",
+    "city": "Bavaria"
+  },
+  "specs": [
+    {
+      "label": "Voltage",
+      "value": "220",
+      "unit": "kV"
+    },
+    {
+      "label": "Transformers",
+      "value": "2"
+    },
+    {
+      "label": "Rating",
+      "value": "180",
+      "unit": "MVA"
+    },
+    {
+      "label": "Bays",
+      "value": "8"
+    },
+    {
+      "label": "Protection upgrade",
+      "value": "2023"
+    },
+    {
+      "label": "Licence",
+      "value": "Valid"
+    },
+    {
+      "label": "Commissioned",
+      "value": "2012"
+    },
+    {
+      "label": "Site area",
+      "value": "1.8",
+      "unit": "ha"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Bavaria Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Bavaria."
+  },
+  "highlights": [
+    "Voltage: 220 kV",
+    "Transformers: 2",
+    "Rating: 180 MVA",
+    "Bays: 8"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "HV Substation, 220 kV"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "HV Substation, 220 kV, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "operating-licence.pdf",
+      "name": "Operating Licence",
+      "kind": "Certificate",
+      "summary": "Operating Licence for HV Substation, 220 kV",
+      "body": "Operating Licence issued for HV Substation, 220 kV (AP-EN-4252), held at Bavaria and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2012-06-12"
+            ],
+            [
+              "Reference",
+              "DE-BY-220-4481"
+            ],
+            [
+              "Location",
+              "Bavaria, Germany"
+            ],
+            [
+              "Holder",
+              "Siemens Energy"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "protection-test.pdf",
+      "name": "Protection Test",
+      "kind": "Record",
+      "summary": "Protection Test for HV Substation, 220 kV",
+      "body": "Protection Test issued for HV Substation, 220 kV (AP-EN-4252), held at Bavaria and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2012-06-13"
+            ],
+            [
+              "Reference",
+              "DE-BY-220-4481"
+            ],
+            [
+              "Location",
+              "Bavaria, Germany"
+            ],
+            [
+              "Holder",
+              "Siemens Energy"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "single-line-diagram.pdf",
+      "name": "Single Line Diagram",
+      "kind": "Valuation",
+      "summary": "Single Line Diagram for HV Substation, 220 kV",
+      "body": "Single Line Diagram issued for HV Substation, 220 kV (AP-EN-4252), held at Bavaria and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2012-06-14"
+            ],
+            [
+              "Reference",
+              "DE-BY-220-4481"
+            ],
+            [
+              "Location",
+              "Bavaria, Germany"
+            ],
+            [
+              "Holder",
+              "Siemens Energy"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

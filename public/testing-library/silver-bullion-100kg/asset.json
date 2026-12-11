@@ -1,0 +1,178 @@
+{
+  "slug": "silver-bullion-100kg",
+  "reference": "AP-AG-6301",
+  "name": "Silver Bullion, 100 kg Lot",
+  "tagline": "Five 20 kg cast bars with matching assay certificates",
+  "category": {
+    "key": "precious-metals-commodities",
+    "label": "Precious Metals & Commodities"
+  },
+  "assetType": {
+    "key": "silver",
+    "label": "Silver"
+  },
+  "description": "A lot of five cast silver bars of 20 kilograms each, produced by Rhein Metall in 2022 and held in allocated storage in Zug. Every bar carries a stamped serial and refiner mark, and the lot is supported by five assay certificates, a storage receipt and a current insurance valuation.",
+  "manufacturer": "Rhein Metall AG",
+  "model": "Cast Bar 20 kg",
+  "serialNumber": "RM-AG-20-4417",
+  "year": "2022",
+  "condition": "excellent",
+  "location": {
+    "country": "Switzerland",
+    "city": "Zug"
+  },
+  "specs": [
+    {
+      "label": "Total weight",
+      "value": "100",
+      "unit": "kg"
+    },
+    {
+      "label": "Bars",
+      "value": "5"
+    },
+    {
+      "label": "Purity",
+      "value": "999.0",
+      "unit": "‰"
+    },
+    {
+      "label": "Bar weight",
+      "value": "20",
+      "unit": "kg"
+    },
+    {
+      "label": "Refiner mark",
+      "value": "RM"
+    },
+    {
+      "label": "Assay method",
+      "value": "Fire assay"
+    },
+    {
+      "label": "Storage",
+      "value": "Allocated"
+    },
+    {
+      "label": "Certificates",
+      "value": "5"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-02",
+    "body": "Zug Assay Laboratory",
+    "result": "Pass",
+    "note": "Weights and purity within tolerance; stamps legible and surfaces free of damage."
+  },
+  "highlights": [
+    "Five 20 kg cast bars, 999.0 fine",
+    "Matching assay certificate for each bar",
+    "Allocated storage in Zug",
+    "Current insurance valuation on file"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Stacked bars, refiner marks visible"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Stamped serial and refiner mark"
+    }
+  ],
+  "documents": [
+    {
+      "file": "assay-certificate.pdf",
+      "name": "Assay certificate",
+      "kind": "Certificate",
+      "summary": "Purity and weight for the five bars",
+      "body": "The laboratory confirms 999.0 fine silver for each bar in the lot.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2022-04-18"
+            ],
+            [
+              "Bars",
+              "5"
+            ],
+            [
+              "Purity",
+              "999.0"
+            ],
+            [
+              "Method",
+              "Fire assay"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "storage-receipt.pdf",
+      "name": "Storage receipt",
+      "kind": "Record",
+      "summary": "Allocated storage confirmation",
+      "body": "The lot is held in allocated storage in Zug under the stated reference.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Receipt",
+              "ZUG-4417"
+            ],
+            [
+              "Location",
+              "Zug"
+            ],
+            [
+              "Bars",
+              "5"
+            ],
+            [
+              "Holder",
+              "Allocated"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "insurance-valuation.pdf",
+      "name": "Insurance valuation",
+      "kind": "Valuation",
+      "summary": "Replacement valuation for the lot",
+      "body": "The valuation reflects spot metal value plus fabrication and storage costs.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Valuation date",
+              "2026-03-11"
+            ],
+            [
+              "Value",
+              "USD 118400"
+            ],
+            [
+              "Valuer",
+              "Helvetia Metals"
+            ],
+            [
+              "Valid until",
+              "2027-03-10"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

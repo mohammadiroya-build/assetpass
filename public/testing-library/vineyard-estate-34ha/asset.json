@@ -1,0 +1,179 @@
+{
+  "slug": "vineyard-estate-34ha",
+  "reference": "AP-AGR-2856",
+  "name": "Vineyard Estate, 34 ha",
+  "tagline": "Irrigated vineyard with a stone winery",
+  "category": {
+    "key": "agriculture-livestock",
+    "label": "Agriculture & Livestock"
+  },
+  "assetType": {
+    "key": "farmland",
+    "label": "Farmland"
+  },
+  "description": "A 34 hectare vineyard estate in the Douro region with 28 hectares planted to Touriga and Tinta varieties, a 900 square metre stone winery and drip irrigation with recorded water rights. Soil analysis and harvest records are held for the last five seasons.",
+  "manufacturer": "Quinta do Vale",
+  "model": "34 ha estate",
+  "serialNumber": "QV-34-2016",
+  "year": "2016",
+  "condition": "good",
+  "location": {
+    "country": "Portugal",
+    "city": "Douro"
+  },
+  "specs": [
+    {
+      "label": "Total area",
+      "value": "34",
+      "unit": "ha"
+    },
+    {
+      "label": "Planted area",
+      "value": "28",
+      "unit": "ha"
+    },
+    {
+      "label": "Varieties",
+      "value": "Touriga, Tinta"
+    },
+    {
+      "label": "Winery",
+      "value": "900",
+      "unit": "m²"
+    },
+    {
+      "label": "Irrigation",
+      "value": "Drip"
+    },
+    {
+      "label": "Yield",
+      "value": "6.2",
+      "unit": "t/ha"
+    },
+    {
+      "label": "Water rights",
+      "value": "Recorded"
+    },
+    {
+      "label": "Certification",
+      "value": "Integrated production"
+    }
+  ],
+  "inspection": {
+    "date": "2026-07-18",
+    "body": "Agro Douro Survey",
+    "result": "Pass",
+    "note": "Vines healthy with no signs of disease; irrigation and winery equipment operational."
+  },
+  "highlights": [
+    "34 hectares with 28 planted",
+    "Stone winery of 900 square metres",
+    "Recorded water rights",
+    "Five seasons of harvest records"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Vine rows and estate buildings"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Grape clusters on the vine"
+    }
+  ],
+  "documents": [
+    {
+      "file": "land-registry.pdf",
+      "name": "Land registry",
+      "kind": "Record",
+      "summary": "Registered ownership of the estate",
+      "body": "The registry confirms the estate boundaries and ownership.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Registered",
+              "2016-03-08"
+            ],
+            [
+              "Area",
+              "34 ha"
+            ],
+            [
+              "Encumbrances",
+              "None"
+            ],
+            [
+              "Registry",
+              "Douro"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "soil-analysis.pdf",
+      "name": "Soil analysis",
+      "kind": "Report",
+      "summary": "Soil and irrigation assessment",
+      "body": "The analysis confirms suitable pH and organic matter for the planted varieties.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Sampled",
+              "2026-02-10"
+            ],
+            [
+              "pH",
+              "6.4"
+            ],
+            [
+              "Organic matter",
+              "2.8 %"
+            ],
+            [
+              "Irrigation",
+              "Adequate"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "harvest-record.pdf",
+      "name": "Harvest record",
+      "kind": "Record",
+      "summary": "Recent harvest volumes",
+      "body": "Harvest records for the last five seasons are held by the estate.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Seasons",
+              "5"
+            ],
+            [
+              "Last harvest",
+              "2025-09"
+            ],
+            [
+              "Yield",
+              "6.2 t/ha"
+            ],
+            [
+              "Quality",
+              "Good"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

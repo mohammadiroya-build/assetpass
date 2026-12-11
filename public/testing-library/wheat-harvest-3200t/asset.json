@@ -1,0 +1,178 @@
+{
+  "slug": "wheat-harvest-3200t",
+  "reference": "AP-AG-8982",
+  "name": "Wheat Harvest, 3,200 t",
+  "tagline": "Milling grade, stored on farm",
+  "category": {
+    "key": "agriculture-livestock",
+    "label": "Agriculture & Livestock"
+  },
+  "assetType": {
+    "key": "crops",
+    "label": "Crops"
+  },
+  "description": "Three thousand two hundred tonnes of milling grade wheat harvested this season and stored in two on-farm silos with aeration. Protein averages 12.6 percent and moisture is held below 13 percent, with a sampling report from an independent surveyor.",
+  "manufacturer": "Danube Grain Cooperative",
+  "model": "Milling Wheat",
+  "serialNumber": "RO-TM-3200-7744",
+  "year": "2026",
+  "condition": "excellent",
+  "location": {
+    "country": "Romania",
+    "city": "Timis"
+  },
+  "specs": [
+    {
+      "label": "Volume",
+      "value": "3,200",
+      "unit": "t"
+    },
+    {
+      "label": "Grade",
+      "value": "Milling"
+    },
+    {
+      "label": "Protein",
+      "value": "12.6",
+      "unit": "%"
+    },
+    {
+      "label": "Moisture",
+      "value": "12.8",
+      "unit": "%"
+    },
+    {
+      "label": "Silos",
+      "value": "2"
+    },
+    {
+      "label": "Aeration",
+      "value": "Yes"
+    },
+    {
+      "label": "Harvest",
+      "value": "2026"
+    },
+    {
+      "label": "Survey",
+      "value": "Independent"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Timis Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Timis."
+  },
+  "highlights": [
+    "Volume: 3,200 t",
+    "Grade: Milling",
+    "Protein: 12.6 %",
+    "Moisture: 12.8 %"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Wheat Harvest, 3,200 t"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Wheat Harvest, 3,200 t, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "quality-certificate.pdf",
+      "name": "Quality Certificate",
+      "kind": "Certificate",
+      "summary": "Quality Certificate for Wheat Harvest, 3,200 t",
+      "body": "Quality Certificate issued for Wheat Harvest, 3,200 t (AP-AG-8982), held at Timis and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2026-06-12"
+            ],
+            [
+              "Reference",
+              "RO-TM-3200-7744"
+            ],
+            [
+              "Location",
+              "Timis, Romania"
+            ],
+            [
+              "Holder",
+              "Danube Grain Cooperative"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "storage-record.pdf",
+      "name": "Storage Record",
+      "kind": "Record",
+      "summary": "Storage Record for Wheat Harvest, 3,200 t",
+      "body": "Storage Record issued for Wheat Harvest, 3,200 t (AP-AG-8982), held at Timis and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2026-06-13"
+            ],
+            [
+              "Reference",
+              "RO-TM-3200-7744"
+            ],
+            [
+              "Location",
+              "Timis, Romania"
+            ],
+            [
+              "Holder",
+              "Danube Grain Cooperative"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "surveyor-report.pdf",
+      "name": "Surveyor Report",
+      "kind": "Valuation",
+      "summary": "Surveyor Report for Wheat Harvest, 3,200 t",
+      "body": "Surveyor Report issued for Wheat Harvest, 3,200 t (AP-AG-8982), held at Timis and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2026-06-14"
+            ],
+            [
+              "Reference",
+              "RO-TM-3200-7744"
+            ],
+            [
+              "Location",
+              "Timis, Romania"
+            ],
+            [
+              "Holder",
+              "Danube Grain Cooperative"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

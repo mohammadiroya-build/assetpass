@@ -1,0 +1,16 @@
+{
+ "compilerVersion": "v0.8.24+commit.e11b9ed9",
+ "evmVersion": "shanghai",
+ "optimizer": {
+  "enabled": true,
+  "runs": 200
+ },
+ "viaIR": true,
+ "metadataBytecodeHash": "ipfs",
+ "contracts": {
+  "AssetRegistry": "contracts/AssetRegistry.sol:AssetRegistry",
+  "AssetPassport": "contracts/AssetPassport.sol:AssetPassport",
+  "AssetMarketplace": "contracts/AssetMarketplace.sol:AssetMarketplace",
+  "AssetInsurance": "contracts/AssetInsurance.sol:AssetInsurance"
+ }
+}

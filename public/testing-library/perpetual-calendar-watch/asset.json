@@ -1,0 +1,176 @@
+{
+  "slug": "perpetual-calendar-watch",
+  "reference": "AP-JWL-9452",
+  "name": "Perpetual Calendar Watch, 2019",
+  "tagline": "Rose gold, full set",
+  "category": {
+    "key": "watches-jewellery",
+    "label": "Watches & Jewellery"
+  },
+  "assetType": {
+    "key": "watches",
+    "label": "Watches"
+  },
+  "description": "A rose gold perpetual calendar wristwatch from 2019, sold as a full set with box, certificate and service booklet. The watch was serviced by the maker in 2024 and keeps time within two seconds a day.",
+  "manufacturer": "Audemars Piguet",
+  "model": "Royal Oak Perpetual",
+  "serialNumber": "CH-BN-2019-6692",
+  "year": "2019",
+  "condition": "excellent",
+  "location": {
+    "country": "Switzerland",
+    "city": "Bern"
+  },
+  "specs": [
+    {
+      "label": "Case",
+      "value": "41",
+      "unit": "mm"
+    },
+    {
+      "label": "Metal",
+      "value": "Rose gold"
+    },
+    {
+      "label": "Movement",
+      "value": "Automatic"
+    },
+    {
+      "label": "Complication",
+      "value": "Perpetual calendar"
+    },
+    {
+      "label": "Year",
+      "value": "2019"
+    },
+    {
+      "label": "Serviced",
+      "value": "2024"
+    },
+    {
+      "label": "Box",
+      "value": "Yes"
+    },
+    {
+      "label": "Certificate",
+      "value": "Yes"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Bern Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Bern."
+  },
+  "highlights": [
+    "Case: 41 mm",
+    "Metal: Rose gold",
+    "Movement: Automatic",
+    "Complication: Perpetual calendar"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Perpetual Calendar Watch, 2019"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Perpetual Calendar Watch, 2019, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "manufacturer-certificate.pdf",
+      "name": "Manufacturer Certificate",
+      "kind": "Certificate",
+      "summary": "Manufacturer Certificate for Perpetual Calendar Watch, 2019",
+      "body": "Manufacturer Certificate issued for Perpetual Calendar Watch, 2019 (AP-JWL-9452), held at Bern and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2019-06-12"
+            ],
+            [
+              "Reference",
+              "CH-BN-2019-6692"
+            ],
+            [
+              "Location",
+              "Bern, Switzerland"
+            ],
+            [
+              "Holder",
+              "Audemars Piguet"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "service-invoice.pdf",
+      "name": "Service Invoice",
+      "kind": "Record",
+      "summary": "Service Invoice for Perpetual Calendar Watch, 2019",
+      "body": "Service Invoice issued for Perpetual Calendar Watch, 2019 (AP-JWL-9452), held at Bern and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2019-06-13"
+            ],
+            [
+              "Reference",
+              "CH-BN-2019-6692"
+            ],
+            [
+              "Location",
+              "Bern, Switzerland"
+            ],
+            [
+              "Holder",
+              "Audemars Piguet"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "valuation.pdf",
+      "name": "Valuation",
+      "kind": "Valuation",
+      "summary": "Valuation for Perpetual Calendar Watch, 2019",
+      "body": "Valuation issued for Perpetual Calendar Watch, 2019 (AP-JWL-9452), held at Bern and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2019-06-14"
+            ],
+            [
+              "Reference",
+              "CH-BN-2019-6692"
+            ],
+            [
+              "Location",
+              "Bern, Switzerland"
+            ],
+            [
+              "Holder",
+              "Audemars Piguet"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

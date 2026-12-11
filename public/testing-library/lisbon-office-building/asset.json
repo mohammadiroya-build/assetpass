@@ -1,0 +1,178 @@
+{
+  "slug": "lisbon-office-building",
+  "reference": "AP-RE-6431",
+  "name": "Office Building, Lisbon Baixa",
+  "tagline": "Six floors, 4,120 m2, fully let",
+  "category": {
+    "key": "real-estate",
+    "label": "Real Estate"
+  },
+  "assetType": {
+    "key": "commercial",
+    "label": "Commercial"
+  },
+  "description": "A six-storey Pombaline office building in the Baixa district of Lisbon, fully let to four tenants on leases averaging 4.2 years remaining. The building was seismically reinforced in 2016 and retains its original stone facade and timber stair.",
+  "manufacturer": "Baixa Patrimonio SA",
+  "model": "Pombaline Office Block",
+  "serialNumber": "PT-LX-4120-2291",
+  "year": "1902",
+  "condition": "good",
+  "location": {
+    "country": "Portugal",
+    "city": "Lisbon"
+  },
+  "specs": [
+    {
+      "label": "Lettable area",
+      "value": "4,120",
+      "unit": "m2"
+    },
+    {
+      "label": "Floors",
+      "value": "6"
+    },
+    {
+      "label": "Occupancy",
+      "value": "100",
+      "unit": "%"
+    },
+    {
+      "label": "Tenants",
+      "value": "4"
+    },
+    {
+      "label": "Lease term",
+      "value": "4.2",
+      "unit": "years"
+    },
+    {
+      "label": "Year built",
+      "value": "1902"
+    },
+    {
+      "label": "Reinforced",
+      "value": "2016"
+    },
+    {
+      "label": "Certification",
+      "value": "B"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Lisbon Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Lisbon."
+  },
+  "highlights": [
+    "Lettable area: 4,120 m2",
+    "Floors: 6",
+    "Occupancy: 100 %",
+    "Tenants: 4"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Office Building, Lisbon Baixa"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Office Building, Lisbon Baixa, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "title-deed.pdf",
+      "name": "Title Deed",
+      "kind": "Certificate",
+      "summary": "Title Deed for Office Building, Lisbon Baixa",
+      "body": "Title Deed issued for Office Building, Lisbon Baixa (AP-RE-6431), held at Lisbon and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "1902-06-12"
+            ],
+            [
+              "Reference",
+              "PT-LX-4120-2291"
+            ],
+            [
+              "Location",
+              "Lisbon, Portugal"
+            ],
+            [
+              "Holder",
+              "Baixa Patrimonio SA"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "lease-schedule.pdf",
+      "name": "Lease Schedule",
+      "kind": "Record",
+      "summary": "Lease Schedule for Office Building, Lisbon Baixa",
+      "body": "Lease Schedule issued for Office Building, Lisbon Baixa (AP-RE-6431), held at Lisbon and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "1902-06-13"
+            ],
+            [
+              "Reference",
+              "PT-LX-4120-2291"
+            ],
+            [
+              "Location",
+              "Lisbon, Portugal"
+            ],
+            [
+              "Holder",
+              "Baixa Patrimonio SA"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "structural-survey.pdf",
+      "name": "Structural Survey",
+      "kind": "Valuation",
+      "summary": "Structural Survey for Office Building, Lisbon Baixa",
+      "body": "Structural Survey issued for Office Building, Lisbon Baixa (AP-RE-6431), held at Lisbon and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "1902-06-14"
+            ],
+            [
+              "Reference",
+              "PT-LX-4120-2291"
+            ],
+            [
+              "Location",
+              "Lisbon, Portugal"
+            ],
+            [
+              "Holder",
+              "Baixa Patrimonio SA"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

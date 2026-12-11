@@ -1,0 +1,181 @@
+{
+  "slug": "diamond-riviere-necklace",
+  "reference": "AP-JWL-4102",
+  "name": "Diamond Rivière Necklace, 18.40 ct",
+  "tagline": "Graduated brilliant-cut diamonds set in a platinum rivière",
+  "category": {
+    "key": "watches-jewellery",
+    "label": "Watches & Jewellery"
+  },
+  "assetType": {
+    "key": "jewellery",
+    "label": "Jewellery"
+  },
+  "description": "A graduated rivière necklace set with 142 brilliant-cut diamonds totalling 18.40 carats, mounted in platinum. The stones graduate from 0.42 carats at the centre to 0.06 carats at the clasp and were matched for colour and clarity when the piece was commissioned in 2019. The necklace retains its original GIA grading report and a full insurance valuation.",
+  "manufacturer": "Maison Vallière",
+  "model": "Rivière 184",
+  "serialNumber": "MV-RIV-18402",
+  "year": "2019",
+  "condition": "excellent",
+  "location": {
+    "country": "France",
+    "city": "Paris"
+  },
+  "specs": [
+    {
+      "label": "Total diamond weight",
+      "value": "18.40",
+      "unit": "ct"
+    },
+    {
+      "label": "Diamonds",
+      "value": "142"
+    },
+    {
+      "label": "Colour range",
+      "value": "D to F"
+    },
+    {
+      "label": "Clarity range",
+      "value": "VVS1 to VS2"
+    },
+    {
+      "label": "Metal",
+      "value": "Platinum 950"
+    },
+    {
+      "label": "Length",
+      "value": "42",
+      "unit": "cm"
+    },
+    {
+      "label": "Setting",
+      "value": "Four-claw"
+    },
+    {
+      "label": "Grading report",
+      "value": "GIA 2184 4102"
+    }
+  ],
+  "inspection": {
+    "date": "2026-08-21",
+    "body": "Vallière Atelier",
+    "result": "Pass",
+    "note": "All stones secure in their settings, clasp engages cleanly, platinum shows only light wear."
+  },
+  "highlights": [
+    "18.40 carats of graduated brilliant-cut diamonds",
+    "Original GIA grading report retained",
+    "Platinum 950 mount, four-claw settings",
+    "Commissioned in Paris in 2019"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Necklace laid open, full graduated line"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Clasp and diamond settings in detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "gia-report.pdf",
+      "name": "GIA grading report",
+      "kind": "Certificate",
+      "summary": "Colour, clarity and carat weight for the principal stones",
+      "body": "The report lists the 142 diamonds by weight band and confirms the colour and clarity ranges stated in the record.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Report number",
+              "2184 4102"
+            ],
+            [
+              "Issued",
+              "2019-06-14"
+            ],
+            [
+              "Stones graded",
+              "142"
+            ],
+            [
+              "Colour",
+              "D to F"
+            ],
+            [
+              "Clarity",
+              "VVS1 to VS2"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "insurance-valuation.pdf",
+      "name": "Insurance valuation",
+      "kind": "Valuation",
+      "summary": "Replacement valuation prepared for insurance",
+      "body": "The valuation reflects current replacement cost for an equivalent necklace and is renewed annually.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Valuation date",
+              "2026-03-02"
+            ],
+            [
+              "Replacement value",
+              "EUR 412000"
+            ],
+            [
+              "Valuer",
+              "Cabinet Rouvier"
+            ],
+            [
+              "Valid until",
+              "2027-03-01"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "provenance-note.pdf",
+      "name": "Provenance note",
+      "kind": "Record",
+      "summary": "Commission and ownership history",
+      "body": "The necklace was commissioned directly from Maison Vallière in 2019 and has had a single private owner since.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Commissioned",
+              "2019-02-11"
+            ],
+            [
+              "Delivered",
+              "2019-09-05"
+            ],
+            [
+              "Owners",
+              "1"
+            ],
+            [
+              "Servicing",
+              "Annual check"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

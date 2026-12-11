@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-10T10:30:00.000Z",
+  "project": "AssetPass",
+  "networks": [
+    {
+      "key": "litvm-testnet",
+      "name": "LitVM LiteForge Testnet",
+      "chainId": 4441,
+      "rpcUrl": "https://rpc.testnet.liteforge.zeeve.net/",
+      "explorerUrl": "https://explorer.testnet.liteforge.zeeve.net",
+      "explorerApiUrl": "https://explorer.testnet.liteforge.zeeve.net/api",
+      "faucetUrl": "https://faucet.testnet.liteforge.zeeve.net/",
+      "nativeCurrency": {
+        "name": "zkLTC",
+        "symbol": "zkLTC",
+        "decimals": 18
+      },
+      "enabled": true,
+      "isDefault": true,
+      "environment": "testnet",
+      "status": "deployed",
+      "verificationStatus": "verified",
+      "deployer": "0x7a5d72d2B9aA5345802511c4C49EEc8E86826192",
+      "deployedAt": "2026-12-10T10:03:37.000Z",
+      "deployment": {
+        "compilerVersion": "0.8.24",
+        "solcVersion": "0.8.24",
+        "solidityVersion": "0.8.24",
+        "optimizer": true,
+        "optimizerRuns": 200,
+        "evmVersion": "shanghai",
+        "contractSize": 43541,
+        "blockNumber": 79808725,
+        "metadataBytecodeHash": "ipfs"
+      },
+      "contracts": {
+        "AssetRegistry": {
+          "address": "0xD2898B87667AD0eF7efea08F4b00C544BFE739e0",
+          "verified": true,
+          "fullyVerified": true,
+          "contractSize": 16688,
+          "txHash": "0x42ee1757476457ece02a32356980069269535279f8d17ae63d669dfa358e0661",
+          "blockNumber": 79808725,
+          "explorerUrl": "https://explorer.testnet.liteforge.zeeve.net/address/0xD2898B87667AD0eF7efea08F4b00C544BFE739e0"
+        },
+        "AssetPassport": {
+          "address": "0x0dc494EA5e526d2d7F4503580Cd3F6c65a0B1999",
+          "verified": true,
+          "fullyVerified": true,
+          "contractSize": 6716,
+          "txHash": "0xb48db7644c321a440db6eb8d272982a243fee9d280eb49ba211563f0c7d350ae",
+          "blockNumber": 79808854,
+          "explorerUrl": "https://explorer.testnet.liteforge.zeeve.net/address/0x0dc494EA5e526d2d7F4503580Cd3F6c65a0B1999"
+        },
+        "AssetMarketplace": {
+          "address": "0x13d3f9a5c1Bf513548e37129C0Cb24720a10D14f",
+          "verified": true,
+          "fullyVerified": true,
+          "contractSize": 6848,
+          "txHash": "0x4ef6994d795b3567971b21d1b0dba33a6160cf7be19b6a5867ce02cb9583d6fd",
+          "blockNumber": 79808911,
+          "explorerUrl": "https://explorer.testnet.liteforge.zeeve.net/address/0x13d3f9a5c1Bf513548e37129C0Cb24720a10D14f"
+        },
+        "AssetInsurance": {
+          "address": "0x3d102a78184EB394B0c28F96a3AF6EfC253704A0",
+          "verified": true,
+          "fullyVerified": true,
+          "contractSize": 13289,
+          "txHash": "0xbad9cd40e57c4cd5495f6715c0ee84211b09e9a060ca5d8e16962ac9de20ea69",
+          "blockNumber": 79808974,
+          "explorerUrl": "https://explorer.testnet.liteforge.zeeve.net/address/0x3d102a78184EB394B0c28F96a3AF6EfC253704A0"
+        }
+      },
+      "transactions": [
+        {
+          "hash": "0x42ee1757476457ece02a32356980069269535279f8d17ae63d669dfa358e0661",
+          "label": "AssetRegistry deployment",
+          "blockNumber": 79808725
+        },
+        {
+          "hash": "0xb48db7644c321a440db6eb8d272982a243fee9d280eb49ba211563f0c7d350ae",
+          "label": "AssetPassport deployment",
+          "blockNumber": 79808854
+        },
+        {
+          "hash": "0x4ef6994d795b3567971b21d1b0dba33a6160cf7be19b6a5867ce02cb9583d6fd",
+          "label": "AssetMarketplace deployment",
+          "blockNumber": 79808911
+        },
+        {
+          "hash": "0xbad9cd40e57c4cd5495f6715c0ee84211b09e9a060ca5d8e16962ac9de20ea69",
+          "label": "AssetInsurance deployment",
+          "blockNumber": 79808974
+        },
+        {
+          "hash": "0xb997452d51c6462fe339c42d74d8551aa5e5281c8059dd60cb310dfe8e6b6a3d",
+          "label": "registry.setPassport",
+          "blockNumber": 79809135
+        },
+        {
+          "hash": "0xef7244cb46950f5f9f9ac8e175553a15ed2e86050a9205c24fb3a38bb20293fa",
+          "label": "registry.setMarketplace",
+          "blockNumber": 79809216
+        },
+        {
+          "hash": "0xc9f93f88444486a08ccdc4170db52134d228fd0bdb0df62f68c01bffa473b614",
+          "label": "passport.grantRole(MINTER_ROLE, registry)",
+          "blockNumber": 79809274
+        },
+        {
+          "hash": "0xc0be778aec796e0cdbdf45ffb1b24b406854470ddd6d245d8c73758ee4313ea5",
+          "label": "marketplace.setFee(250)",
+          "blockNumber": 79811755
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-12-10T10:04:39.000Z",
+          "action": "Contracts deployed and wired",
+          "detail": "deployer: 0x7a5d72d2B9aA5345802511c4C49EEc8E86826192 \u00b7 fee 250 bps \u00b7 8 categories \u00b7 24 asset types",
+          "actor": "0x7a5d72d2B9aA5345802511c4C49EEc8E86826192"
+        },
+        {
+          "at": "2026-12-10T10:26:14.000Z",
+          "action": "Source verification completed",
+          "detail": "All four contracts matched fully against solc 0.8.24 with ipfs metadata hash",
+          "actor": "0x7a5d72d2B9aA5345802511c4C49EEc8E86826192"
+        }
+      ],
+      "metadataBytecodeHash": "ipfs"
+    },
+    {
+      "key": "sepolia",
+      "name": "Ethereum Sepolia Testnet",
+      "chainId": 11155111,
+      "rpcUrl": "https://ethereum-sepolia-rpc.publicnode.com",
+      "explorerUrl": "https://sepolia.etherscan.io",
+      "explorerApiUrl": "https://api-sepolia.etherscan.io/api",
+      "faucetUrl": "https://sepoliafaucet.com",
+      "nativeCurrency": {
+        "name": "Sepolia Ether",
+        "symbol": "ETH",
+        "decimals": 18
+      },
+      "enabled": false,
+      "isDefault": false,
+      "environment": "testnet",
+      "status": "pending",
+      "verificationStatus": "unverified",
+      "deployer": "",
+      "deployedAt": null,
+      "deployment": {
+        "compilerVersion": "0.8.24",
+        "solcVersion": "0.8.24",
+        "solidityVersion": "0.8.24",
+        "optimizer": true,
+        "optimizerRuns": 200,
+        "evmVersion": "shanghai",
+        "contractSize": 0,
+        "blockNumber": 0
+      },
+      "contracts": {},
+      "transactions": [],
+      "history": []
+    },
+    {
+      "key": "base-sepolia",
+      "name": "Base Sepolia Testnet",
+      "chainId": 84532,
+      "rpcUrl": "https://sepolia.base.org",
+      "explorerUrl": "https://sepolia.basescan.org",
+      "explorerApiUrl": "https://api-sepolia.basescan.org/api",
+      "faucetUrl": "https://portal.cdp.coinbase.com/products/faucet",
+      "nativeCurrency": {
+        "name": "Base Sepolia Ether",
+        "symbol": "ETH",
+        "decimals": 18
+      },
+      "enabled": false,
+      "isDefault": false,
+      "environment": "testnet",
+      "status": "pending",
+      "verificationStatus": "unverified",
+      "deployer": "",
+      "deployedAt": null,
+      "deployment": {
+        "compilerVersion": "0.8.24",
+        "solcVersion": "0.8.24",
+        "solidityVersion": "0.8.24",
+        "optimizer": true,
+        "optimizerRuns": 200,
+        "evmVersion": "shanghai",
+        "contractSize": 0,
+        "blockNumber": 0
+      },
+      "contracts": {},
+      "transactions": [],
+      "history": []
+    }
+  ],
+  "storage": {
+    "uploadBase": "https://assetpass.zenith-daily-runner.workers.dev",
+    "gatewayBase": "",
+    "fallbackUploadBases": [],
+    "proxyTemplate": "",
+    "note": "Set uploadBase to a custom domain or list mirrors in fallbackUploadBases. proxyTemplate accepts {url} and is only needed where worker hostnames are filtered."
+  }
+}

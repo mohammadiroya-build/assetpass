@@ -1,0 +1,176 @@
+{
+  "slug": "city-bus-fleet-22",
+  "reference": "AP-VE-5351",
+  "name": "City Bus Fleet, 22 Vehicles",
+  "tagline": "Euro VI, 2019 delivery",
+  "category": {
+    "key": "vehicles",
+    "label": "Vehicles and Fleets"
+  },
+  "assetType": {
+    "key": "passenger-fleet",
+    "label": "Passenger fleet"
+  },
+  "description": "A fleet of twenty-two twelve-metre city buses delivered in 2019 to Euro VI standard, with low-floor access and two wheelchair bays each. The vehicles have covered an average of 310,000 kilometres and are sold with full maintenance histories.",
+  "manufacturer": "MAN Truck & Bus",
+  "model": "Lion's City 12",
+  "serialNumber": "DE-MU-22-5592",
+  "year": "2019",
+  "condition": "good",
+  "location": {
+    "country": "Germany",
+    "city": "Munich"
+  },
+  "specs": [
+    {
+      "label": "Vehicles",
+      "value": "22"
+    },
+    {
+      "label": "Length",
+      "value": "12",
+      "unit": "m"
+    },
+    {
+      "label": "Standard",
+      "value": "Euro VI"
+    },
+    {
+      "label": "Average km",
+      "value": "310,000"
+    },
+    {
+      "label": "Seats",
+      "value": "32"
+    },
+    {
+      "label": "Wheelchair bays",
+      "value": "2"
+    },
+    {
+      "label": "Year",
+      "value": "2019"
+    },
+    {
+      "label": "Service history",
+      "value": "Full"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Munich Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Munich."
+  },
+  "highlights": [
+    "Vehicles: 22",
+    "Length: 12 m",
+    "Standard: Euro VI",
+    "Average km: 310,000"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "City Bus Fleet, 22 Vehicles"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "City Bus Fleet, 22 Vehicles, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "fleet-register.pdf",
+      "name": "Fleet Register",
+      "kind": "Certificate",
+      "summary": "Fleet Register for City Bus Fleet, 22 Vehicles",
+      "body": "Fleet Register issued for City Bus Fleet, 22 Vehicles (AP-VE-5351), held at Munich and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2019-06-12"
+            ],
+            [
+              "Reference",
+              "DE-MU-22-5592"
+            ],
+            [
+              "Location",
+              "Munich, Germany"
+            ],
+            [
+              "Holder",
+              "MAN Truck & Bus"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "maintenance-history.pdf",
+      "name": "Maintenance History",
+      "kind": "Record",
+      "summary": "Maintenance History for City Bus Fleet, 22 Vehicles",
+      "body": "Maintenance History issued for City Bus Fleet, 22 Vehicles (AP-VE-5351), held at Munich and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2019-06-13"
+            ],
+            [
+              "Reference",
+              "DE-MU-22-5592"
+            ],
+            [
+              "Location",
+              "Munich, Germany"
+            ],
+            [
+              "Holder",
+              "MAN Truck & Bus"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "emissions-certificate.pdf",
+      "name": "Emissions Certificate",
+      "kind": "Valuation",
+      "summary": "Emissions Certificate for City Bus Fleet, 22 Vehicles",
+      "body": "Emissions Certificate issued for City Bus Fleet, 22 Vehicles (AP-VE-5351), held at Munich and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2019-06-14"
+            ],
+            [
+              "Reference",
+              "DE-MU-22-5592"
+            ],
+            [
+              "Location",
+              "Munich, Germany"
+            ],
+            [
+              "Holder",
+              "MAN Truck & Bus"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

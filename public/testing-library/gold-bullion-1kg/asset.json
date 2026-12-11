@@ -1,0 +1,195 @@
+{
+  "slug": "gold-bullion-1kg",
+  "reference": "AP-AU-1002",
+  "name": "1 kg Fine Gold Bullion Bar",
+  "tagline": "Cast 999.9 fine gold with an unbroken assay and custody record",
+  "category": {
+    "key": "precious-metals-commodities",
+    "label": "Precious Metals & Commodities"
+  },
+  "assetType": {
+    "key": "gold",
+    "label": "Gold"
+  },
+  "description": "A single cast bar of 999.9 fine gold produced by Alpine Refining in November 2023 and held in allocated storage since. The bar keeps its original sealed assay card, and every transfer of physical custody is documented, so the weight, fineness and holder history can be reconciled without opening the packaging",
+  "manufacturer": "Alpine Refining AG",
+  "model": "Cast Bar 1000 g",
+  "serialNumber": "ALP-AU-2417",
+  "year": "2023",
+  "condition": "excellent",
+  "location": {
+    "country": "Switzerland",
+    "city": "Zurich"
+  },
+  "specs": [
+    {
+      "label": "Fineness",
+      "value": "999.9",
+      "unit": "‰"
+    },
+    {
+      "label": "Net weight",
+      "value": "1000",
+      "unit": "g"
+    },
+    {
+      "label": "Gross weight, sealed",
+      "value": "1000.4",
+      "unit": "g"
+    },
+    {
+      "label": "Dimensions",
+      "value": "88 x 44 x 8",
+      "unit": "mm"
+    },
+    {
+      "label": "Bar type",
+      "value": "Cast"
+    },
+    {
+      "label": "Refiner mark",
+      "value": "ALP"
+    },
+    {
+      "label": "Assay method",
+      "value": "Fire assay with XRF cross-check"
+    },
+    {
+      "label": "Packaging",
+      "value": "Sealed assay card"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Swiss Assay Bureau",
+    "result": "Pass",
+    "note": "Weight and dimensions inside tolerance. Seal intact, serial legible, no surface damage"
+  },
+  "highlights": [
+    "999.9 fine gold, single cast bar",
+    "Sealed assay card with matching serial",
+    "Allocated vault storage in Zurich",
+    "Three custody transfers documented since 2023"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Bar standing, refiner mark and serial visible"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Cast surface texture under raking light"
+    }
+  ],
+  "documents": [
+    {
+      "file": "assay-certificate.pdf",
+      "name": "Assay certificate",
+      "kind": "Certificate",
+      "summary": "Fineness, weight and serial issued at production",
+      "body": "Issued by the refinery at the end of production, this certificate states the fineness, the exact weight and the serial number stamped on the bar. The seal was applied after the assay and has not been opened since",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Certificate number",
+              "ALP-AC-2417"
+            ],
+            [
+              "Issue date",
+              "2023-11-08"
+            ],
+            [
+              "Assay result",
+              "999.9 parts per thousand gold"
+            ],
+            [
+              "Measured weight",
+              "1000.02 g"
+            ],
+            [
+              "Method",
+              "Fire assay with XRF cross-check"
+            ],
+            [
+              "Signed by",
+              "Chief assayers, Alpine Refining"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "custody-record.pdf",
+      "name": "Chain of custody record",
+      "kind": "Record",
+      "summary": "Every handover since the bar left the refinery",
+      "body": "The custody record lists every physical handover of the bar since it left the refinery, together with the condition of the sealed card at each step. Private holders are identified by role only, never by name",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "2023-11-08",
+              "Refinery vault, Zurich"
+            ],
+            [
+              "2024-02-19",
+              "Insured carrier, seal checked"
+            ],
+            [
+              "2024-02-21",
+              "Allocated vault, Zurich"
+            ],
+            [
+              "2026-09-18",
+              "Inspection, seal intact"
+            ],
+            [
+              "Transfers recorded",
+              "3"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "storage-receipt.pdf",
+      "name": "Vault storage receipt",
+      "kind": "Receipt",
+      "summary": "Allocated storage position and audit confirmation",
+      "body": "Confirms that the bar is held as an allocated position rather than as part of a pooled holding, and lists the storage tariff and the last vault audit",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Storage type",
+              "Allocated"
+            ],
+            [
+              "Vault",
+              "Zurich, zone B"
+            ],
+            [
+              "Annual tariff",
+              "0.12 percent of value"
+            ],
+            [
+              "Last vault audit",
+              "2026-09-30"
+            ],
+            [
+              "Insurance",
+              "All risk, vault to vault"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-10"
+}

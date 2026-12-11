@@ -1,0 +1,177 @@
+{
+  "slug": "boutique-hotel-28-rooms",
+  "reference": "AP-HTL-1745",
+  "name": "Boutique Hotel, 28 Rooms",
+  "tagline": "Restored townhouse hotel in the old quarter",
+  "category": {
+    "key": "real-estate",
+    "label": "Real Estate"
+  },
+  "assetType": {
+    "key": "hospitality",
+    "label": "Hospitality"
+  },
+  "description": "A 28-key boutique hotel in a restored 1890 townhouse in Lisbon's old quarter, renovated in 2018 with a restaurant and roof terrace. The property operates at 78 percent occupancy and is supported by title, operating licence and a current valuation report.",
+  "manufacturer": "Bellini Hospitality",
+  "model": "28-key boutique hotel",
+  "serialNumber": "BH-LIS-028",
+  "year": "2018",
+  "condition": "excellent",
+  "location": {
+    "country": "Portugal",
+    "city": "Lisbon"
+  },
+  "specs": [
+    {
+      "label": "Rooms",
+      "value": "28"
+    },
+    {
+      "label": "Built",
+      "value": "1890"
+    },
+    {
+      "label": "Renovated",
+      "value": "2018"
+    },
+    {
+      "label": "Occupancy",
+      "value": "78",
+      "unit": "%"
+    },
+    {
+      "label": "Restaurant",
+      "value": "Yes"
+    },
+    {
+      "label": "Guest rating",
+      "value": "4.7"
+    },
+    {
+      "label": "Tenure",
+      "value": "Freehold"
+    },
+    {
+      "label": "Internal area",
+      "value": "2400",
+      "unit": "m²"
+    }
+  ],
+  "inspection": {
+    "date": "2026-04-22",
+    "body": "Lisbon Building Survey",
+    "result": "Pass",
+    "note": "Structure and services in good order; fire certification current."
+  },
+  "highlights": [
+    "28 rooms in a restored townhouse",
+    "Renovated in 2018",
+    "Restaurant and roof terrace",
+    "Freehold title"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Facade at dusk"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Lobby lounge"
+    }
+  ],
+  "documents": [
+    {
+      "file": "property-title.pdf",
+      "name": "Property title",
+      "kind": "Record",
+      "summary": "Registered freehold title",
+      "body": "The title registers the building and land in the owner's name with no encumbrances.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Registered",
+              "2016-02-19"
+            ],
+            [
+              "Tenure",
+              "Freehold"
+            ],
+            [
+              "Encumbrances",
+              "None"
+            ],
+            [
+              "Registry",
+              "Lisbon"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "operating-licence.pdf",
+      "name": "Operating licence",
+      "kind": "Certificate",
+      "summary": "Hotel operating licence",
+      "body": "The licence permits 28 guest rooms, a restaurant and a roof terrace.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2018-06-11"
+            ],
+            [
+              "Rooms",
+              "28"
+            ],
+            [
+              "Restaurant",
+              "Yes"
+            ],
+            [
+              "Valid",
+              "Continuous"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "valuation-report.pdf",
+      "name": "Valuation report",
+      "kind": "Valuation",
+      "summary": "Market valuation of the property",
+      "body": "The valuation reflects the stabilised operation and current market conditions.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Valuation date",
+              "2026-01-15"
+            ],
+            [
+              "Value",
+              "EUR 8.6m"
+            ],
+            [
+              "Valuer",
+              "Lusitana Valuers"
+            ],
+            [
+              "Basis",
+              "Income approach"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

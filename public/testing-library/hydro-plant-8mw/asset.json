@@ -1,0 +1,178 @@
+{
+  "slug": "hydro-plant-8mw",
+  "reference": "AP-EN-4141",
+  "name": "Run-of-River Hydro Plant, 8.4 MW",
+  "tagline": "Two Francis units, 1968",
+  "category": {
+    "key": "energy",
+    "label": "Energy Assets"
+  },
+  "assetType": {
+    "key": "hydro-plant",
+    "label": "Hydro plant"
+  },
+  "description": "A run-of-river hydro plant with two Francis units totalling 8.4 megawatts, commissioned in 1968 and refurbished in 2014. The plant operates under a perpetual water right and benefits from a fixed feed-in tariff through 2032.",
+  "manufacturer": "Voith Hydro",
+  "model": "Francis Unit 8.4",
+  "serialNumber": "AT-SB-8400-3379",
+  "year": "1968",
+  "condition": "good",
+  "location": {
+    "country": "Austria",
+    "city": "Salzburg"
+  },
+  "specs": [
+    {
+      "label": "Capacity",
+      "value": "8.4",
+      "unit": "MW"
+    },
+    {
+      "label": "Units",
+      "value": "2"
+    },
+    {
+      "label": "Head",
+      "value": "14.2",
+      "unit": "m"
+    },
+    {
+      "label": "Refurbished",
+      "value": "2014"
+    },
+    {
+      "label": "Commissioned",
+      "value": "1968"
+    },
+    {
+      "label": "Feed-in tariff",
+      "value": "To 2032"
+    },
+    {
+      "label": "Water right",
+      "value": "Perpetual"
+    },
+    {
+      "label": "Annual output",
+      "value": "41",
+      "unit": "GWh"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Salzburg Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Salzburg."
+  },
+  "highlights": [
+    "Capacity: 8.4 MW",
+    "Units: 2",
+    "Head: 14.2 m",
+    "Refurbished: 2014"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Run-of-River Hydro Plant, 8.4 MW"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Run-of-River Hydro Plant, 8.4 MW, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "water-right.pdf",
+      "name": "Water Right",
+      "kind": "Certificate",
+      "summary": "Water Right for Run-of-River Hydro Plant, 8.4 MW",
+      "body": "Water Right issued for Run-of-River Hydro Plant, 8.4 MW (AP-EN-4141), held at Salzburg and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "1968-06-12"
+            ],
+            [
+              "Reference",
+              "AT-SB-8400-3379"
+            ],
+            [
+              "Location",
+              "Salzburg, Austria"
+            ],
+            [
+              "Holder",
+              "Voith Hydro"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "refurbishment-report.pdf",
+      "name": "Refurbishment Report",
+      "kind": "Record",
+      "summary": "Refurbishment Report for Run-of-River Hydro Plant, 8.4 MW",
+      "body": "Refurbishment Report issued for Run-of-River Hydro Plant, 8.4 MW (AP-EN-4141), held at Salzburg and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "1968-06-13"
+            ],
+            [
+              "Reference",
+              "AT-SB-8400-3379"
+            ],
+            [
+              "Location",
+              "Salzburg, Austria"
+            ],
+            [
+              "Holder",
+              "Voith Hydro"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "grid-connection.pdf",
+      "name": "Grid Connection",
+      "kind": "Valuation",
+      "summary": "Grid Connection for Run-of-River Hydro Plant, 8.4 MW",
+      "body": "Grid Connection issued for Run-of-River Hydro Plant, 8.4 MW (AP-EN-4141), held at Salzburg and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "1968-06-14"
+            ],
+            [
+              "Reference",
+              "AT-SB-8400-3379"
+            ],
+            [
+              "Location",
+              "Salzburg, Austria"
+            ],
+            [
+              "Holder",
+              "Voith Hydro"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

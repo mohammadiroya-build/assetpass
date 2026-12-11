@@ -1,0 +1,181 @@
+{
+  "slug": "sailing-yacht-42m",
+  "reference": "AP-YCH-6318",
+  "name": "Sailing Yacht Aria, 42 m",
+  "tagline": "Carbon-hulled performance sloop delivered 2020, refitted 2025",
+  "category": {
+    "key": "aviation-marine",
+    "label": "Aviation & Marine"
+  },
+  "assetType": {
+    "key": "yacht",
+    "label": "Yacht"
+  },
+  "description": "A 42 metre carbon-hulled performance sloop delivered in 2020 and refitted during the winter of 2025, when the rig was serviced and the interior soft goods were replaced. The yacht carries a full class certificate, a five-year survey and a documented refit file.",
+  "manufacturer": "Cantiere Navale Ligure",
+  "model": "SY-42 Performance Sloop",
+  "serialNumber": "CNL-42-2020-07",
+  "year": "2020",
+  "condition": "excellent",
+  "location": {
+    "country": "Italy",
+    "city": "Palermo"
+  },
+  "specs": [
+    {
+      "label": "Length overall",
+      "value": "42.0",
+      "unit": "m"
+    },
+    {
+      "label": "Beam",
+      "value": "8.6",
+      "unit": "m"
+    },
+    {
+      "label": "Draft",
+      "value": "4.1",
+      "unit": "m"
+    },
+    {
+      "label": "Displacement",
+      "value": "118",
+      "unit": "t"
+    },
+    {
+      "label": "Sail area",
+      "value": "780",
+      "unit": "m²"
+    },
+    {
+      "label": "Engines",
+      "value": "2 x 320 kW"
+    },
+    {
+      "label": "Guests",
+      "value": "8"
+    },
+    {
+      "label": "Range",
+      "value": "3200",
+      "unit": "nm"
+    }
+  ],
+  "inspection": {
+    "date": "2026-05-27",
+    "body": "Registro Navale Survey",
+    "result": "Pass",
+    "note": "Hull and rig surveyed afloat; no osmosis or rigging defects recorded. Safety equipment in date."
+  },
+  "highlights": [
+    "42 metre carbon-hulled sloop",
+    "Full refit completed in 2025",
+    "Class certificate and five-year survey",
+    "Berth in Palermo until 2027"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Yacht under full sail, aerial view"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Teak deck, winches and helm"
+    }
+  ],
+  "documents": [
+    {
+      "file": "class-certificate.pdf",
+      "name": "Class certificate",
+      "kind": "Certificate",
+      "summary": "Hull and machinery class maintained",
+      "body": "The yacht maintains full class with annual surveys completed without recommendation.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Certificate",
+              "RN 42-1187"
+            ],
+            [
+              "Issued",
+              "2020-06-30"
+            ],
+            [
+              "Last survey",
+              "2026-05-27"
+            ],
+            [
+              "Valid until",
+              "2027-05-26"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "refit-report.pdf",
+      "name": "Refit report",
+      "kind": "Record",
+      "summary": "Work completed in the 2025 refit",
+      "body": "The 2025 refit covered rig servicing, a new sail inventory and replacement of interior soft goods.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Refit period",
+              "2025-10 to 2026-02"
+            ],
+            [
+              "Yard",
+              "Cantiere Navale Ligure"
+            ],
+            [
+              "Rig",
+              "Serviced"
+            ],
+            [
+              "Sails",
+              "New inventory"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "insurance-survey.pdf",
+      "name": "Insurance survey",
+      "kind": "Report",
+      "summary": "Condition survey for hull and machinery cover",
+      "body": "The surveyor found the yacht in excellent condition with no outstanding recommendations.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Survey date",
+              "2026-05-27"
+            ],
+            [
+              "Surveyor",
+              "Registro Navale Survey"
+            ],
+            [
+              "Recommendations",
+              "None"
+            ],
+            [
+              "Cover value",
+              "EUR 9.4m"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

@@ -1,0 +1,193 @@
+{
+  "slug": "lisbon-apartment-t3",
+  "reference": "AP-RES-4413",
+  "name": "Three-room apartment, Lisbon",
+  "tagline": "96 m2 fourth-floor apartment with parking and an A energy rating",
+  "category": {
+    "key": "real-estate",
+    "label": "Real Estate"
+  },
+  "assetType": {
+    "key": "residential",
+    "label": "Residential"
+  },
+  "description": "A two-bedroom apartment of 96 m2 gross on the fourth floor of a 2018 building in eastern Lisbon, with one parking space and a storage room. The unit has an A energy rating, retains the original floor plan and is covered by a ten-year structural warranty from 2018. The condominium budget and energy certificate are attached",
+  "manufacturer": "",
+  "model": "T3",
+  "serialNumber": "PT-LSB-018-4412",
+  "year": "2018",
+  "condition": "excellent",
+  "location": {
+    "country": "Portugal",
+    "city": "Lisbon"
+  },
+  "specs": [
+    {
+      "label": "Gross area",
+      "value": "96",
+      "unit": "m2"
+    },
+    {
+      "label": "Net area",
+      "value": "84",
+      "unit": "m2"
+    },
+    {
+      "label": "Bedrooms",
+      "value": "2"
+    },
+    {
+      "label": "Bathrooms",
+      "value": "2"
+    },
+    {
+      "label": "Floor",
+      "value": "4 of 6"
+    },
+    {
+      "label": "Energy rating",
+      "value": "A"
+    },
+    {
+      "label": "Parking spaces",
+      "value": "1"
+    },
+    {
+      "label": "Year built",
+      "value": "2018"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-30",
+    "body": "Tejo Building Surveyors",
+    "result": "Pass",
+    "note": "No structural findings. Windows and ventilation as built, common areas well maintained"
+  },
+  "highlights": [
+    "96 m2 gross, fourth floor with lift",
+    "A energy rating since 2018",
+    "One parking space and storage room",
+    "Structural warranty valid to 2028"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Living room with tall shuttered windows"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Facade and balconies"
+    }
+  ],
+  "documents": [
+    {
+      "file": "energy-certificate.pdf",
+      "name": "Energy performance certificate",
+      "kind": "Certificate",
+      "summary": "A rating, issued 2025",
+      "body": "Energy performance certificate issued for the unit in 2025, covering the building envelope, glazing, ventilation and domestic hot water",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Rating",
+              "A"
+            ],
+            [
+              "Primary energy",
+              "48 kWh/m2 per year"
+            ],
+            [
+              "Valid to",
+              "2035"
+            ],
+            [
+              "Issued",
+              "2025-04-02"
+            ],
+            [
+              "Assessor",
+              "independent, registered"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "floor-plan.pdf",
+      "name": "Floor plan",
+      "kind": "Record",
+      "summary": "Measured plan with room areas",
+      "body": "Measured floor plan of the unit at 1:100 with gross and net areas per room, including the parking space and storage room on level minus one",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Gross area",
+              "96 m2"
+            ],
+            [
+              "Net area",
+              "84 m2"
+            ],
+            [
+              "Living room",
+              "26.4 m2"
+            ],
+            [
+              "Bedrooms",
+              "14.2 and 12.8 m2"
+            ],
+            [
+              "Balcony",
+              "6.1 m2"
+            ],
+            [
+              "Storage",
+              "4.0 m2"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "condominium-statement.pdf",
+      "name": "Condominium statement",
+      "kind": "Report",
+      "summary": "Budget, reserve fund and works planned",
+      "body": "The 2026 condominium budget, reserve fund position and the works approved at the last general meeting",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Units in building",
+              "24"
+            ],
+            [
+              "Monthly fee",
+              "62 EUR"
+            ],
+            [
+              "Reserve fund",
+              "148,000 EUR"
+            ],
+            [
+              "Approved works",
+              "lift modernisation, 2027"
+            ],
+            [
+              "Arrears",
+              "none"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-10"
+}

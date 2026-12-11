@@ -1,0 +1,195 @@
+{
+  "slug": "steel-chronograph-1968",
+  "reference": "AP-WCH-9009",
+  "name": "Steel Chronograph, Calibre 42",
+  "tagline": "1968 manual-wind chronograph with a documented service history",
+  "category": {
+    "key": "watches-jewellery",
+    "label": "Watches & Jewellery"
+  },
+  "assetType": {
+    "key": "watches",
+    "label": "Watches"
+  },
+  "description": "A 38 mm steel chronograph from 1968 with a silver sunburst dial, two registers and a manual calibre 42 movement. The watch was serviced in March 2024, when the chronograph was rebuilt and the case was left unpolished. A timing report recorded +4 seconds per day after the service",
+  "manufacturer": "Meridian Horlogerie",
+  "model": "Calibre 42 Chronograph",
+  "serialNumber": "MH-1968-04217",
+  "year": "1968",
+  "condition": "good",
+  "location": {
+    "country": "Switzerland",
+    "city": "Geneva"
+  },
+  "specs": [
+    {
+      "label": "Case diameter",
+      "value": "38",
+      "unit": "mm"
+    },
+    {
+      "label": "Case material",
+      "value": "Stainless steel"
+    },
+    {
+      "label": "Movement",
+      "value": "Manual wind, calibre 42"
+    },
+    {
+      "label": "Jewels",
+      "value": "17"
+    },
+    {
+      "label": "Power reserve",
+      "value": "42",
+      "unit": "h"
+    },
+    {
+      "label": "Frequency",
+      "value": "18000",
+      "unit": "vph"
+    },
+    {
+      "label": "Last service",
+      "value": "2024-03"
+    },
+    {
+      "label": "Rate after service",
+      "value": "+4",
+      "unit": "s/day"
+    }
+  ],
+  "inspection": {
+    "date": "2026-06-05",
+    "body": "Meridian Atelier",
+    "result": "Pass",
+    "note": "Case unpolished, dial original, chronograph zeroes cleanly. Crystal replaced in 2024"
+  },
+  "highlights": [
+    "Original dial and unpolished case",
+    "Serviced March 2024 with timing report",
+    "Manual calibre 42, 17 jewels",
+    "Documented provenance since 1998"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Dial, hands and registers"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Caseback, crown and lugs"
+    }
+  ],
+  "documents": [
+    {
+      "file": "service-record.pdf",
+      "name": "Service record",
+      "kind": "Record",
+      "summary": "Work carried out at the 2024 service",
+      "body": "The watch was fully serviced in March 2024. The chronograph mechanism was rebuilt, the crystal replaced and the case left unpolished at the owner's request",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Service date",
+              "2024-03-11"
+            ],
+            [
+              "Work",
+              "full movement service"
+            ],
+            [
+              "Parts",
+              "mainspring, crystal, gaskets"
+            ],
+            [
+              "Case polished",
+              "no"
+            ],
+            [
+              "Warranty",
+              "24 months"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "timing-report.pdf",
+      "name": "Timing report",
+      "kind": "Report",
+      "summary": "Rate and amplitude in six positions",
+      "body": "Rate and amplitude measured in six positions after the service, with the chronograph both running and stopped",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Dial up",
+              "+3 s/day"
+            ],
+            [
+              "Dial down",
+              "+5 s/day"
+            ],
+            [
+              "Crown left",
+              "+4 s/day"
+            ],
+            [
+              "Crown right",
+              "+4 s/day"
+            ],
+            [
+              "Amplitude",
+              "268 degrees"
+            ],
+            [
+              "Beat error",
+              "0.2 ms"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "provenance-note.pdf",
+      "name": "Provenance note",
+      "kind": "Record",
+      "summary": "Ownership chain recorded without personal details",
+      "body": "A record of the documented ownership chain, kept without personal details: each entry states the year and the capacity in which the watch changed hands",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "1968",
+              "first retail, Geneva"
+            ],
+            [
+              "1998",
+              "private collection"
+            ],
+            [
+              "2011",
+              "auction, lot 214"
+            ],
+            [
+              "2024",
+              "current collection"
+            ],
+            [
+              "Papers",
+              "original guarantee retained"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-10"
+}

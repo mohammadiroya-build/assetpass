@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#060a09" />
+    <meta
+      name="description"
+      content="AssetPass - verified real-world asset passports, technical records, marketplace and insurance on LitVM LiteForge."
+    />
+    <link rel="icon" type="image/svg+xml" href="/brand-mark.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AssetPass" />
+    <meta property="og:title" content="AssetPass - Verified Asset Passports" />
+    <meta
+      property="og:description"
+      content="Register real-world assets with images, technical specifications and a standards-compliant metadata record. Verify, trade and insure them on chain."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="robots" content="index, follow" />
+    <title>AssetPass - Verified Asset Passports</title>
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('assetpass.theme');
+          var theme = stored === 'light' || stored === 'aurora' || stored === 'dark' ? stored : 'dark';
+          document.documentElement.dataset.theme = theme;
+        } catch (error) {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

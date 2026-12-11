@@ -1,0 +1,177 @@
+{
+  "slug": "crude-oil-cargo-80k",
+  "reference": "AP-CL-5323",
+  "name": "Crude Oil Cargo, 80,000 bbl",
+  "tagline": "Brent-type cargo in floating storage",
+  "category": {
+    "key": "precious-metals-commodities",
+    "label": "Precious Metals & Commodities"
+  },
+  "assetType": {
+    "key": "crude-oil",
+    "label": "Crude Oil"
+  },
+  "description": "An eighty-thousand barrel cargo of Brent-type crude held in floating storage off Rotterdam, with a loading window in the current quarter. The cargo carries a full quality assay, a bill of lading and a storage tanker attestation covering the last two inspections.",
+  "manufacturer": "North Sea Trading Desk",
+  "model": "Brent Blend",
+  "serialNumber": "NS-BR-80000-7712",
+  "year": "2026",
+  "condition": "excellent",
+  "location": {
+    "country": "Netherlands",
+    "city": "Rotterdam"
+  },
+  "specs": [
+    {
+      "label": "Volume",
+      "value": "80,000",
+      "unit": "bbl"
+    },
+    {
+      "label": "Grade",
+      "value": "Brent type"
+    },
+    {
+      "label": "Sulphur",
+      "value": "0.37",
+      "unit": "%"
+    },
+    {
+      "label": "API gravity",
+      "value": "38.2"
+    },
+    {
+      "label": "Storage",
+      "value": "Floating"
+    },
+    {
+      "label": "Location",
+      "value": "Rotterdam"
+    },
+    {
+      "label": "Inspections",
+      "value": "2"
+    },
+    {
+      "label": "Bill of lading",
+      "value": "Yes"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Rotterdam Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Rotterdam."
+  },
+  "highlights": [
+    "Volume: 80,000 bbl",
+    "Grade: Brent type",
+    "Sulphur: 0.37 %",
+    "API gravity: 38.2"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Crude Oil Cargo, 80,000 bbl"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Crude Oil Cargo, 80,000 bbl, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "quality-assay.pdf",
+      "name": "Quality Assay",
+      "kind": "Certificate",
+      "summary": "Quality Assay for Crude Oil Cargo, 80,000 bbl",
+      "body": "Quality Assay issued for Crude Oil Cargo, 80,000 bbl (AP-CL-5323), held at Rotterdam and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2026-06-12"
+            ],
+            [
+              "Reference",
+              "NS-BR-80000-7712"
+            ],
+            [
+              "Location",
+              "Rotterdam, Netherlands"
+            ],
+            [
+              "Holder",
+              "North Sea Trading Desk"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "bill-of-lading.pdf",
+      "name": "Bill Of Lading",
+      "kind": "Record",
+      "summary": "Bill Of Lading for Crude Oil Cargo, 80,000 bbl",
+      "body": "Bill Of Lading issued for Crude Oil Cargo, 80,000 bbl (AP-CL-5323), held at Rotterdam and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2026-06-13"
+            ],
+            [
+              "Reference",
+              "NS-BR-80000-7712"
+            ],
+            [
+              "Location",
+              "Rotterdam, Netherlands"
+            ],
+            [
+              "Holder",
+              "North Sea Trading Desk"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "tanker-attestation.pdf",
+      "name": "Tanker Attestation",
+      "kind": "Valuation",
+      "summary": "Tanker Attestation for Crude Oil Cargo, 80,000 bbl",
+      "body": "Tanker Attestation issued for Crude Oil Cargo, 80,000 bbl (AP-CL-5323), held at Rotterdam and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2026-06-14"
+            ],
+            [
+              "Reference",
+              "NS-BR-80000-7712"
+            ],
+            [
+              "Location",
+              "Rotterdam, Netherlands"
+            ],
+            [
+              "Holder",
+              "North Sea Trading Desk"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

@@ -1,0 +1,179 @@
+{
+  "slug": "tracked-excavator-36t",
+  "reference": "AP-HMC-4078",
+  "name": "Tracked Excavator, 36 t",
+  "tagline": "36 tonne hydraulic excavator with 8,400 hours",
+  "category": {
+    "key": "industrial-equipment",
+    "label": "Industrial Equipment"
+  },
+  "assetType": {
+    "key": "heavy-machinery",
+    "label": "Heavy machinery"
+  },
+  "description": "A 36 tonne tracked hydraulic excavator with 8,400 recorded hours, supplied with a 1.8 cubic metre bucket and a hydraulic hammer attachment. The machine is on a full service contract with a current inspection report and ownership document.",
+  "manufacturer": "Terra Machines",
+  "model": "TM-360",
+  "serialNumber": "TM-360-0912",
+  "year": "2020",
+  "condition": "good",
+  "location": {
+    "country": "Germany",
+    "city": "Essen"
+  },
+  "specs": [
+    {
+      "label": "Operating weight",
+      "value": "36",
+      "unit": "t"
+    },
+    {
+      "label": "Engine power",
+      "value": "210",
+      "unit": "kW"
+    },
+    {
+      "label": "Bucket",
+      "value": "1.8",
+      "unit": "m³"
+    },
+    {
+      "label": "Hours",
+      "value": "8400"
+    },
+    {
+      "label": "Track width",
+      "value": "600",
+      "unit": "mm"
+    },
+    {
+      "label": "Year",
+      "value": "2020"
+    },
+    {
+      "label": "Attachments",
+      "value": "Hammer"
+    },
+    {
+      "label": "Service",
+      "value": "Full history"
+    }
+  ],
+  "inspection": {
+    "date": "2026-06-03",
+    "body": "Terra Machines Service",
+    "result": "Pass",
+    "note": "Hydraulics and undercarriage within tolerance; no leaks or structural cracks."
+  },
+  "highlights": [
+    "36 tonne operating weight",
+    "8,400 recorded hours",
+    "Hammer attachment included",
+    "Full service history"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Excavator on site"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Cab and hydraulic arm detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "service-history.pdf",
+      "name": "Service history",
+      "kind": "Record",
+      "summary": "Maintained service record",
+      "body": "All services completed at the manufacturer's intervals.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Services",
+              "22"
+            ],
+            [
+              "Last service",
+              "2026-05-21"
+            ],
+            [
+              "Hours",
+              "8400"
+            ],
+            [
+              "Contract",
+              "Full service"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "inspection-report.pdf",
+      "name": "Inspection report",
+      "kind": "Report",
+      "summary": "Technical inspection",
+      "body": "The machine passed inspection with no safety defects.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Date",
+              "2026-06-03"
+            ],
+            [
+              "Result",
+              "Pass"
+            ],
+            [
+              "Defects",
+              "None"
+            ],
+            [
+              "Valid until",
+              "2027-06-02"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "ownership-document.pdf",
+      "name": "Ownership document",
+      "kind": "Record",
+      "summary": "Registration and title",
+      "body": "The document confirms the owner and machine serial number.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Registered",
+              "2020-04-17"
+            ],
+            [
+              "Serial",
+              "TM-360-0912"
+            ],
+            [
+              "Owner",
+              "Plant hire"
+            ],
+            [
+              "Title",
+              "Clear"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

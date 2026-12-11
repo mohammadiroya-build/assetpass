@@ -1,0 +1,178 @@
+{
+  "slug": "robotic-welding-cell",
+  "reference": "AP-IN-2815",
+  "name": "Robotic Welding Cell, 6-Axis",
+  "tagline": "Twin robots with positioner",
+  "category": {
+    "key": "industrial-equipment",
+    "label": "Industrial Equipment"
+  },
+  "assetType": {
+    "key": "robotics",
+    "label": "Robotics"
+  },
+  "description": "A twin-robot welding cell built around two KUKA KR 500 units with a shared two-station positioner and fume extraction. The cell ran two shifts in automotive subassembly and comes with the original commissioning report and robot service history.",
+  "manufacturer": "KUKA Systems",
+  "model": "KR 500 R2830 Cell",
+  "serialNumber": "DE-AU-500-9946",
+  "year": "2022",
+  "condition": "excellent",
+  "location": {
+    "country": "Germany",
+    "city": "Augsburg"
+  },
+  "specs": [
+    {
+      "label": "Robots",
+      "value": "2"
+    },
+    {
+      "label": "Payload",
+      "value": "500",
+      "unit": "kg"
+    },
+    {
+      "label": "Axes",
+      "value": "6"
+    },
+    {
+      "label": "Reach",
+      "value": "2,830",
+      "unit": "mm"
+    },
+    {
+      "label": "Positioner",
+      "value": "2 station"
+    },
+    {
+      "label": "Hours",
+      "value": "11,400",
+      "unit": "h"
+    },
+    {
+      "label": "Commissioned",
+      "value": "2022"
+    },
+    {
+      "label": "Controller",
+      "value": "KR C4"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Augsburg Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Augsburg."
+  },
+  "highlights": [
+    "Robots: 2",
+    "Payload: 500 kg",
+    "Axes: 6",
+    "Reach: 2,830 mm"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Robotic Welding Cell, 6-Axis"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Robotic Welding Cell, 6-Axis, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "commissioning-report.pdf",
+      "name": "Commissioning Report",
+      "kind": "Certificate",
+      "summary": "Commissioning Report for Robotic Welding Cell, 6-Axis",
+      "body": "Commissioning Report issued for Robotic Welding Cell, 6-Axis (AP-IN-2815), held at Augsburg and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2022-06-12"
+            ],
+            [
+              "Reference",
+              "DE-AU-500-9946"
+            ],
+            [
+              "Location",
+              "Augsburg, Germany"
+            ],
+            [
+              "Holder",
+              "KUKA Systems"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "service-history.pdf",
+      "name": "Service History",
+      "kind": "Record",
+      "summary": "Service History for Robotic Welding Cell, 6-Axis",
+      "body": "Service History issued for Robotic Welding Cell, 6-Axis (AP-IN-2815), held at Augsburg and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2022-06-13"
+            ],
+            [
+              "Reference",
+              "DE-AU-500-9946"
+            ],
+            [
+              "Location",
+              "Augsburg, Germany"
+            ],
+            [
+              "Holder",
+              "KUKA Systems"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "safety-certificate.pdf",
+      "name": "Safety Certificate",
+      "kind": "Valuation",
+      "summary": "Safety Certificate for Robotic Welding Cell, 6-Axis",
+      "body": "Safety Certificate issued for Robotic Welding Cell, 6-Axis (AP-IN-2815), held at Augsburg and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2022-06-14"
+            ],
+            [
+              "Reference",
+              "DE-AU-500-9946"
+            ],
+            [
+              "Location",
+              "Augsburg, Germany"
+            ],
+            [
+              "Holder",
+              "KUKA Systems"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

@@ -1,0 +1,1205 @@
+{
+  "schema": "assetpass/library-pool@1",
+  "assets": [
+    {
+      "slug": "gold-bullion-1kg",
+      "reference": "AP-AU-1002",
+      "name": "1 kg Fine Gold Bullion Bar",
+      "tagline": "Cast 999.9 fine gold with an unbroken assay and custody record",
+      "category": {
+        "key": "precious-metals-commodities",
+        "label": "Precious Metals & Commodities"
+      },
+      "assetType": {
+        "key": "gold",
+        "label": "Gold"
+      },
+      "location": {
+        "country": "Switzerland",
+        "city": "Zurich"
+      },
+      "condition": "excellent",
+      "manufacturer": "Alpine Refining AG",
+      "cover": "gold-bullion-1kg/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "rooftop-solar-248kwp",
+      "reference": "AP-SOL-2204",
+      "name": "Rooftop Solar Array, 248 kWp",
+      "tagline": "452 modules across two roof planes, grid connected since 2022",
+      "category": {
+        "key": "energy",
+        "label": "Energy Assets"
+      },
+      "assetType": {
+        "key": "solar-array",
+        "label": "Solar array"
+      },
+      "location": {
+        "country": "Spain",
+        "city": "Seville"
+      },
+      "condition": "excellent",
+      "manufacturer": "Helios Module Works",
+      "cover": "rooftop-solar-248kwp/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "five-axis-cnc-kx800",
+      "reference": "AP-CNC-3310",
+      "name": "5-Axis CNC Machining Centre",
+      "tagline": "800 mm travels, 18,000 rpm spindle, 12,480 recorded hours",
+      "category": {
+        "key": "industrial-equipment",
+        "label": "Industrial Equipment"
+      },
+      "assetType": {
+        "key": "cnc-tooling",
+        "label": "CNC tooling"
+      },
+      "location": {
+        "country": "Germany",
+        "city": "Stuttgart"
+      },
+      "condition": "good",
+      "manufacturer": "Kernwerk Precision",
+      "cover": "five-axis-cnc-kx800/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "feeder-container-vessel",
+      "reference": "AP-MRV-7002",
+      "name": "1,850 TEU Feeder Container Vessel",
+      "tagline": "Classed feeder ship with current survey status and tonnage papers",
+      "category": {
+        "key": "aviation-marine",
+        "label": "Aviation & Marine"
+      },
+      "assetType": {
+        "key": "marine-vessel",
+        "label": "Marine vessel"
+      },
+      "location": {
+        "country": "Netherlands",
+        "city": "Rotterdam"
+      },
+      "condition": "good",
+      "manufacturer": "Ningbo Coast Shipbuilding",
+      "cover": "feeder-container-vessel/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "steel-chronograph-1968",
+      "reference": "AP-WCH-9009",
+      "name": "Steel Chronograph, Calibre 42",
+      "tagline": "1968 manual-wind chronograph with a documented service history",
+      "category": {
+        "key": "watches-jewellery",
+        "label": "Watches & Jewellery"
+      },
+      "assetType": {
+        "key": "watches",
+        "label": "Watches"
+      },
+      "location": {
+        "country": "Switzerland",
+        "city": "Geneva"
+      },
+      "condition": "good",
+      "manufacturer": "Meridian Horlogerie",
+      "cover": "steel-chronograph-1968/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "lisbon-apartment-t3",
+      "reference": "AP-RES-4413",
+      "name": "Three-room apartment, Lisbon",
+      "tagline": "96 m2 fourth-floor apartment with parking and an A energy rating",
+      "category": {
+        "key": "real-estate",
+        "label": "Real Estate"
+      },
+      "assetType": {
+        "key": "residential",
+        "label": "Residential"
+      },
+      "location": {
+        "country": "Portugal",
+        "city": "Lisbon"
+      },
+      "condition": "excellent",
+      "manufacturer": "",
+      "cover": "lisbon-apartment-t3/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "5g-radio-batch-120",
+      "reference": "AP-TH-8122",
+      "name": "5G Radio Unit Batch, 120 Units",
+      "tagline": "Massive MIMO, band n78",
+      "category": {
+        "key": "technology-hardware",
+        "label": "Technology Hardware"
+      },
+      "assetType": {
+        "key": "telecom-equipment",
+        "label": "Telecom equipment"
+      },
+      "location": {
+        "country": "Sweden",
+        "city": "Stockholm"
+      },
+      "condition": "good",
+      "manufacturer": "Ericsson",
+      "cover": "5g-radio-batch-120/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "abstract-painting-1962",
+      "reference": "AP-ART-7412",
+      "name": "Abstract Composition, 1962",
+      "tagline": "Oil on canvas from the artist's mid-period",
+      "category": {
+        "key": "collectibles-art",
+        "label": "Collectibles & Art"
+      },
+      "assetType": {
+        "key": "artwork",
+        "label": "Artwork"
+      },
+      "location": {
+        "country": "Italy",
+        "city": "Rome"
+      },
+      "condition": "good",
+      "manufacturer": "Elena Marchetti",
+      "cover": "abstract-painting-1962/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "almond-orchard-46ha",
+      "reference": "AP-AG-8871",
+      "name": "Almond Orchard, 46 ha",
+      "tagline": "Irrigated, 5,200 trees, year six",
+      "category": {
+        "key": "agriculture-livestock",
+        "label": "Agriculture & Livestock"
+      },
+      "assetType": {
+        "key": "orchards",
+        "label": "Orchards"
+      },
+      "location": {
+        "country": "Portugal",
+        "city": "Evora"
+      },
+      "condition": "excellent",
+      "manufacturer": "Alentejo Almonds SA",
+      "cover": "almond-orchard-46ha/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "anchor-handling-tug",
+      "reference": "AP-AV-6682",
+      "name": "Anchor Handling Tug, 78 t BP",
+      "tagline": "2013, DP2, 62 m",
+      "category": {
+        "key": "aviation-marine",
+        "label": "Aviation & Marine"
+      },
+      "assetType": {
+        "key": "marine-vessel",
+        "label": "Marine vessel"
+      },
+      "location": {
+        "country": "Norway",
+        "city": "Alesund"
+      },
+      "condition": "good",
+      "manufacturer": "Vard",
+      "cover": "anchor-handling-tug/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "battery-storage-5mwh",
+      "reference": "AP-BAT-3967",
+      "name": "Battery Storage Container, 5 MWh",
+      "tagline": "Containerised lithium storage with 2.5 MW inverter",
+      "category": {
+        "key": "energy",
+        "label": "Energy Assets"
+      },
+      "assetType": {
+        "key": "battery-storage",
+        "label": "Battery storage"
+      },
+      "location": {
+        "country": "Germany",
+        "city": "Hamburg"
+      },
+      "condition": "excellent",
+      "manufacturer": "VoltCore",
+      "cover": "battery-storage-5mwh/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "bottling-line-24000",
+      "reference": "AP-IN-3037",
+      "name": "Bottling Line, 24,000 bph",
+      "tagline": "Glass line with labeller and packer",
+      "category": {
+        "key": "industrial-equipment",
+        "label": "Industrial Equipment"
+      },
+      "assetType": {
+        "key": "process-plant",
+        "label": "Process plant"
+      },
+      "location": {
+        "country": "Germany",
+        "city": "Neutraubling"
+      },
+      "condition": "good",
+      "manufacturer": "Krones AG",
+      "cover": "bottling-line-24000/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "boutique-hotel-28-rooms",
+      "reference": "AP-HTL-1745",
+      "name": "Boutique Hotel, 28 Rooms",
+      "tagline": "Restored townhouse hotel in the old quarter",
+      "category": {
+        "key": "real-estate",
+        "label": "Real Estate"
+      },
+      "assetType": {
+        "key": "hospitality",
+        "label": "Hospitality"
+      },
+      "location": {
+        "country": "Portugal",
+        "city": "Lisbon"
+      },
+      "condition": "excellent",
+      "manufacturer": "Bellini Hospitality",
+      "cover": "boutique-hotel-28-rooms/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "bronze-sculpture-1998",
+      "reference": "AP-SCP-2864",
+      "name": "Bronze Sculpture, 1998",
+      "tagline": "Cast bronze figure from an edition of eight",
+      "category": {
+        "key": "collectibles-art",
+        "label": "Collectibles & Art"
+      },
+      "assetType": {
+        "key": "sculpture",
+        "label": "Sculpture"
+      },
+      "location": {
+        "country": "United Kingdom",
+        "city": "London"
+      },
+      "condition": "excellent",
+      "manufacturer": "Atelier Ferrante",
+      "cover": "bronze-sculpture-1998/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "burmese-ruby-405",
+      "reference": "AP-GEM-9563",
+      "name": "Burmese Ruby, 4.05 ct",
+      "tagline": "Cushion, unheated, origin report",
+      "category": {
+        "key": "watches-jewellery",
+        "label": "Watches & Jewellery"
+      },
+      "assetType": {
+        "key": "gemstones",
+        "label": "Gemstones"
+      },
+      "location": {
+        "country": "Myanmar",
+        "city": "Mogok"
+      },
+      "condition": "excellent",
+      "manufacturer": "Mogok Stone Trading",
+      "cover": "burmese-ruby-405/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "business-jet-g650",
+      "reference": "AP-JET-7429",
+      "name": "Business Jet, 14-Seat Cabin",
+      "tagline": "Long-range twinjet with 2025 cabin refurbishment",
+      "category": {
+        "key": "aviation-marine",
+        "label": "Aviation & Marine"
+      },
+      "assetType": {
+        "key": "aircraft",
+        "label": "Aircraft"
+      },
+      "location": {
+        "country": "United States",
+        "city": "Teterboro"
+      },
+      "condition": "excellent",
+      "manufacturer": "Aeris Aviation",
+      "cover": "business-jet-g650/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "city-bus-fleet-22",
+      "reference": "AP-VE-5351",
+      "name": "City Bus Fleet, 22 Vehicles",
+      "tagline": "Euro VI, 2019 delivery",
+      "category": {
+        "key": "vehicles",
+        "label": "Vehicles and Fleets"
+      },
+      "assetType": {
+        "key": "passenger-fleet",
+        "label": "Passenger fleet"
+      },
+      "location": {
+        "country": "Germany",
+        "city": "Munich"
+      },
+      "condition": "good",
+      "manufacturer": "MAN Truck & Bus",
+      "cover": "city-bus-fleet-22/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "cnc-tooling-package",
+      "reference": "AP-IN-2926",
+      "name": "CNC Tooling Package, 1,240 Tools",
+      "tagline": "HSK-63 holders and carbide set",
+      "category": {
+        "key": "industrial-equipment",
+        "label": "Industrial Equipment"
+      },
+      "assetType": {
+        "key": "cnc-tooling",
+        "label": "CNC tooling"
+      },
+      "location": {
+        "country": "Germany",
+        "city": "Bielefeld"
+      },
+      "condition": "excellent",
+      "manufacturer": "Haimer GmbH",
+      "cover": "cnc-tooling-package/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "cold-storage-9600",
+      "reference": "AP-AG-1704",
+      "name": "Cold Storage Facility, 9,600 Pallets",
+      "tagline": "Blast freeze, 4,800 t capacity",
+      "category": {
+        "key": "agriculture-livestock",
+        "label": "Agriculture & Livestock"
+      },
+      "assetType": {
+        "key": "cold-storage",
+        "label": "Cold storage"
+      },
+      "location": {
+        "country": "Germany",
+        "city": "Hamburg"
+      },
+      "condition": "good",
+      "manufacturer": "Nordfrost Kühlhaus GmbH",
+      "cover": "cold-storage-9600/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "collector-motorcycle-1972",
+      "reference": "AP-MCY-1753",
+      "name": "Collector Motorcycle, 1972",
+      "tagline": "Restored 750 cc inline-four with documented ownership",
+      "category": {
+        "key": "vehicles",
+        "label": "Vehicles and Fleets"
+      },
+      "assetType": {
+        "key": "motorcycles",
+        "label": "Motorcycles"
+      },
+      "location": {
+        "country": "Italy",
+        "city": "Milan"
+      },
+      "condition": "good",
+      "manufacturer": "Corsa Motori",
+      "cover": "collector-motorcycle-1972/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "colombian-emerald-8ct",
+      "reference": "AP-GEM-5207",
+      "name": "Colombian Emerald, 8.12 ct",
+      "tagline": "Muzo-origin emerald with minor traditional oil",
+      "category": {
+        "key": "watches-jewellery",
+        "label": "Watches & Jewellery"
+      },
+      "assetType": {
+        "key": "gemstones",
+        "label": "Gemstones"
+      },
+      "location": {
+        "country": "Colombia",
+        "city": "Bogotá"
+      },
+      "condition": "excellent",
+      "manufacturer": "Muzo Emerald Collective",
+      "cover": "colombian-emerald-8ct/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "core-network-switch",
+      "reference": "AP-TH-8011",
+      "name": "Core Network Switch Chassis",
+      "tagline": "48-port, dual supervisor",
+      "category": {
+        "key": "technology-hardware",
+        "label": "Technology Hardware"
+      },
+      "assetType": {
+        "key": "network-equipment",
+        "label": "Network equipment"
+      },
+      "location": {
+        "country": "United States",
+        "city": "San Jose"
+      },
+      "condition": "excellent",
+      "manufacturer": "Cisco",
+      "cover": "core-network-switch/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "corporate-bond-portfolio",
+      "reference": "AP-FI-7761",
+      "name": "Corporate Bond Portfolio, EUR 12 m",
+      "tagline": "Investment grade, 4.1 year duration",
+      "category": {
+        "key": "financial-instruments",
+        "label": "Financial Instruments"
+      },
+      "assetType": {
+        "key": "bonds",
+        "label": "Bonds"
+      },
+      "location": {
+        "country": "Ireland",
+        "city": "Dublin"
+      },
+      "condition": "excellent",
+      "manufacturer": "Meridian Fixed Income",
+      "cover": "corporate-bond-portfolio/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "crude-oil-cargo-80k",
+      "reference": "AP-CL-5323",
+      "name": "Crude Oil Cargo, 80,000 bbl",
+      "tagline": "Brent-type cargo in floating storage",
+      "category": {
+        "key": "precious-metals-commodities",
+        "label": "Precious Metals & Commodities"
+      },
+      "assetType": {
+        "key": "crude-oil",
+        "label": "Crude Oil"
+      },
+      "location": {
+        "country": "Netherlands",
+        "city": "Rotterdam"
+      },
+      "condition": "excellent",
+      "manufacturer": "North Sea Trading Desk",
+      "cover": "crude-oil-cargo-80k/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "dairy-herd-180",
+      "reference": "AP-AG-9093",
+      "name": "Dairy Herd, 180 Head",
+      "tagline": "Holstein, average 9,100 litres",
+      "category": {
+        "key": "agriculture-livestock",
+        "label": "Agriculture & Livestock"
+      },
+      "assetType": {
+        "key": "livestock",
+        "label": "Livestock"
+      },
+      "location": {
+        "country": "Netherlands",
+        "city": "Leeuwarden"
+      },
+      "condition": "excellent",
+      "manufacturer": "Friesland Dairy BV",
+      "cover": "dairy-herd-180/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "diamond-riviere-necklace",
+      "reference": "AP-JWL-4102",
+      "name": "Diamond Rivière Necklace, 18.40 ct",
+      "tagline": "Graduated brilliant-cut diamonds set in a platinum rivière",
+      "category": {
+        "key": "watches-jewellery",
+        "label": "Watches & Jewellery"
+      },
+      "assetType": {
+        "key": "jewellery",
+        "label": "Jewellery"
+      },
+      "location": {
+        "country": "France",
+        "city": "Paris"
+      },
+      "condition": "excellent",
+      "manufacturer": "Maison Vallière",
+      "cover": "diamond-riviere-necklace/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "hpc-server-rack",
+      "reference": "AP-SRV-8531",
+      "name": "HPC Server Rack, 42U",
+      "tagline": "Liquid-cooled compute rack with 32 GPU nodes",
+      "category": {
+        "key": "technology-hardware",
+        "label": "Technology Hardware"
+      },
+      "assetType": {
+        "key": "servers",
+        "label": "Servers"
+      },
+      "location": {
+        "country": "Iceland",
+        "city": "Reykjavik"
+      },
+      "condition": "excellent",
+      "manufacturer": "Northbridge Compute",
+      "cover": "hpc-server-rack/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "hv-substation-220kv",
+      "reference": "AP-EN-4252",
+      "name": "HV Substation, 220 kV",
+      "tagline": "Two-transformer grid node",
+      "category": {
+        "key": "energy",
+        "label": "Energy Assets"
+      },
+      "assetType": {
+        "key": "power-grid",
+        "label": "Power grid"
+      },
+      "location": {
+        "country": "Germany",
+        "city": "Bavaria"
+      },
+      "condition": "good",
+      "manufacturer": "Siemens Energy",
+      "cover": "hv-substation-220kv/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "hydro-plant-8mw",
+      "reference": "AP-EN-4141",
+      "name": "Run-of-River Hydro Plant, 8.4 MW",
+      "tagline": "Two Francis units, 1968",
+      "category": {
+        "key": "energy",
+        "label": "Energy Assets"
+      },
+      "assetType": {
+        "key": "hydro-plant",
+        "label": "Hydro plant"
+      },
+      "location": {
+        "country": "Austria",
+        "city": "Salzburg"
+      },
+      "condition": "good",
+      "manufacturer": "Voith Hydro",
+      "cover": "hydro-plant-8mw/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "impressionist-landscape-1889",
+      "reference": "AP-CO-8231",
+      "name": "Impressionist Landscape, 1889",
+      "tagline": "Oil on canvas, signed",
+      "category": {
+        "key": "collectibles-art",
+        "label": "Collectibles & Art"
+      },
+      "assetType": {
+        "key": "artwork",
+        "label": "Artwork"
+      },
+      "location": {
+        "country": "France",
+        "city": "Paris"
+      },
+      "condition": "good",
+      "manufacturer": "Camille Lebrun",
+      "cover": "impressionist-landscape-1889/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "light-twin-helicopter",
+      "reference": "AP-AV-6571",
+      "name": "Light Twin Helicopter, 8 Seats",
+      "tagline": "2016, 1,840 hours",
+      "category": {
+        "key": "aviation-marine",
+        "label": "Aviation & Marine"
+      },
+      "assetType": {
+        "key": "helicopter",
+        "label": "Helicopter"
+      },
+      "location": {
+        "country": "France",
+        "city": "Paris"
+      },
+      "condition": "excellent",
+      "manufacturer": "Airbus Helicopters",
+      "cover": "light-twin-helicopter/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "lisbon-development-land",
+      "reference": "AP-RE-6653",
+      "name": "Development Land, 2.4 ha",
+      "tagline": "Zoned for 180 residential units",
+      "category": {
+        "key": "real-estate",
+        "label": "Real Estate"
+      },
+      "assetType": {
+        "key": "land",
+        "label": "Land"
+      },
+      "location": {
+        "country": "Portugal",
+        "city": "Loures"
+      },
+      "condition": "excellent",
+      "manufacturer": "Tejo Urbanismo SA",
+      "cover": "lisbon-development-land/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "lisbon-office-building",
+      "reference": "AP-RE-6431",
+      "name": "Office Building, Lisbon Baixa",
+      "tagline": "Six floors, 4,120 m2, fully let",
+      "category": {
+        "key": "real-estate",
+        "label": "Real Estate"
+      },
+      "assetType": {
+        "key": "commercial",
+        "label": "Commercial"
+      },
+      "location": {
+        "country": "Portugal",
+        "city": "Lisbon"
+      },
+      "condition": "good",
+      "manufacturer": "Baixa Patrimonio SA",
+      "cover": "lisbon-office-building/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "long-haul-tractor-unit",
+      "reference": "AP-TRK-9634",
+      "name": "Long-Haul Tractor Unit",
+      "tagline": "6x4 tractor unit with 620 hp and 410,000 km",
+      "category": {
+        "key": "vehicles",
+        "label": "Vehicles and Fleets"
+      },
+      "assetType": {
+        "key": "commercial-vehicle",
+        "label": "Commercial vehicle"
+      },
+      "location": {
+        "country": "Netherlands",
+        "city": "Rotterdam"
+      },
+      "condition": "good",
+      "manufacturer": "Norvia Trucks",
+      "cover": "long-haul-tractor-unit/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "louis-xv-commode",
+      "reference": "AP-CO-7791",
+      "name": "Louis XV Commode, 1750",
+      "tagline": "Stamped, marquetry restored",
+      "category": {
+        "key": "collectibles-art",
+        "label": "Collectibles & Art"
+      },
+      "assetType": {
+        "key": "antiques",
+        "label": "Antiques"
+      },
+      "location": {
+        "country": "France",
+        "city": "Paris"
+      },
+      "condition": "good",
+      "manufacturer": "Jean-Baptiste Cresson",
+      "cover": "louis-xv-commode/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "mri-scanner-3t",
+      "reference": "AP-MED-9642",
+      "name": "3T MRI Scanner, Wide Bore",
+      "tagline": "Whole-body 3 tesla scanner with a 70 cm bore",
+      "category": {
+        "key": "industrial-equipment",
+        "label": "Industrial Equipment"
+      },
+      "assetType": {
+        "key": "medical-equipment",
+        "label": "Medical equipment"
+      },
+      "location": {
+        "country": "Germany",
+        "city": "Munich"
+      },
+      "condition": "good",
+      "manufacturer": "Helixa Medical",
+      "cover": "mri-scanner-3t/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "onshore-wind-farm-12mw",
+      "reference": "AP-WND-8523",
+      "name": "Onshore Wind Farm, 12 MW",
+      "tagline": "Four 3 MW turbines commissioned in 2021",
+      "category": {
+        "key": "energy",
+        "label": "Energy Assets"
+      },
+      "assetType": {
+        "key": "wind-farm",
+        "label": "Wind farm"
+      },
+      "location": {
+        "country": "Denmark",
+        "city": "Aarhus"
+      },
+      "condition": "excellent",
+      "manufacturer": "Aeolus Turbines",
+      "cover": "onshore-wind-farm-12mw/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "palladium-sponge-lot",
+      "reference": "AP-PD-5212",
+      "name": "Palladium Sponge, 25 kg Lot",
+      "tagline": "Five sealed drums of 99.95% sponge",
+      "category": {
+        "key": "precious-metals-commodities",
+        "label": "Precious Metals & Commodities"
+      },
+      "assetType": {
+        "key": "palladium",
+        "label": "Palladium"
+      },
+      "location": {
+        "country": "United Kingdom",
+        "city": "London"
+      },
+      "condition": "good",
+      "manufacturer": "Norilsk Metal Trading",
+      "cover": "palladium-sponge-lot/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "perpetual-calendar-watch",
+      "reference": "AP-JWL-9452",
+      "name": "Perpetual Calendar Watch, 2019",
+      "tagline": "Rose gold, full set",
+      "category": {
+        "key": "watches-jewellery",
+        "label": "Watches & Jewellery"
+      },
+      "assetType": {
+        "key": "watches",
+        "label": "Watches"
+      },
+      "location": {
+        "country": "Switzerland",
+        "city": "Bern"
+      },
+      "condition": "excellent",
+      "manufacturer": "Audemars Piguet",
+      "cover": "perpetual-calendar-watch/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "platinum-bar-1kg",
+      "reference": "AP-PT-5101",
+      "name": "Platinum Bar, 1 kg",
+      "tagline": "Single cast bar with LBMA good delivery chain",
+      "category": {
+        "key": "precious-metals-commodities",
+        "label": "Precious Metals & Commodities"
+      },
+      "assetType": {
+        "key": "platinum",
+        "label": "Platinum"
+      },
+      "location": {
+        "country": "Switzerland",
+        "city": "Zurich"
+      },
+      "condition": "excellent",
+      "manufacturer": "Heraeus Precious Metals",
+      "cover": "platinum-bar-1kg/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "reefer-trailer-fleet-30",
+      "reference": "AP-VE-5462",
+      "name": "Refrigerated Trailer Fleet, 30 Units",
+      "tagline": "Dual-temperature, 2021",
+      "category": {
+        "key": "vehicles",
+        "label": "Vehicles and Fleets"
+      },
+      "assetType": {
+        "key": "trailers",
+        "label": "Trailers"
+      },
+      "location": {
+        "country": "Germany",
+        "city": "Münster"
+      },
+      "condition": "excellent",
+      "manufacturer": "Schmitz Cargobull",
+      "cover": "reefer-trailer-fleet-30/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "robotic-welding-cell",
+      "reference": "AP-IN-2815",
+      "name": "Robotic Welding Cell, 6-Axis",
+      "tagline": "Twin robots with positioner",
+      "category": {
+        "key": "industrial-equipment",
+        "label": "Industrial Equipment"
+      },
+      "assetType": {
+        "key": "robotics",
+        "label": "Robotics"
+      },
+      "location": {
+        "country": "Germany",
+        "city": "Augsburg"
+      },
+      "condition": "excellent",
+      "manufacturer": "KUKA Systems",
+      "cover": "robotic-welding-cell/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "rotterdam-warehouse",
+      "reference": "AP-RE-6542",
+      "name": "Distribution Warehouse, 18,400 m2",
+      "tagline": "Grade A logistics unit near the port",
+      "category": {
+        "key": "real-estate",
+        "label": "Real Estate"
+      },
+      "assetType": {
+        "key": "industrial",
+        "label": "Industrial"
+      },
+      "location": {
+        "country": "Netherlands",
+        "city": "Rotterdam"
+      },
+      "condition": "excellent",
+      "manufacturer": "Maasvlakte Logistics BV",
+      "cover": "rotterdam-warehouse/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "sailing-yacht-42m",
+      "reference": "AP-YCH-6318",
+      "name": "Sailing Yacht Aria, 42 m",
+      "tagline": "Carbon-hulled performance sloop delivered 2020, refitted 2025",
+      "category": {
+        "key": "aviation-marine",
+        "label": "Aviation & Marine"
+      },
+      "assetType": {
+        "key": "yacht",
+        "label": "Yacht"
+      },
+      "location": {
+        "country": "Italy",
+        "city": "Palermo"
+      },
+      "condition": "excellent",
+      "manufacturer": "Cantiere Navale Ligure",
+      "cover": "sailing-yacht-42m/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "sapphire-diamond-ring",
+      "reference": "AP-JWL-9341",
+      "name": "Sapphire and Diamond Ring, 6.2 ct",
+      "tagline": "Ceylon, no heat, platinum",
+      "category": {
+        "key": "watches-jewellery",
+        "label": "Watches & Jewellery"
+      },
+      "assetType": {
+        "key": "jewellery",
+        "label": "Jewellery"
+      },
+      "location": {
+        "country": "France",
+        "city": "Paris"
+      },
+      "condition": "excellent",
+      "manufacturer": "Maison Delacroix",
+      "cover": "sapphire-diamond-ring/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "signed-racing-helmet",
+      "reference": "AP-CO-7902",
+      "name": "Signed Racing Helmet, 1994",
+      "tagline": "Race-worn, signed visor",
+      "category": {
+        "key": "collectibles-art",
+        "label": "Collectibles & Art"
+      },
+      "assetType": {
+        "key": "memorabilia",
+        "label": "Memorabilia"
+      },
+      "location": {
+        "country": "Italy",
+        "city": "Monza"
+      },
+      "condition": "excellent",
+      "manufacturer": "Bell Helmets",
+      "cover": "signed-racing-helmet/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "silver-bullion-100kg",
+      "reference": "AP-AG-6301",
+      "name": "Silver Bullion, 100 kg Lot",
+      "tagline": "Five 20 kg cast bars with matching assay certificates",
+      "category": {
+        "key": "precious-metals-commodities",
+        "label": "Precious Metals & Commodities"
+      },
+      "assetType": {
+        "key": "silver",
+        "label": "Silver"
+      },
+      "location": {
+        "country": "Switzerland",
+        "city": "Zug"
+      },
+      "condition": "excellent",
+      "manufacturer": "Rhein Metall AG",
+      "cover": "silver-bullion-100kg/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "tracked-excavator-36t",
+      "reference": "AP-HMC-4078",
+      "name": "Tracked Excavator, 36 t",
+      "tagline": "36 tonne hydraulic excavator with 8,400 hours",
+      "category": {
+        "key": "industrial-equipment",
+        "label": "Industrial Equipment"
+      },
+      "assetType": {
+        "key": "heavy-machinery",
+        "label": "Heavy machinery"
+      },
+      "location": {
+        "country": "Germany",
+        "city": "Essen"
+      },
+      "condition": "good",
+      "manufacturer": "Terra Machines",
+      "cover": "tracked-excavator-36t/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "vineyard-estate-34ha",
+      "reference": "AP-AGR-2856",
+      "name": "Vineyard Estate, 34 ha",
+      "tagline": "Irrigated vineyard with a stone winery",
+      "category": {
+        "key": "agriculture-livestock",
+        "label": "Agriculture & Livestock"
+      },
+      "assetType": {
+        "key": "farmland",
+        "label": "Farmland"
+      },
+      "location": {
+        "country": "Portugal",
+        "city": "Douro"
+      },
+      "condition": "good",
+      "manufacturer": "Quinta do Vale",
+      "cover": "vineyard-estate-34ha/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    },
+    {
+      "slug": "wheat-harvest-3200t",
+      "reference": "AP-AG-8982",
+      "name": "Wheat Harvest, 3,200 t",
+      "tagline": "Milling grade, stored on farm",
+      "category": {
+        "key": "agriculture-livestock",
+        "label": "Agriculture & Livestock"
+      },
+      "assetType": {
+        "key": "crops",
+        "label": "Crops"
+      },
+      "location": {
+        "country": "Romania",
+        "city": "Timis"
+      },
+      "condition": "excellent",
+      "manufacturer": "Danube Grain Cooperative",
+      "cover": "wheat-harvest-3200t/photo-1.jpg",
+      "photos": 2,
+      "documents": 3,
+      "specs": 8
+    }
+  ]
+}

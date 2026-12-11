@@ -1,0 +1,179 @@
+{
+  "slug": "business-jet-g650",
+  "reference": "AP-JET-7429",
+  "name": "Business Jet, 14-Seat Cabin",
+  "tagline": "Long-range twinjet with 2025 cabin refurbishment",
+  "category": {
+    "key": "aviation-marine",
+    "label": "Aviation & Marine"
+  },
+  "assetType": {
+    "key": "aircraft",
+    "label": "Aircraft"
+  },
+  "description": "A long-range business jet with a fourteen-seat cabin, delivered in 2018 and refurbished in 2025 with new seats, cabinetry and connectivity. The aircraft is on a fully managed maintenance programme with current airworthiness documentation and 2,140 recorded cycles.",
+  "manufacturer": "Aeris Aviation",
+  "model": "AJ-750 Long Range",
+  "serialNumber": "AA-750-1183",
+  "year": "2018",
+  "condition": "excellent",
+  "location": {
+    "country": "United States",
+    "city": "Teterboro"
+  },
+  "specs": [
+    {
+      "label": "Range",
+      "value": "7000",
+      "unit": "nm"
+    },
+    {
+      "label": "Engines",
+      "value": "2 x turbofan"
+    },
+    {
+      "label": "Seats",
+      "value": "14"
+    },
+    {
+      "label": "MTOW",
+      "value": "45.1",
+      "unit": "t"
+    },
+    {
+      "label": "Cruise speed",
+      "value": "488",
+      "unit": "kt"
+    },
+    {
+      "label": "Cabin length",
+      "value": "13.9",
+      "unit": "m"
+    },
+    {
+      "label": "Year",
+      "value": "2018"
+    },
+    {
+      "label": "Cycles",
+      "value": "2140"
+    }
+  ],
+  "inspection": {
+    "date": "2026-04-16",
+    "body": "Aeris Approved Maintenance",
+    "result": "Pass",
+    "note": "C-check completed on schedule; no airworthiness directives open. Cabin refurbishment in good condition."
+  },
+  "highlights": [
+    "7,000 nm long-range capability",
+    "Fourteen-seat refurbished cabin",
+    "Managed maintenance programme",
+    "No open airworthiness directives"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Aircraft on the apron at dusk"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Cockpit avionics and panel"
+    }
+  ],
+  "documents": [
+    {
+      "file": "airworthiness-certificate.pdf",
+      "name": "Airworthiness certificate",
+      "kind": "Certificate",
+      "summary": "Current certificate of airworthiness",
+      "body": "The certificate is valid and the aircraft is maintained under an approved programme.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Certificate",
+              "N750AA"
+            ],
+            [
+              "Issued",
+              "2018-08-22"
+            ],
+            [
+              "Valid",
+              "Continuous"
+            ],
+            [
+              "Programme",
+              "Aeris Managed"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "maintenance-programme.pdf",
+      "name": "Maintenance programme",
+      "kind": "Record",
+      "summary": "Check status and upcoming items",
+      "body": "The aircraft is current on its maintenance programme with the next C-check due in 2028.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Last C-check",
+              "2026-04-16"
+            ],
+            [
+              "Next C-check",
+              "2028-04"
+            ],
+            [
+              "Open directives",
+              "None"
+            ],
+            [
+              "Cycles",
+              "2140"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "cabin-refurbishment.pdf",
+      "name": "Cabin refurbishment",
+      "kind": "Record",
+      "summary": "2025 interior work",
+      "body": "The 2025 refurbishment replaced seats and cabinetry and installed a new connectivity suite.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Completed",
+              "2025-11-12"
+            ],
+            [
+              "Seats",
+              "14 replaced"
+            ],
+            [
+              "Connectivity",
+              "Ka-band installed"
+            ],
+            [
+              "Warranty",
+              "24 months"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

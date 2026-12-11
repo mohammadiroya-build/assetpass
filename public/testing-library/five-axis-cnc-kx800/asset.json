@@ -1,0 +1,195 @@
+{
+  "slug": "five-axis-cnc-kx800",
+  "reference": "AP-CNC-3310",
+  "name": "5-Axis CNC Machining Centre",
+  "tagline": "800 mm travels, 18,000 rpm spindle, 12,480 recorded hours",
+  "category": {
+    "key": "industrial-equipment",
+    "label": "Industrial Equipment"
+  },
+  "assetType": {
+    "key": "cnc-tooling",
+    "label": "CNC tooling"
+  },
+  "description": "A five-axis vertical machining centre used for aluminium and titanium structural parts. The machine has a 60-station tool magazine, an 18,000 rpm spindle and a trunnion table, and has run 12,480 spindle hours. A geometric inspection to ISO 230-2 was carried out in 2026 and the service history lists every intervention since installation",
+  "manufacturer": "Kernwerk Precision",
+  "model": "KX-800/5X",
+  "serialNumber": "KX8-11842",
+  "year": "2019",
+  "condition": "good",
+  "location": {
+    "country": "Germany",
+    "city": "Stuttgart"
+  },
+  "specs": [
+    {
+      "label": "Travel X",
+      "value": "800",
+      "unit": "mm"
+    },
+    {
+      "label": "Travel Y",
+      "value": "600",
+      "unit": "mm"
+    },
+    {
+      "label": "Travel Z",
+      "value": "500",
+      "unit": "mm"
+    },
+    {
+      "label": "Spindle speed",
+      "value": "18000",
+      "unit": "rpm"
+    },
+    {
+      "label": "Tool magazine",
+      "value": "60",
+      "unit": "pockets"
+    },
+    {
+      "label": "Positioning accuracy",
+      "value": "+/-5",
+      "unit": "um"
+    },
+    {
+      "label": "Operating hours",
+      "value": "12480",
+      "unit": "h"
+    },
+    {
+      "label": "Machine weight",
+      "value": "9800",
+      "unit": "kg"
+    }
+  ],
+  "inspection": {
+    "date": "2026-08-27",
+    "body": "Kernwerk Field Service",
+    "result": "Pass with note",
+    "note": "Linear accuracy inside tolerance. A-axis backlash 4 um above nominal, scheduled for adjustment"
+  },
+  "highlights": [
+    "Five-axis simultaneous machining",
+    "60-station magazine, 18,000 rpm",
+    "Geometric inspection to ISO 230-2",
+    "Complete service history since 2019"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Machine enclosure and control panel"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Workpiece and fixture through the window"
+    }
+  ],
+  "documents": [
+    {
+      "file": "inspection-protocol.pdf",
+      "name": "Geometric inspection protocol",
+      "kind": "Report",
+      "summary": "ISO 230-2 results for all five axes",
+      "body": "A geometric inspection to ISO 230-2 was carried out on 27 August 2026. Positioning accuracy and repeatability were measured on all five axes with a laser interferometer; one axis carries an advisory note",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Standard",
+              "ISO 230-2:2014"
+            ],
+            [
+              "X axis",
+              "plus or minus 3.1 um"
+            ],
+            [
+              "Y axis",
+              "plus or minus 3.4 um"
+            ],
+            [
+              "Z axis",
+              "plus or minus 2.9 um"
+            ],
+            [
+              "A axis",
+              "backlash 4 um above nominal"
+            ],
+            [
+              "Ambient",
+              "20.4 C"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "service-history.pdf",
+      "name": "Service history",
+      "kind": "Record",
+      "summary": "Every maintenance visit and part replaced",
+      "body": "The service history lists every intervention since installation in 2019, including the spindle replacement in 2023 and the annual geometry check",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Installed",
+              "2019-04"
+            ],
+            [
+              "Spindle replaced",
+              "2023-06"
+            ],
+            [
+              "Last geometry check",
+              "2026-08"
+            ],
+            [
+              "Coolant system overhaul",
+              "2025-02"
+            ],
+            [
+              "Next service due",
+              "2027-02"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "ce-declaration.pdf",
+      "name": "Declaration of conformity",
+      "kind": "Certificate",
+      "summary": "Machinery Directive 2006/42/EC declaration",
+      "body": "Declaration of conformity issued by the manufacturer under the Machinery Directive, listing the harmonised standards applied to this machine",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Directive",
+              "2006/42/EC"
+            ],
+            [
+              "Standards",
+              "EN ISO 12100, EN 60204-1"
+            ],
+            [
+              "Issued",
+              "2019-03-14"
+            ],
+            [
+              "Serial covered",
+              "KX8-11842"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-10"
+}

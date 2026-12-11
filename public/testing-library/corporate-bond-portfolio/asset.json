@@ -1,0 +1,178 @@
+{
+  "slug": "corporate-bond-portfolio",
+  "reference": "AP-FI-7761",
+  "name": "Corporate Bond Portfolio, EUR 12 m",
+  "tagline": "Investment grade, 4.1 year duration",
+  "category": {
+    "key": "financial-instruments",
+    "label": "Financial Instruments"
+  },
+  "assetType": {
+    "key": "bonds",
+    "label": "Bonds"
+  },
+  "description": "A twelve million euro portfolio of investment grade corporate bonds with a modified duration of 4.1 years and an average rating of A minus. The mandate holds forty-two issuers across seven sectors, with no single issuer above four percent of the portfolio.",
+  "manufacturer": "Meridian Fixed Income",
+  "model": "EUR IG Mandate",
+  "serialNumber": "IE-DUB-12000000-3312",
+  "year": "2024",
+  "condition": "excellent",
+  "location": {
+    "country": "Ireland",
+    "city": "Dublin"
+  },
+  "specs": [
+    {
+      "label": "Nominal",
+      "value": "12,000,000",
+      "unit": "EUR"
+    },
+    {
+      "label": "Duration",
+      "value": "4.1",
+      "unit": "years"
+    },
+    {
+      "label": "Issuers",
+      "value": "42"
+    },
+    {
+      "label": "Avg rating",
+      "value": "A-"
+    },
+    {
+      "label": "Sectors",
+      "value": "7"
+    },
+    {
+      "label": "Max issuer",
+      "value": "4",
+      "unit": "%"
+    },
+    {
+      "label": "Currency",
+      "value": "EUR"
+    },
+    {
+      "label": "Custodian",
+      "value": "Euroclear"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Dublin Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Dublin."
+  },
+  "highlights": [
+    "Nominal: 12,000,000 EUR",
+    "Duration: 4.1 years",
+    "Issuers: 42",
+    "Avg rating: A-"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Corporate Bond Portfolio, EUR 12 m"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Corporate Bond Portfolio, EUR 12 m, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "custody-statement.pdf",
+      "name": "Custody Statement",
+      "kind": "Certificate",
+      "summary": "Custody Statement for Corporate Bond Portfolio, EUR 12 m",
+      "body": "Custody Statement issued for Corporate Bond Portfolio, EUR 12 m (AP-FI-7761), held at Dublin and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2024-06-12"
+            ],
+            [
+              "Reference",
+              "IE-DUB-12000000-3312"
+            ],
+            [
+              "Location",
+              "Dublin, Ireland"
+            ],
+            [
+              "Holder",
+              "Meridian Fixed Income"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "portfolio-breakdown.pdf",
+      "name": "Portfolio Breakdown",
+      "kind": "Record",
+      "summary": "Portfolio Breakdown for Corporate Bond Portfolio, EUR 12 m",
+      "body": "Portfolio Breakdown issued for Corporate Bond Portfolio, EUR 12 m (AP-FI-7761), held at Dublin and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2024-06-13"
+            ],
+            [
+              "Reference",
+              "IE-DUB-12000000-3312"
+            ],
+            [
+              "Location",
+              "Dublin, Ireland"
+            ],
+            [
+              "Holder",
+              "Meridian Fixed Income"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "compliance-letter.pdf",
+      "name": "Compliance Letter",
+      "kind": "Valuation",
+      "summary": "Compliance Letter for Corporate Bond Portfolio, EUR 12 m",
+      "body": "Compliance Letter issued for Corporate Bond Portfolio, EUR 12 m (AP-FI-7761), held at Dublin and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2024-06-14"
+            ],
+            [
+              "Reference",
+              "IE-DUB-12000000-3312"
+            ],
+            [
+              "Location",
+              "Dublin, Ireland"
+            ],
+            [
+              "Holder",
+              "Meridian Fixed Income"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

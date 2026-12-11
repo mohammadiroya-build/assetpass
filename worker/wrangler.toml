@@ -1,0 +1,27 @@
+name = "assetpass"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "../dist"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = true
+
+[observability]
+enabled = true
+
+[vars]
+MAX_UPLOAD_BYTES = "12582912"
+ALLOWED_ORIGINS = "*"
+RATE_LIMIT_UPLOADS = "600"
+RATE_LIMIT_SUBMISSIONS = "180"
+
+[[durable_objects.bindings]]
+name = "STORE"
+class_name = "BlobStore"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["BlobStore"]

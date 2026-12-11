@@ -1,0 +1,178 @@
+{
+  "slug": "lisbon-development-land",
+  "reference": "AP-RE-6653",
+  "name": "Development Land, 2.4 ha",
+  "tagline": "Zoned for 180 residential units",
+  "category": {
+    "key": "real-estate",
+    "label": "Real Estate"
+  },
+  "assetType": {
+    "key": "land",
+    "label": "Land"
+  },
+  "description": "A 2.4 hectare plot north of Lisbon with outline permission for 180 residential units and a committed infrastructure programme. Utilities reach the boundary, and the municipal development agreement fixes the public space contribution at eleven percent.",
+  "manufacturer": "Tejo Urbanismo SA",
+  "model": "Zoned Residential Plot",
+  "serialNumber": "PT-LX-24000-9915",
+  "year": "2026",
+  "condition": "excellent",
+  "location": {
+    "country": "Portugal",
+    "city": "Loures"
+  },
+  "specs": [
+    {
+      "label": "Area",
+      "value": "2.4",
+      "unit": "ha"
+    },
+    {
+      "label": "Units permitted",
+      "value": "180"
+    },
+    {
+      "label": "Coverage",
+      "value": "35",
+      "unit": "%"
+    },
+    {
+      "label": "Public space",
+      "value": "11",
+      "unit": "%"
+    },
+    {
+      "label": "Utilities",
+      "value": "At boundary"
+    },
+    {
+      "label": "Zoning",
+      "value": "Residential"
+    },
+    {
+      "label": "Agreement",
+      "value": "Signed"
+    },
+    {
+      "label": "Topography",
+      "value": "Flat"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Loures Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Loures."
+  },
+  "highlights": [
+    "Area: 2.4 ha",
+    "Units permitted: 180",
+    "Coverage: 35 %",
+    "Public space: 11 %"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Development Land, 2.4 ha"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Development Land, 2.4 ha, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "land-registry.pdf",
+      "name": "Land Registry",
+      "kind": "Certificate",
+      "summary": "Land Registry for Development Land, 2.4 ha",
+      "body": "Land Registry issued for Development Land, 2.4 ha (AP-RE-6653), held at Loures and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2026-06-12"
+            ],
+            [
+              "Reference",
+              "PT-LX-24000-9915"
+            ],
+            [
+              "Location",
+              "Loures, Portugal"
+            ],
+            [
+              "Holder",
+              "Tejo Urbanismo SA"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "zoning-permit.pdf",
+      "name": "Zoning Permit",
+      "kind": "Record",
+      "summary": "Zoning Permit for Development Land, 2.4 ha",
+      "body": "Zoning Permit issued for Development Land, 2.4 ha (AP-RE-6653), held at Loures and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2026-06-13"
+            ],
+            [
+              "Reference",
+              "PT-LX-24000-9915"
+            ],
+            [
+              "Location",
+              "Loures, Portugal"
+            ],
+            [
+              "Holder",
+              "Tejo Urbanismo SA"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "development-agreement.pdf",
+      "name": "Development Agreement",
+      "kind": "Valuation",
+      "summary": "Development Agreement for Development Land, 2.4 ha",
+      "body": "Development Agreement issued for Development Land, 2.4 ha (AP-RE-6653), held at Loures and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2026-06-14"
+            ],
+            [
+              "Reference",
+              "PT-LX-24000-9915"
+            ],
+            [
+              "Location",
+              "Loures, Portugal"
+            ],
+            [
+              "Holder",
+              "Tejo Urbanismo SA"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

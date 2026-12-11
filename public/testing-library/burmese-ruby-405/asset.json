@@ -1,0 +1,176 @@
+{
+  "slug": "burmese-ruby-405",
+  "reference": "AP-GEM-9563",
+  "name": "Burmese Ruby, 4.05 ct",
+  "tagline": "Cushion, unheated, origin report",
+  "category": {
+    "key": "watches-jewellery",
+    "label": "Watches & Jewellery"
+  },
+  "assetType": {
+    "key": "gemstones",
+    "label": "Gemstones"
+  },
+  "description": "A 4.05 carat cushion-cut ruby from Mogok with strong saturation and no evidence of heat treatment. The stone is sealed in a gem laboratory blister with an origin report naming Myanmar as the country of origin.",
+  "manufacturer": "Mogok Stone Trading",
+  "model": "Cushion Ruby",
+  "serialNumber": "MM-MG-405-7703",
+  "year": "2025",
+  "condition": "excellent",
+  "location": {
+    "country": "Myanmar",
+    "city": "Mogok"
+  },
+  "specs": [
+    {
+      "label": "Weight",
+      "value": "4.05",
+      "unit": "ct"
+    },
+    {
+      "label": "Shape",
+      "value": "Cushion"
+    },
+    {
+      "label": "Origin",
+      "value": "Myanmar"
+    },
+    {
+      "label": "Treatment",
+      "value": "None"
+    },
+    {
+      "label": "Colour",
+      "value": "Pigeon blood"
+    },
+    {
+      "label": "Clarity",
+      "value": "Eye clean"
+    },
+    {
+      "label": "Lab report",
+      "value": "Yes"
+    },
+    {
+      "label": "Sealed",
+      "value": "Yes"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Mogok Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Mogok."
+  },
+  "highlights": [
+    "Weight: 4.05 ct",
+    "Shape: Cushion",
+    "Origin: Myanmar",
+    "Treatment: None"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Burmese Ruby, 4.05 ct"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Burmese Ruby, 4.05 ct, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "gem-lab-report.pdf",
+      "name": "Gem Lab Report",
+      "kind": "Certificate",
+      "summary": "Gem Lab Report for Burmese Ruby, 4.05 ct",
+      "body": "Gem Lab Report issued for Burmese Ruby, 4.05 ct (AP-GEM-9563), held at Mogok and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2025-06-12"
+            ],
+            [
+              "Reference",
+              "MM-MG-405-7703"
+            ],
+            [
+              "Location",
+              "Mogok, Myanmar"
+            ],
+            [
+              "Holder",
+              "Mogok Stone Trading"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "origin-opinion.pdf",
+      "name": "Origin Opinion",
+      "kind": "Record",
+      "summary": "Origin Opinion for Burmese Ruby, 4.05 ct",
+      "body": "Origin Opinion issued for Burmese Ruby, 4.05 ct (AP-GEM-9563), held at Mogok and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2025-06-13"
+            ],
+            [
+              "Reference",
+              "MM-MG-405-7703"
+            ],
+            [
+              "Location",
+              "Mogok, Myanmar"
+            ],
+            [
+              "Holder",
+              "Mogok Stone Trading"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "valuation.pdf",
+      "name": "Valuation",
+      "kind": "Valuation",
+      "summary": "Valuation for Burmese Ruby, 4.05 ct",
+      "body": "Valuation issued for Burmese Ruby, 4.05 ct (AP-GEM-9563), held at Mogok and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2025-06-14"
+            ],
+            [
+              "Reference",
+              "MM-MG-405-7703"
+            ],
+            [
+              "Location",
+              "Mogok, Myanmar"
+            ],
+            [
+              "Holder",
+              "Mogok Stone Trading"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

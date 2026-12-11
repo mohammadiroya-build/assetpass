@@ -1,0 +1,8 @@
+
+# local
+.env
+.env.local
+node_modules
+dist
+tsconfig.tsbuildinfo
+.wrangler

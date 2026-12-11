@@ -1,0 +1,32 @@
+{
+  "name": "assetpass",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit",
+    "check:contracts": "node scripts/check-contracts.mjs",
+    "test": "npm run typecheck && npm run check:contracts",
+    "worker:dev": "wrangler dev --config worker/wrangler.toml",
+    "worker:deploy": "npm run test && npm run build && wrangler deploy --config worker/wrangler.toml",
+    "library:register": "node scripts/register-library.mjs"
+  },
+  "dependencies": {
+    "ethers": "^6.17.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.6"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.6",
+    "wrangler": "^3.114.0"
+  },
+  "description": "Verifiable on-chain passports for real-world assets"
+}

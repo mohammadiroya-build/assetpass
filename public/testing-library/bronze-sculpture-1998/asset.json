@@ -1,0 +1,177 @@
+{
+  "slug": "bronze-sculpture-1998",
+  "reference": "AP-SCP-2864",
+  "name": "Bronze Sculpture, 1998",
+  "tagline": "Cast bronze figure from an edition of eight",
+  "category": {
+    "key": "collectibles-art",
+    "label": "Collectibles & Art"
+  },
+  "assetType": {
+    "key": "sculpture",
+    "label": "Sculpture"
+  },
+  "description": "A cast bronze figure from 1998, number three in an edition of eight, finished with a brown-green patina and mounted on a stone base. The sculpture stands 142 centimetres high and is accompanied by a certificate of authenticity, a condition report and a provenance note.",
+  "manufacturer": "Atelier Ferrante",
+  "model": "Figure VI, edition 3/8",
+  "serialNumber": "AF-F6-0398",
+  "year": "1998",
+  "condition": "excellent",
+  "location": {
+    "country": "United Kingdom",
+    "city": "London"
+  },
+  "specs": [
+    {
+      "label": "Height",
+      "value": "142",
+      "unit": "cm"
+    },
+    {
+      "label": "Material",
+      "value": "Cast bronze"
+    },
+    {
+      "label": "Edition",
+      "value": "3 of 8"
+    },
+    {
+      "label": "Foundry",
+      "value": "Atelier Ferrante"
+    },
+    {
+      "label": "Patina",
+      "value": "Brown-green"
+    },
+    {
+      "label": "Base",
+      "value": "Stone"
+    },
+    {
+      "label": "Weight",
+      "value": "210",
+      "unit": "kg"
+    },
+    {
+      "label": "Certificate",
+      "value": "Yes"
+    }
+  ],
+  "inspection": {
+    "date": "2026-01-30",
+    "body": "Ferrante Conservation",
+    "result": "Pass",
+    "note": "Patina stable with no active corrosion; base sound and mount secure."
+  },
+  "highlights": [
+    "Edition 3 of 8, cast 1998",
+    "Brown-green patina in stable condition",
+    "Certificate of authenticity included",
+    "Exhibited twice since casting"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Sculpture on its plinth in the gallery"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Patinated surface detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "certificate-of-authenticity.pdf",
+      "name": "Certificate of authenticity",
+      "kind": "Certificate",
+      "summary": "Edition and foundry confirmation",
+      "body": "The certificate confirms the work as number three from an edition of eight, cast at Atelier Ferrante.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Edition",
+              "3 of 8"
+            ],
+            [
+              "Cast",
+              "1998"
+            ],
+            [
+              "Foundry",
+              "Atelier Ferrante"
+            ],
+            [
+              "Signed",
+              "Yes"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "condition-report.pdf",
+      "name": "Condition report",
+      "kind": "Report",
+      "summary": "Conservation assessment",
+      "body": "The report records a stable patina with no active corrosion and a sound stone base.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Assessed",
+              "2026-01-30"
+            ],
+            [
+              "Patina",
+              "Stable"
+            ],
+            [
+              "Base",
+              "Sound"
+            ],
+            [
+              "Treatment",
+              "None required"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "provenance-note.pdf",
+      "name": "Provenance note",
+      "kind": "Record",
+      "summary": "Exhibition and ownership history",
+      "body": "The work has been exhibited twice and held by two private collections since casting.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Cast",
+              "1998"
+            ],
+            [
+              "Exhibitions",
+              "2"
+            ],
+            [
+              "Owners",
+              "2"
+            ],
+            [
+              "Last sale",
+              "2016-10-04"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

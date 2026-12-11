@@ -1,0 +1,177 @@
+{
+  "slug": "almond-orchard-46ha",
+  "reference": "AP-AG-8871",
+  "name": "Almond Orchard, 46 ha",
+  "tagline": "Irrigated, 5,200 trees, year six",
+  "category": {
+    "key": "agriculture-livestock",
+    "label": "Agriculture & Livestock"
+  },
+  "assetType": {
+    "key": "orchards",
+    "label": "Orchards"
+  },
+  "description": "A forty-six hectare irrigated almond orchard in the Alentejo planted in 2020 with five thousand two hundred trees across three varieties. Drip irrigation is fed by an on-site reservoir with a licensed abstraction, and the first full commercial harvest was taken in 2025.",
+  "manufacturer": "Alentejo Almonds SA",
+  "model": "Irrigated Almond Block",
+  "serialNumber": "PT-EV-5200-6612",
+  "year": "2020",
+  "condition": "excellent",
+  "location": {
+    "country": "Portugal",
+    "city": "Evora"
+  },
+  "specs": [
+    {
+      "label": "Area",
+      "value": "46",
+      "unit": "ha"
+    },
+    {
+      "label": "Trees",
+      "value": "5,200"
+    },
+    {
+      "label": "Varieties",
+      "value": "3"
+    },
+    {
+      "label": "Planted",
+      "value": "2020"
+    },
+    {
+      "label": "Irrigation",
+      "value": "Drip"
+    },
+    {
+      "label": "Reservoir",
+      "value": "On site"
+    },
+    {
+      "label": "Yield 2025",
+      "value": "1.9",
+      "unit": "t/ha"
+    },
+    {
+      "label": "Certification",
+      "value": "GlobalG.A.P."
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Evora Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Evora."
+  },
+  "highlights": [
+    "Area: 46 ha",
+    "Trees: 5,200",
+    "Varieties: 3",
+    "Planted: 2020"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Almond Orchard, 46 ha"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Almond Orchard, 46 ha, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "land-registry.pdf",
+      "name": "Land Registry",
+      "kind": "Certificate",
+      "summary": "Land Registry for Almond Orchard, 46 ha",
+      "body": "Land Registry issued for Almond Orchard, 46 ha (AP-AG-8871), held at Evora and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2020-06-12"
+            ],
+            [
+              "Reference",
+              "PT-EV-5200-6612"
+            ],
+            [
+              "Location",
+              "Evora, Portugal"
+            ],
+            [
+              "Holder",
+              "Alentejo Almonds SA"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "water-licence.pdf",
+      "name": "Water Licence",
+      "kind": "Record",
+      "summary": "Water Licence for Almond Orchard, 46 ha",
+      "body": "Water Licence issued for Almond Orchard, 46 ha (AP-AG-8871), held at Evora and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2020-06-13"
+            ],
+            [
+              "Reference",
+              "PT-EV-5200-6612"
+            ],
+            [
+              "Location",
+              "Evora, Portugal"
+            ],
+            [
+              "Holder",
+              "Alentejo Almonds SA"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "harvest-record.pdf",
+      "name": "Harvest Record",
+      "kind": "Valuation",
+      "summary": "Harvest Record for Almond Orchard, 46 ha",
+      "body": "Harvest Record issued for Almond Orchard, 46 ha (AP-AG-8871), held at Evora and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2020-06-14"
+            ],
+            [
+              "Reference",
+              "PT-EV-5200-6612"
+            ],
+            [
+              "Location",
+              "Evora, Portugal"
+            ],
+            [
+              "Holder",
+              "Alentejo Almonds SA"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

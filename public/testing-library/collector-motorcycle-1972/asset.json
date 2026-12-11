@@ -1,0 +1,177 @@
+{
+  "slug": "collector-motorcycle-1972",
+  "reference": "AP-MCY-1753",
+  "name": "Collector Motorcycle, 1972",
+  "tagline": "Restored 750 cc inline-four with documented ownership",
+  "category": {
+    "key": "vehicles",
+    "label": "Vehicles and Fleets"
+  },
+  "assetType": {
+    "key": "motorcycles",
+    "label": "Motorcycles"
+  },
+  "description": "A 1972 750 cc inline-four motorcycle restored in 2023 to original specification, including a rebuilt engine, new paint in the factory colour and a rebuilt chassis. The machine has covered 18,400 kilometres from new and comes with its original ownership documents.",
+  "manufacturer": "Corsa Motori",
+  "model": "CM 750 Four",
+  "serialNumber": "CM-750-72-0418",
+  "year": "1972",
+  "condition": "good",
+  "location": {
+    "country": "Italy",
+    "city": "Milan"
+  },
+  "specs": [
+    {
+      "label": "Engine",
+      "value": "736 cc inline-four"
+    },
+    {
+      "label": "Power",
+      "value": "67",
+      "unit": "hp"
+    },
+    {
+      "label": "Mileage",
+      "value": "18400",
+      "unit": "km"
+    },
+    {
+      "label": "Frame number",
+      "value": "CM-750-0418"
+    },
+    {
+      "label": "Colour",
+      "value": "Candy gold"
+    },
+    {
+      "label": "Restoration",
+      "value": "2023"
+    },
+    {
+      "label": "Owners",
+      "value": "3"
+    },
+    {
+      "label": "Documents",
+      "value": "Original"
+    }
+  ],
+  "inspection": {
+    "date": "2026-02-20",
+    "body": "Corsa Motori Officina",
+    "result": "Pass",
+    "note": "Engine starts cleanly, frame straight, paint and chrome in excellent order after restoration."
+  },
+  "highlights": [
+    "Restored in 2023 to factory specification",
+    "18,400 kilometres from new",
+    "Three documented owners",
+    "Original paperwork retained"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Side profile in the studio"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Engine, exhaust and spoked wheel"
+    }
+  ],
+  "documents": [
+    {
+      "file": "restoration-record.pdf",
+      "name": "Restoration record",
+      "kind": "Record",
+      "summary": "Work completed during the 2023 restoration",
+      "body": "The restoration stripped the machine to the frame and rebuilt the engine, brakes and suspension.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Completed",
+              "2023-07-18"
+            ],
+            [
+              "Engine",
+              "Rebuilt"
+            ],
+            [
+              "Paint",
+              "Factory colour"
+            ],
+            [
+              "Workshop",
+              "Corsa Motori Officina"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "ownership-history.pdf",
+      "name": "Ownership history",
+      "kind": "Record",
+      "summary": "Documented chain of ownership",
+      "body": "Three owners are recorded since first registration, each with a transfer document.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "First registration",
+              "1972-05-09"
+            ],
+            [
+              "Owners",
+              "3"
+            ],
+            [
+              "Last transfer",
+              "2019-04-22"
+            ],
+            [
+              "Documents",
+              "Original"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "technical-inspection.pdf",
+      "name": "Technical inspection",
+      "kind": "Certificate",
+      "summary": "Roadworthiness inspection",
+      "body": "The machine passed inspection with no advisories.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Inspection date",
+              "2026-02-20"
+            ],
+            [
+              "Result",
+              "Pass"
+            ],
+            [
+              "Advisories",
+              "None"
+            ],
+            [
+              "Valid until",
+              "2028-02-19"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

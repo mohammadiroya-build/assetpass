@@ -1,0 +1,177 @@
+{
+  "slug": "bottling-line-24000",
+  "reference": "AP-IN-3037",
+  "name": "Bottling Line, 24,000 bph",
+  "tagline": "Glass line with labeller and packer",
+  "category": {
+    "key": "industrial-equipment",
+    "label": "Industrial Equipment"
+  },
+  "assetType": {
+    "key": "process-plant",
+    "label": "Process plant"
+  },
+  "description": "A complete glass bottling line rated at twenty-four thousand bottles per hour, including rinser, filler, labeller and shrink packer. The line was maintained under a Krones service contract and is offered with the full maintenance log.",
+  "manufacturer": "Krones AG",
+  "model": "Modulfill 24k Line",
+  "serialNumber": "DE-NB-24000-2268",
+  "year": "2017",
+  "condition": "good",
+  "location": {
+    "country": "Germany",
+    "city": "Neutraubling"
+  },
+  "specs": [
+    {
+      "label": "Output",
+      "value": "24,000",
+      "unit": "bph"
+    },
+    {
+      "label": "Format",
+      "value": "Glass"
+    },
+    {
+      "label": "Filler",
+      "value": "72 valve"
+    },
+    {
+      "label": "Labeller",
+      "value": "Yes"
+    },
+    {
+      "label": "Packer",
+      "value": "Shrink"
+    },
+    {
+      "label": "Hours",
+      "value": "38,600",
+      "unit": "h"
+    },
+    {
+      "label": "Service",
+      "value": "Krones contract"
+    },
+    {
+      "label": "Year",
+      "value": "2017"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Neutraubling Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Neutraubling."
+  },
+  "highlights": [
+    "Output: 24,000 bph",
+    "Format: Glass",
+    "Filler: 72 valve",
+    "Labeller: Yes"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Bottling Line, 24,000 bph"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Bottling Line, 24,000 bph, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "maintenance-log.pdf",
+      "name": "Maintenance Log",
+      "kind": "Certificate",
+      "summary": "Maintenance Log for Bottling Line, 24,000 bph",
+      "body": "Maintenance Log issued for Bottling Line, 24,000 bph (AP-IN-3037), held at Neutraubling and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2017-06-12"
+            ],
+            [
+              "Reference",
+              "DE-NB-24000-2268"
+            ],
+            [
+              "Location",
+              "Neutraubling, Germany"
+            ],
+            [
+              "Holder",
+              "Krones AG"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "line-layout.pdf",
+      "name": "Line Layout",
+      "kind": "Record",
+      "summary": "Line Layout for Bottling Line, 24,000 bph",
+      "body": "Line Layout issued for Bottling Line, 24,000 bph (AP-IN-3037), held at Neutraubling and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2017-06-13"
+            ],
+            [
+              "Reference",
+              "DE-NB-24000-2268"
+            ],
+            [
+              "Location",
+              "Neutraubling, Germany"
+            ],
+            [
+              "Holder",
+              "Krones AG"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "service-contract.pdf",
+      "name": "Service Contract",
+      "kind": "Valuation",
+      "summary": "Service Contract for Bottling Line, 24,000 bph",
+      "body": "Service Contract issued for Bottling Line, 24,000 bph (AP-IN-3037), held at Neutraubling and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2017-06-14"
+            ],
+            [
+              "Reference",
+              "DE-NB-24000-2268"
+            ],
+            [
+              "Location",
+              "Neutraubling, Germany"
+            ],
+            [
+              "Holder",
+              "Krones AG"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

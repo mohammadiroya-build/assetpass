@@ -1,0 +1,176 @@
+{
+  "slug": "core-network-switch",
+  "reference": "AP-TH-8011",
+  "name": "Core Network Switch Chassis",
+  "tagline": "48-port, dual supervisor",
+  "category": {
+    "key": "technology-hardware",
+    "label": "Technology Hardware"
+  },
+  "assetType": {
+    "key": "network-equipment",
+    "label": "Network equipment"
+  },
+  "description": "A modular core switch chassis with forty-eight line-card ports and dual supervisor modules, pulled from a data centre refresh in 2026. All modules were tested and the chassis comes with the original configuration export.",
+  "manufacturer": "Cisco",
+  "model": "Nexus 9500",
+  "serialNumber": "US-CA-48-2258",
+  "year": "2021",
+  "condition": "excellent",
+  "location": {
+    "country": "United States",
+    "city": "San Jose"
+  },
+  "specs": [
+    {
+      "label": "Ports",
+      "value": "48"
+    },
+    {
+      "label": "Supervisors",
+      "value": "2"
+    },
+    {
+      "label": "Throughput",
+      "value": "14.4",
+      "unit": "Tbps"
+    },
+    {
+      "label": "Year",
+      "value": "2021"
+    },
+    {
+      "label": "Firmware",
+      "value": "Current"
+    },
+    {
+      "label": "Tested",
+      "value": "Yes"
+    },
+    {
+      "label": "Rack units",
+      "value": "7"
+    },
+    {
+      "label": "Redundancy",
+      "value": "Dual"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "San Jose Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in San Jose."
+  },
+  "highlights": [
+    "Ports: 48",
+    "Supervisors: 2",
+    "Throughput: 14.4 Tbps",
+    "Year: 2021"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Core Network Switch Chassis"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Core Network Switch Chassis, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "test-report.pdf",
+      "name": "Test Report",
+      "kind": "Certificate",
+      "summary": "Test Report for Core Network Switch Chassis",
+      "body": "Test Report issued for Core Network Switch Chassis (AP-TH-8011), held at San Jose and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2021-06-12"
+            ],
+            [
+              "Reference",
+              "US-CA-48-2258"
+            ],
+            [
+              "Location",
+              "San Jose, United States"
+            ],
+            [
+              "Holder",
+              "Cisco"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "configuration-export.pdf",
+      "name": "Configuration Export",
+      "kind": "Record",
+      "summary": "Configuration Export for Core Network Switch Chassis",
+      "body": "Configuration Export issued for Core Network Switch Chassis (AP-TH-8011), held at San Jose and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2021-06-13"
+            ],
+            [
+              "Reference",
+              "US-CA-48-2258"
+            ],
+            [
+              "Location",
+              "San Jose, United States"
+            ],
+            [
+              "Holder",
+              "Cisco"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "asset-tag-record.pdf",
+      "name": "Asset Tag Record",
+      "kind": "Valuation",
+      "summary": "Asset Tag Record for Core Network Switch Chassis",
+      "body": "Asset Tag Record issued for Core Network Switch Chassis (AP-TH-8011), held at San Jose and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2021-06-14"
+            ],
+            [
+              "Reference",
+              "US-CA-48-2258"
+            ],
+            [
+              "Location",
+              "San Jose, United States"
+            ],
+            [
+              "Holder",
+              "Cisco"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

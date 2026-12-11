@@ -1,0 +1,177 @@
+{
+  "slug": "light-twin-helicopter",
+  "reference": "AP-AV-6571",
+  "name": "Light Twin Helicopter, 8 Seats",
+  "tagline": "2016, 1,840 hours",
+  "category": {
+    "key": "aviation-marine",
+    "label": "Aviation & Marine"
+  },
+  "assetType": {
+    "key": "helicopter",
+    "label": "Helicopter"
+  },
+  "description": "An eight-seat light twin helicopter delivered in 2016 with one thousand eight hundred and forty airframe hours. It has been maintained under an approved Part 145 organisation and is sold with a fresh annual inspection.",
+  "manufacturer": "Airbus Helicopters",
+  "model": "H135 T3",
+  "serialNumber": "FR-PX-135-7714",
+  "year": "2016",
+  "condition": "excellent",
+  "location": {
+    "country": "France",
+    "city": "Paris"
+  },
+  "specs": [
+    {
+      "label": "Seats",
+      "value": "8"
+    },
+    {
+      "label": "Hours",
+      "value": "1,840",
+      "unit": "h"
+    },
+    {
+      "label": "Year",
+      "value": "2016"
+    },
+    {
+      "label": "Engines",
+      "value": "2"
+    },
+    {
+      "label": "Maintenance",
+      "value": "Part 145"
+    },
+    {
+      "label": "Annual inspection",
+      "value": "2026"
+    },
+    {
+      "label": "Avionics",
+      "value": "Glass cockpit"
+    },
+    {
+      "label": "Range",
+      "value": "635",
+      "unit": "km"
+    }
+  ],
+  "inspection": {
+    "date": "2026-09-18",
+    "body": "Paris Inspection Bureau",
+    "result": "Pass",
+    "note": "Identity, documentation and condition verified on site in Paris."
+  },
+  "highlights": [
+    "Seats: 8",
+    "Hours: 1,840 h",
+    "Year: 2016",
+    "Engines: 2"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Light Twin Helicopter, 8 Seats"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Light Twin Helicopter, 8 Seats, detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "airworthiness-review.pdf",
+      "name": "Airworthiness Review",
+      "kind": "Certificate",
+      "summary": "Airworthiness Review for Light Twin Helicopter, 8 Seats",
+      "body": "Airworthiness Review issued for Light Twin Helicopter, 8 Seats (AP-AV-6571), held at Paris and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2016-06-12"
+            ],
+            [
+              "Reference",
+              "FR-PX-135-7714"
+            ],
+            [
+              "Location",
+              "Paris, France"
+            ],
+            [
+              "Holder",
+              "Airbus Helicopters"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "maintenance-records.pdf",
+      "name": "Maintenance Records",
+      "kind": "Record",
+      "summary": "Maintenance Records for Light Twin Helicopter, 8 Seats",
+      "body": "Maintenance Records issued for Light Twin Helicopter, 8 Seats (AP-AV-6571), held at Paris and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2016-06-13"
+            ],
+            [
+              "Reference",
+              "FR-PX-135-7714"
+            ],
+            [
+              "Location",
+              "Paris, France"
+            ],
+            [
+              "Holder",
+              "Airbus Helicopters"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "registration-certificate.pdf",
+      "name": "Registration Certificate",
+      "kind": "Valuation",
+      "summary": "Registration Certificate for Light Twin Helicopter, 8 Seats",
+      "body": "Registration Certificate issued for Light Twin Helicopter, 8 Seats (AP-AV-6571), held at Paris and verified against the record on file.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Issued",
+              "2016-06-14"
+            ],
+            [
+              "Reference",
+              "FR-PX-135-7714"
+            ],
+            [
+              "Location",
+              "Paris, France"
+            ],
+            [
+              "Holder",
+              "Airbus Helicopters"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}

@@ -1,0 +1,181 @@
+{
+  "slug": "onshore-wind-farm-12mw",
+  "reference": "AP-WND-8523",
+  "name": "Onshore Wind Farm, 12 MW",
+  "tagline": "Four 3 MW turbines commissioned in 2021",
+  "category": {
+    "key": "energy",
+    "label": "Energy Assets"
+  },
+  "assetType": {
+    "key": "wind-farm",
+    "label": "Wind farm"
+  },
+  "description": "An onshore wind farm of four 3 megawatt turbines commissioned in 2021 on a coastal ridge in Jutland. The site has a 33 kilovolt grid connection, a power purchase agreement and a complete maintenance log under the manufacturer's service programme.",
+  "manufacturer": "Aeolus Turbines",
+  "model": "AT-3.0",
+  "serialNumber": "AT-3-2021-08",
+  "year": "2021",
+  "condition": "excellent",
+  "location": {
+    "country": "Denmark",
+    "city": "Aarhus"
+  },
+  "specs": [
+    {
+      "label": "Capacity",
+      "value": "12",
+      "unit": "MW"
+    },
+    {
+      "label": "Turbines",
+      "value": "4"
+    },
+    {
+      "label": "Unit rating",
+      "value": "3.0",
+      "unit": "MW"
+    },
+    {
+      "label": "Hub height",
+      "value": "105",
+      "unit": "m"
+    },
+    {
+      "label": "Rotor diameter",
+      "value": "132",
+      "unit": "m"
+    },
+    {
+      "label": "Commissioned",
+      "value": "2021"
+    },
+    {
+      "label": "Capacity factor",
+      "value": "38",
+      "unit": "%"
+    },
+    {
+      "label": "Grid connection",
+      "value": "33",
+      "unit": "kV"
+    }
+  ],
+  "inspection": {
+    "date": "2026-06-24",
+    "body": "Aeolus Service",
+    "result": "Pass",
+    "note": "Blades and gearboxes inspected; no cracks or oil leaks. Availability above target."
+  },
+  "highlights": [
+    "12 MW across four turbines",
+    "Commissioned in 2021",
+    "Power purchase agreement in place",
+    "Full service log available"
+  ],
+  "images": [
+    {
+      "file": "photo-1.jpg",
+      "role": "main",
+      "caption": "Turbine row across the ridge"
+    },
+    {
+      "file": "photo-2.jpg",
+      "role": "gallery",
+      "caption": "Nacelle and blade root detail"
+    }
+  ],
+  "documents": [
+    {
+      "file": "commissioning-report.pdf",
+      "name": "Commissioning report",
+      "kind": "Report",
+      "summary": "Handover testing of the four turbines",
+      "body": "All four turbines completed commissioning tests and were released to operation.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Commissioned",
+              "2021-09-15"
+            ],
+            [
+              "Turbines",
+              "4"
+            ],
+            [
+              "Tests",
+              "Passed"
+            ],
+            [
+              "Engineer",
+              "Aeolus Service"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "maintenance-log.pdf",
+      "name": "Maintenance log",
+      "kind": "Record",
+      "summary": "Planned service history",
+      "body": "All planned maintenance has been completed on schedule since commissioning.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Visits",
+              "14"
+            ],
+            [
+              "Last visit",
+              "2026-06-24"
+            ],
+            [
+              "Availability",
+              "98.6 %"
+            ],
+            [
+              "Contract",
+              "Full service"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "file": "power-purchase.pdf",
+      "name": "Power purchase agreement",
+      "kind": "Contract",
+      "summary": "Offtake terms for generated power",
+      "body": "The agreement fixes an offtake price for ten years from commissioning.",
+      "sections": [
+        [
+          "Record details",
+          [
+            [
+              "Signed",
+              "2021-08-02"
+            ],
+            [
+              "Term",
+              "10 years"
+            ],
+            [
+              "Offtaker",
+              "Nordkraft"
+            ],
+            [
+              "Price",
+              "Fixed"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "publishedAt": "2026-12-11"
+}
