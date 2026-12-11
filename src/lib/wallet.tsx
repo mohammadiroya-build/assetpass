@@ -15,6 +15,7 @@ import {
   WALLETCONNECT_WALLET_ID,
   disconnectWalletConnect,
   ensureWalletConnect,
+  moveWalletConnectToNetwork,
   walletConnectProjectId,
 } from './walletconnect'
 
@@ -258,6 +259,9 @@ export function WalletProvider({ children, notify }: { children: ReactNode; noti
           }
           const relay = await ensureWalletConnect(network, wcProject)
           accounts = await relay.enable()
+          // The session opens on a chain every wallet knows, so ask for
+          // LiteForge before anything reads the network.
+          await moveWalletConnectToNetwork(relay, network)
           wallet = { ...wallet, provider: relay }
         } else {
           accounts = await wallet.provider.request({ method: 'eth_requestAccounts' })
@@ -424,6 +428,7 @@ export function WalletProvider({ children, notify }: { children: ReactNode; noti
         if (!network || !wcProject) return
         // init picks the stored session back up without opening the modal
         const relay = await ensureWalletConnect(network, wcProject)
+        await moveWalletConnectToNetwork(relay, network)
         active = { ...wallet, provider: relay }
       }
       const accounts: string[] = await active.provider.request({ method: 'eth_accounts' })
