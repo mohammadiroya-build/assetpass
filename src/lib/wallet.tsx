@@ -355,12 +355,26 @@ export function WalletProvider({ children, notify }: { children: ReactNode; noti
     const eth = chosen.current?.provider ?? boundEth.current
     if (!eth || !network) return
     const params = chainParams(network)
+    // A phone wallet reports the new chain in its own time, so the state is
+    // refreshed here too; an extension announces the change by itself and this
+    // read simply confirms what it already reported.
+    const refreshChain = async () => {
+      if (chosen.current?.connector !== 'walletconnect') return
+      try {
+        const accounts: string[] = await eth.request({ method: 'eth_accounts' })
+        if (accounts?.length && chosen.current) await bind(chosen.current, accounts)
+      } catch {
+        /* the wallet can still report the chain when it is ready */
+      }
+    }
     try {
       await eth.request({ method: 'wallet_switchEthereumChain', params: [{ chainId: params.chainId }] })
+      await refreshChain()
     } catch (error: any) {
       if (error?.code === 4902 || error?.code === -32603 || /Unrecognized chain/i.test(error?.message ?? '')) {
         try {
           await eth.request({ method: 'wallet_addEthereumChain', params: [params] })
+          await refreshChain()
           return
         } catch (addError: any) {
           notify({ title: 'Could not add the network', body: errorMessage(addError, 'The wallet rejected the request'), tone: 'error' })
@@ -369,7 +383,7 @@ export function WalletProvider({ children, notify }: { children: ReactNode; noti
       }
       notify({ title: 'Could not switch network', body: errorMessage(error, 'The wallet rejected the request'), tone: 'error' })
     }
-  }, [network, notify])
+  }, [bind, network, notify])
 
   const refreshRoles = useCallback(async () => {
     if (!provider || !address || !network) {

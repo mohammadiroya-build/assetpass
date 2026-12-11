@@ -60,8 +60,7 @@ async function create(network: NetworkConfig, projectId: string): Promise<Ethere
   }
   const provider = await EthereumProvider.init({
     projectId,
-    chains: [BASE_CHAIN_ID],
-    optionalChains: [network.chainId],
+    optionalChains: [BASE_CHAIN_ID, network.chainId],
     rpcMap,
     showQrModal: true,
     qrModalOptions: { mobileWallets: extraWallets },
@@ -81,6 +80,14 @@ export async function moveWalletConnectToNetwork(
   provider: EthereumProviderInstance,
   network: NetworkConfig,
 ): Promise<void> {
+  // A session only carries accounts for the chains the wallet approved at
+  // pairing. Asking a wallet to move to a chain that is missing from the
+  // session leaves the provider with no account to read, so the switch is left
+  // to the interface, where the wallet can add the chain first.
+  const sessionAccounts = (provider.session as any)?.namespaces?.eip155?.accounts as string[] | undefined
+  if (sessionAccounts?.length && !sessionAccounts.some((entry) => entry.startsWith(`eip155:${network.chainId}:`))) {
+    return
+  }
   const params = chainParams(network)
   try {
     await provider.request({
